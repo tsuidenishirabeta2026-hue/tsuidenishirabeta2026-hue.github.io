@@ -1,6 +1,6 @@
 {
- "hash": "52f1e7eb507cb8594282138b7634ea00ccf4fcb60cf027127c46186b40ef6b8e",
- "saved_at": "2026-11-28T13:11:56.879Z",
+ "hash": "658f3822107a3e3ba34e60c20817e1b5b1deea10ff4eb417b5075e3298d9160f",
+ "saved_at": "2026-11-28T22:30:22.888Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -12609,7 +12609,7 @@
    "salaryV": 2
   },
   "西勇輝": {
-   "revid": 111937937,
+   "revid": 111943764,
    "title": "西勇輝",
    "updatedThrough": 2026,
    "batting": null,
@@ -19770,7 +19770,7 @@
    "salaryV": 2
   },
   "森下翔太": {
-   "revid": 111929502,
+   "revid": 111943740,
    "title": "森下翔太",
    "updatedThrough": 2026,
    "batting": [
@@ -21489,7 +21489,7 @@
    "salaryV": 2
   },
   "椎葉剛": {
-   "revid": 111848798,
+   "revid": 111943598,
    "title": "椎葉剛",
    "updatedThrough": 2026,
    "batting": null,
@@ -21550,15 +21550,19 @@
     }
    ],
    "salary": {
-    "text": "1000万円",
-    "yen": 10000000,
-    "year": 2026,
+    "text": "800万円",
+    "yen": 8000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "1000万円",
      "yen": 10000000
+    },
+    "2027": {
+     "text": "800万円",
+     "yen": 8000000
     }
    },
    "salaryV": 2
@@ -33453,7 +33457,7 @@
    "salaryV": 2
   },
   "森下暢仁": {
-   "revid": 111650277,
+   "revid": 111943686,
    "title": "森下暢仁",
    "updatedThrough": 2026,
    "batting": null,
@@ -37453,7 +37457,7 @@
    "salaryV": 2
   },
   "坂倉将吾": {
-   "revid": 111847614,
+   "revid": 111943732,
    "title": "坂倉将吾",
    "updatedThrough": 2026,
    "batting": [
@@ -62374,7 +62378,7 @@
    "salaryV": 2
   },
   "知野直人": {
-   "revid": 111515564,
+   "revid": 111940805,
    "title": "知野直人",
    "updatedThrough": 2025,
    "batting": [
