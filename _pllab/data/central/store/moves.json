@@ -1,15 +1,35 @@
 {
- "hash": "76d70772184f99270d73b8f17f5bebdcabf958b83910a026014a7576fb8082c2",
- "saved_at": "2026-11-28T12:59:01.148Z",
+ "hash": "0f2bc126d0d9bcb7f772dedff33d2aa560f7625d276e7634cd3ed2ea00a2276d",
+ "saved_at": "2026-11-29T09:14:18.714Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111934763,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111934763",
-   "count": 247
+   "revid": 111951758,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111951758",
+   "count": 249
   }
  ],
  "events": [
+  {
+   "date": "2026-11-29",
+   "text": "中日ドラゴンズは、前ボストン・レッドソックス傘下の投手のサム・マクウィリアムズと、前ロサンゼルス・ドジャースの外野手のライアン・ウォードを獲得したことを発表。",
+   "details": [],
+   "teams": [
+    "D"
+   ],
+   "categories": [
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.chunichi.co.jp/article/1346350",
+     "site": "中日スポーツ・東京中日スポーツ",
+     "date": "2026-11-29"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-11-28",
    "text": "阪神タイガースは、オリックス・バファローズから国内FA権を行使していた中川圭太と契約合意したことを発表。",
@@ -24,6 +44,51 @@
    "sources": [
     {
      "url": "https://www.nikkansports.com/baseball/news/202611280000039.html",
+     "site": "日刊スポーツ",
+     "date": "2026-11-28"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "東京ヤクルトスワローズは、来季のチームスローガンが「燕心満開」に決まったことを発表。",
+   "details": [],
+   "teams": [
+    "S"
+   ],
+   "categories": [
+    "その他"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yakult-swallows.co.jp/news/detail/32757",
+     "site": "東京ヤクルトスワローズ",
+     "date": "2026-11-28"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-27",
+   "text": "（現地時間）阪神タイガースからポスティングシステムを利用していた佐藤輝明が、シカゴ・カブスと6年契約。また、同様のシステムを埼玉西武ライオンズから利用していた平良海馬が、トロント・ブルージェイズと5年契約。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "ポスティング・海外"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/mlb/news/202611250000276.html",
+     "site": "Full-Count",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/mlb/news/202611280000044.html",
      "site": "日刊スポーツ",
      "date": "2026-11-28"
     }
@@ -202,32 +267,6 @@
      "url": "https://hochi.news/articles/20261124-OHT1T51138.html",
      "site": "スポーツ報知",
      "date": "2026-11-24"
-    }
-   ],
-   "origin": "wikipedia",
-   "article": "2026年の日本プロ野球"
-  },
-  {
-   "date": "2026-11-24",
-   "text": "（現地時間）阪神タイガースからポスティングシステムを利用していた佐藤輝明が、シカゴ・カブスと契約合意。また、同様のシステムを埼玉西武ライオンズから利用していた平良海馬が、トロント・ブルージェイズと契約合意。",
-   "details": [],
-   "teams": [
-    "T"
-   ],
-   "categories": [
-    "ポスティング・海外",
-    "獲得・入団・契約"
-   ],
-   "sources": [
-    {
-     "url": "https://www.nikkansports.com/baseball/mlb/news/202611250000276.html",
-     "site": "日刊スポーツ",
-     "date": "2026-11-25"
-    },
-    {
-     "url": "https://www.chunichi.co.jp/article/1344264",
-     "site": "中日スポーツ・東京中日スポーツ",
-     "date": "2026-11-25"
     }
    ],
    "origin": "wikipedia",

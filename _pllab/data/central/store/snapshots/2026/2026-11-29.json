@@ -1,6 +1,6 @@
 {
- "hash": "66ed199129d596841dca432e2ab3fe54d658ef9d659ff9c62aae879aae1e18ef",
- "saved_at": "2026-11-28T22:30:22.242Z",
+ "hash": "042c8b323afe5f8422110509f51630fd202f6396f36fcbbf1ceda93398fd9fbc",
+ "saved_at": "2026-11-29T09:13:50.363Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-11-29 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 111884629）、Template:阪神タイガースの選手・スタッフ（版 111934731）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111874800）、Template:広島東洋カープの選手・スタッフ（版 111927802）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111824773）、Template:中日ドラゴンズの選手・スタッフ（版 111889195）、2026年の日本プロ野球（版 111934763）"
+   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 111884629）、Template:阪神タイガースの選手・スタッフ（版 111947500）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111874800）、Template:広島東洋カープの選手・スタッフ（版 111927802）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111824773）、Template:中日ドラゴンズの選手・スタッフ（版 111951267）、2026年の日本プロ野球（版 111951758）"
   },
   "titles": [
    {
@@ -1710,36 +1710,6 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "岩崎優",
-    "roster_type": "支配下"
-   },
-   {
-    "player_id": "w492e55373f",
-    "team_id": "T",
-    "name": "岩貞祐太",
-    "name_kana": null,
-    "number": "14",
-    "position": "投手",
-    "throws": null,
-    "bats": null,
-    "birth_date": null,
-    "from_date": null,
-    "to_date": null,
-    "wiki_title": "岩貞祐太",
-    "roster_type": "支配下"
-   },
-   {
-    "player_id": "w76046af159",
-    "team_id": "T",
-    "name": "西勇輝",
-    "name_kana": null,
-    "number": "16",
-    "position": "投手",
-    "throws": null,
-    "bats": null,
-    "birth_date": null,
-    "from_date": null,
-    "to_date": null,
-    "wiki_title": "西勇輝",
     "roster_type": "支配下"
    },
    {
