@@ -1,6 +1,6 @@
 {
- "hash": "927539846766bdda4b5e18373832a6200b2071e7f31fdd6ef3075161dca0cb6e",
- "saved_at": "2026-11-29T09:10:30.742Z",
+ "hash": "4a81f17276cdb8281fcc8ed4a94765a59e59797d7e34a3d45b2fe850c829e705",
+ "saved_at": "2026-11-29T22:32:37.749Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -817,7 +817,7 @@
    "salaryV": 2
   },
   "伊藤大海 (野球)": {
-   "revid": 111949620,
+   "revid": 111956761,
    "title": "伊藤大海 (野球)",
    "updatedThrough": 2026,
    "batting": null,
@@ -21529,7 +21529,7 @@
    "salaryV": 2
   },
   "佐藤直樹 (野球)": {
-   "revid": 111947262,
+   "revid": 111953379,
    "title": "佐藤直樹 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -21686,15 +21686,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "2700万円",
-    "yen": 27000000,
-    "year": 2026,
+    "text": "3300万円",
+    "yen": 33000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "2700万円",
      "yen": 27000000
+    },
+    "2027": {
+     "text": "3300万円",
+     "yen": 33000000
     }
    },
    "salaryV": 2
@@ -22441,7 +22445,7 @@
    "salaryV": 2
   },
   "髙橋光成": {
-   "revid": 111946808,
+   "revid": 111956898,
    "title": "髙橋光成",
    "updatedThrough": 2026,
    "batting": null,
@@ -23556,7 +23560,7 @@
    "salaryV": 2
   },
   "武内夏暉": {
-   "revid": 111782412,
+   "revid": 111953763,
    "title": "武内夏暉",
    "updatedThrough": 2026,
    "batting": null,
@@ -25484,7 +25488,7 @@
    "salaryV": 2
   },
   "平良海馬": {
-   "revid": 111951661,
+   "revid": 111956632,
    "title": "平良海馬",
    "updatedThrough": 2026,
    "batting": null,
@@ -35052,7 +35056,7 @@
    "salaryV": 2
   },
   "石川柊太": {
-   "revid": 111927079,
+   "revid": 111959280,
    "title": "石川柊太",
    "updatedThrough": 2025,
    "batting": null,
@@ -38004,7 +38008,7 @@
    "salaryV": 2
   },
   "澤田圭佑": {
-   "revid": 108881528,
+   "revid": 111956031,
    "title": "澤田圭佑",
    "updatedThrough": 2025,
    "batting": null,
@@ -60758,7 +60762,7 @@
    "salaryV": 2
   },
   "川瀬晃": {
-   "revid": 111927739,
+   "revid": 111958741,
    "title": "川瀬晃",
    "updatedThrough": 2025,
    "batting": [
@@ -61375,7 +61379,7 @@
    "salaryV": 2
   },
   "中村晃 (野球)": {
-   "revid": 111778889,
+   "revid": 111953472,
    "title": "中村晃 (野球)",
    "updatedThrough": 2026,
    "batting": [
