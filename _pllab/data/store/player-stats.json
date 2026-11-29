@@ -1,6 +1,6 @@
 {
- "hash": "102ab8c0cceb8bd728c282363908721d51b96768e6d4e1fdf0a619a1a09c406a",
- "saved_at": "2026-11-28T22:29:49.950Z",
+ "hash": "927539846766bdda4b5e18373832a6200b2071e7f31fdd6ef3075161dca0cb6e",
+ "saved_at": "2026-11-29T09:10:30.742Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -817,7 +817,7 @@
    "salaryV": 2
   },
   "伊藤大海 (野球)": {
-   "revid": 111943798,
+   "revid": 111949620,
    "title": "伊藤大海 (野球)",
    "updatedThrough": 2026,
    "batting": null,
@@ -5005,7 +5005,7 @@
    "salaryV": 2
   },
   "齋藤友貴哉": {
-   "revid": 111391680,
+   "revid": 111949087,
    "title": "齋藤友貴哉",
    "updatedThrough": 2025,
    "batting": null,
@@ -7843,7 +7843,7 @@
    "salaryV": 2
   },
   "水野達稀": {
-   "revid": 111920383,
+   "revid": 111950486,
    "title": "水野達稀",
    "updatedThrough": 2026,
    "batting": [
@@ -7989,7 +7989,7 @@
    "salaryV": 2
   },
   "中島卓也 (野球)": {
-   "revid": 111259241,
+   "revid": 111951545,
    "title": "中島卓也 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -8410,7 +8410,7 @@
    "salaryV": 2
   },
   "清宮幸太郎": {
-   "revid": 111915753,
+   "revid": 111949506,
    "title": "清宮幸太郎",
    "updatedThrough": 2026,
    "batting": [
@@ -10538,7 +10538,7 @@
    "salaryV": 2
   },
   "万波中正": {
-   "revid": 111866669,
+   "revid": 111947207,
    "title": "万波中正",
    "updatedThrough": 2026,
    "batting": [
@@ -10734,7 +10734,7 @@
    "salaryV": 2
   },
   "フランミル・レイエス": {
-   "revid": 111920425,
+   "revid": 111950971,
    "title": "フランミル・レイエス",
    "updatedThrough": 2026,
    "batting": [
@@ -16880,9 +16880,9 @@
    "salaryV": 2
   },
   "太田光 (野球)": {
-   "revid": 111825849,
+   "revid": 111946533,
    "title": "太田光 (野球)",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2019,
@@ -17057,6 +17057,31 @@
      "HBP": 5,
      "SO": 47,
      "GDP": 6,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 100,
+     "PA": 285,
+     "AB": 257,
+     "R": 19,
+     "H": 52,
+     "D": 7,
+     "T": 0,
+     "HR": 3,
+     "TB": 68,
+     "RBI": 18,
+     "SB": 0,
+     "CS": 1,
+     "SH": 7,
+     "SF": 2,
+     "BB": 18,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 70,
+     "GDP": 4,
      "valid": true
     }
    ],
@@ -18567,7 +18592,7 @@
    "salaryV": 2
   },
   "宗山塁": {
-   "revid": 111833176,
+   "revid": 111952210,
    "title": "宗山塁",
    "updatedThrough": 2026,
    "batting": [
@@ -21301,7 +21326,7 @@
    "salaryV": 2
   },
   "中島大輔 (野球)": {
-   "revid": 111570581,
+   "revid": 111947246,
    "title": "中島大輔 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -21504,9 +21529,9 @@
    "salaryV": 2
   },
   "佐藤直樹 (野球)": {
-   "revid": 109841869,
+   "revid": 111947262,
    "title": "佐藤直樹 (野球)",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2021,
@@ -21630,6 +21655,31 @@
      "IBB": 0,
      "HBP": 1,
      "SO": 72,
+     "GDP": 2,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 71,
+     "PA": 230,
+     "AB": 221,
+     "R": 26,
+     "H": 54,
+     "D": 13,
+     "T": 1,
+     "HR": 6,
+     "TB": 87,
+     "RBI": 19,
+     "SB": 4,
+     "CS": 0,
+     "SH": 0,
+     "SF": 2,
+     "BB": 7,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 70,
      "GDP": 2,
      "valid": true
     }
@@ -22391,7 +22441,7 @@
    "salaryV": 2
   },
   "髙橋光成": {
-   "revid": 111944165,
+   "revid": 111946808,
    "title": "髙橋光成",
    "updatedThrough": 2026,
    "batting": null,
@@ -25434,7 +25484,7 @@
    "salaryV": 2
   },
   "平良海馬": {
-   "revid": 111942213,
+   "revid": 111951661,
    "title": "平良海馬",
    "updatedThrough": 2026,
    "batting": null,
@@ -26045,7 +26095,7 @@
    "salaryV": 2
   },
   "小島大河": {
-   "revid": 111906671,
+   "revid": 111946416,
    "title": "小島大河",
    "updatedThrough": 2026,
    "batting": [
@@ -28171,7 +28221,7 @@
    "salaryV": 2
   },
   "タイラー・ネビン": {
-   "revid": 111890973,
+   "revid": 111949523,
    "title": "タイラー・ネビン",
    "updatedThrough": 2026,
    "batting": [
@@ -31531,7 +31581,7 @@
    "salaryV": 2
   },
   "西川愛也": {
-   "revid": 111302984,
+   "revid": 111947402,
    "title": "西川愛也",
    "updatedThrough": 2026,
    "batting": [
@@ -34430,7 +34480,7 @@
    "salaryV": 2
   },
   "石垣元気": {
-   "revid": 111655585,
+   "revid": 111951406,
    "title": "石垣元気",
    "updatedThrough": 2026,
    "batting": null,
@@ -39159,9 +39209,9 @@
    "salaryV": 2
   },
   "佐藤都志也": {
-   "revid": 111920281,
+   "revid": 111946312,
    "title": "佐藤都志也",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2020,
@@ -39311,6 +39361,31 @@
      "HBP": 4,
      "SO": 42,
      "GDP": 1,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 132,
+     "PA": 462,
+     "AB": 405,
+     "R": 42,
+     "H": 91,
+     "D": 16,
+     "T": 0,
+     "HR": 18,
+     "TB": 161,
+     "RBI": 57,
+     "SB": 1,
+     "CS": 0,
+     "SH": 1,
+     "SF": 3,
+     "BB": 48,
+     "IBB": 1,
+     "HBP": 5,
+     "SO": 95,
+     "GDP": 3,
      "valid": true
     }
    ],
@@ -40981,9 +41056,9 @@
    "salaryV": 2
   },
   "立松由宇": {
-   "revid": 111101620,
+   "revid": 111947679,
    "title": "立松由宇",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2025,
@@ -41009,6 +41084,31 @@
      "SO": 3,
      "GDP": 0,
      "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 3,
+     "PA": 6,
+     "AB": 6,
+     "R": 0,
+     "H": 2,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 2,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 2,
+     "GDP": 1,
+     "valid": true
     }
    ],
    "pitching": null,
@@ -41027,10 +41127,36 @@
    "salaryV": 2
   },
   "櫻井ユウヤ": {
-   "revid": 111834146,
+   "revid": 111947590,
    "title": "櫻井ユウヤ",
-   "updatedThrough": null,
-   "batting": null,
+   "updatedThrough": 2026,
+   "batting": [
+    {
+     "year": 2026,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 6,
+     "PA": 12,
+     "AB": 12,
+     "R": 0,
+     "H": 1,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 1,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 7,
+     "GDP": 1,
+     "valid": true
+    }
+   ],
    "pitching": null,
    "salary": {
     "text": "600万円",
@@ -41047,7 +41173,7 @@
    "salaryV": 2
   },
   "小川龍成": {
-   "revid": 111779901,
+   "revid": 111949271,
    "title": "小川龍成",
    "updatedThrough": 2026,
    "batting": [
@@ -41806,9 +41932,9 @@
    "salaryV": 2
   },
   "藤原恭大": {
-   "revid": 111730922,
+   "revid": 111947012,
    "title": "藤原恭大",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2019,
@@ -41983,6 +42109,31 @@
      "HBP": 6,
      "SO": 80,
      "GDP": 3,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 108,
+     "PA": 467,
+     "AB": 407,
+     "R": 58,
+     "H": 103,
+     "D": 13,
+     "T": 2,
+     "HR": 8,
+     "TB": 144,
+     "RBI": 40,
+     "SB": 12,
+     "CS": 4,
+     "SH": 0,
+     "SF": 1,
+     "BB": 46,
+     "IBB": 1,
+     "HBP": 13,
+     "SO": 91,
+     "GDP": 8,
      "valid": true
     }
    ],
@@ -42498,7 +42649,7 @@
    "salaryV": 2
   },
   "西川史礁": {
-   "revid": 111934212,
+   "revid": 111946760,
    "title": "西川史礁",
    "updatedThrough": 2026,
    "batting": [
@@ -50689,7 +50840,7 @@
    "salaryV": 2
   },
   "若月健矢": {
-   "revid": 111839744,
+   "revid": 111946390,
    "title": "若月健矢",
    "updatedThrough": 2026,
    "batting": [
@@ -52357,7 +52508,7 @@
    "salaryV": 2
   },
   "太田椋": {
-   "revid": 111846302,
+   "revid": 111949046,
    "title": "太田椋",
    "updatedThrough": 2026,
    "batting": [
@@ -54414,7 +54565,7 @@
    "salaryV": 2
   },
   "西川龍馬": {
-   "revid": 111929700,
+   "revid": 111947302,
    "title": "西川龍馬",
    "updatedThrough": 2026,
    "batting": [
@@ -55023,7 +55174,7 @@
    "salaryV": 2
   },
   "池田陵真": {
-   "revid": 111120891,
+   "revid": 111951642,
    "title": "池田陵真",
    "updatedThrough": 2025,
    "batting": [
@@ -56080,7 +56231,7 @@
    "salaryV": 2
   },
   "清水武蔵": {
-   "revid": 108910462,
+   "revid": 111947278,
    "title": "清水武蔵",
    "updatedThrough": 2024,
    "batting": null,
@@ -61645,7 +61796,7 @@
    "salaryV": 2
   },
   "牧原大成": {
-   "revid": 111943578,
+   "revid": 111949303,
    "title": "牧原大成",
    "updatedThrough": 2026,
    "batting": [
@@ -64645,9 +64796,9 @@
    "salaryV": 2
   },
   "川村友斗": {
-   "revid": 111927746,
+   "revid": 111947378,
    "title": "川村友斗",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2024,
@@ -64696,6 +64847,31 @@
      "IBB": 0,
      "HBP": 0,
      "SO": 3,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 103,
+     "PA": 45,
+     "AB": 42,
+     "R": 14,
+     "H": 4,
+     "D": 1,
+     "T": 0,
+     "HR": 0,
+     "TB": 5,
+     "RBI": 1,
+     "SB": 2,
+     "CS": 2,
+     "SH": 1,
+     "SF": 0,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 11,
      "GDP": 0,
      "valid": true
     }
@@ -65278,7 +65454,7 @@
    "salaryV": 2
   },
   "ジョナサン・モレノ": {
-   "revid": 111892364,
+   "revid": 111951276,
    "title": "福岡ソフトバンクホークスの選手一覧",
    "updatedThrough": null,
    "batting": null,

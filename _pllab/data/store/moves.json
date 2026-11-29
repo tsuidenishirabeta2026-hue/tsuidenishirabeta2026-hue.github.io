@@ -1,15 +1,107 @@
 {
- "hash": "333b100e8667ff937eff462abf99ff8a5019a1a38f71cfec4f3361fc4577b4a4",
- "saved_at": "2026-11-28T12:49:03.423Z",
+ "hash": "295ff3dc15facead1e22f96d8a9e5cb53f267abc6afe708852261b5d9da1d986",
+ "saved_at": "2026-11-29T09:11:06.691Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111934763,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111934763",
-   "count": 252
+   "revid": 111951758,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111951758",
+   "count": 256
   }
  ],
  "events": [
+  {
+   "date": "2026-11-29",
+   "text": "福岡ソフトバンクホークスは、U-15メキシコ代表の投手のホセ・パチェコと育成契約で合意したと発表。背番号は172。",
+   "details": [],
+   "teams": [
+    "H"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tokyo-sports.co.jp/articles/-/411508",
+     "site": "東スポWeb",
+     "date": "2026-11-29"
+    },
+    {
+     "url": "https://full-count.jp/2026/11/29/post2051905/",
+     "site": "Full-Count",
+     "date": "2026-11-29"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "北海道日本ハムファイターズは、新入団選手の背番号を以下の通り発表。",
+   "details": [
+    "菰田陽生：22",
+    "牟禮翔：41",
+    "末吉良丞：43",
+    "加藤宇：59",
+    "岡本翔斗：65",
+    "岡田光平：112",
+    "藤井悠貴：123",
+    "半杭奏太：125",
+    "小島慎也：113",
+    "今津慶介：114"
+   ],
+   "teams": [
+    "F"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202611290000929.html",
+     "site": "日刊スポーツ",
+     "date": "2026-11-29"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "オリックス・バファローズは、新入団選手の背番号を以下の通り発表。",
+   "details": [
+    "角田楓斗：12",
+    "仲居慎：20",
+    "春山陽登：55",
+    "近藤琉唯斗：63",
+    "野村亮輔：56",
+    "千葉汐凱：57",
+    "黒川凌大：011",
+    "井尻琉斗：012",
+    "吉田健吾：013",
+    "河田ハウエルエバン盛児：014",
+    "若藤季柊：015",
+    "菅原大奨：016"
+   ],
+   "teams": [
+    "B"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sanspo.com/article/20261129-JCQX77TRURGVNGP2KQKHR65C2E/?outputType=theme_buffaloes",
+     "site": "サンスポ",
+     "date": "2026-11-29"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-11-28",
    "text": "阪神タイガースは、オリックス・バファローズから国内FA権を行使していた中川圭太と契約合意したことを発表。",
@@ -24,6 +116,51 @@
    "sources": [
     {
      "url": "https://www.nikkansports.com/baseball/news/202611280000039.html",
+     "site": "日刊スポーツ",
+     "date": "2026-11-28"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "（現地時間）埼玉西武ライオンズから海外FA権を行使していた高橋光成が、アリゾナ・ダイヤモンドバックスと1年契約。",
+   "details": [],
+   "teams": [
+    "L"
+   ],
+   "categories": [
+    "FA"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sanspo.com/article/20261129-XKYDZQSIFFLVNC367D7JO4Z73Y/?outputType=theme_mlb",
+     "site": "サンスポ",
+     "date": "2026-11-29"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-27",
+   "text": "（現地時間）阪神タイガースからポスティングシステムを利用していた佐藤輝明が、シカゴ・カブスと6年契約。また、同様のシステムを埼玉西武ライオンズから利用していた平良海馬が、トロント・ブルージェイズと5年契約。",
+   "details": [],
+   "teams": [
+    "L"
+   ],
+   "categories": [
+    "ポスティング・海外"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/mlb/news/202611250000276.html",
+     "site": "Full-Count",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/mlb/news/202611280000044.html",
      "site": "日刊スポーツ",
      "date": "2026-11-28"
     }
@@ -86,23 +223,16 @@
   },
   {
    "date": "2026-11-27",
-   "text": "（現地時間）埼玉西武ライオンズから海外FA権を行使していた髙橋光成が、アリゾナ・ダイヤモンドバックスと契約合意。また、北海道日本ハムファイターズからポスティングシステムを使用していた伊藤大海が、シカゴ・カブスと契約合意。",
+   "text": "北海道日本ハムファイターズからポスティングシステムを使用していた伊藤大海が、シカゴ・カブスと契約合意。",
    "details": [],
    "teams": [
-    "F",
-    "L"
+    "F"
    ],
    "categories": [
-    "FA",
     "ポスティング・海外",
     "獲得・入団・契約"
    ],
    "sources": [
-    {
-     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/28/articles/20261128s00001173070000c.html",
-     "site": "スポニチ Sponichi Annex",
-     "date": null
-    },
     {
      "url": "https://hochi.news/articles/20261122-OHT1T51354.html",
      "site": "スポーツ報知",
@@ -219,32 +349,6 @@
      "url": "https://www.sponichi.co.jp/baseball/news/2026/11/24/articles/20261124s00001173176000c.html#goog_rewarded",
      "site": "スポニチアネックス",
      "date": "2026-11-24"
-    }
-   ],
-   "origin": "wikipedia",
-   "article": "2026年の日本プロ野球"
-  },
-  {
-   "date": "2026-11-24",
-   "text": "（現地時間）阪神タイガースからポスティングシステムを利用していた佐藤輝明が、シカゴ・カブスと契約合意。また、同様のシステムを埼玉西武ライオンズから利用していた平良海馬が、トロント・ブルージェイズと契約合意。",
-   "details": [],
-   "teams": [
-    "L"
-   ],
-   "categories": [
-    "ポスティング・海外",
-    "獲得・入団・契約"
-   ],
-   "sources": [
-    {
-     "url": "https://www.nikkansports.com/baseball/mlb/news/202611250000276.html",
-     "site": "日刊スポーツ",
-     "date": "2026-11-25"
-    },
-    {
-     "url": "https://www.chunichi.co.jp/article/1344264",
-     "site": "中日スポーツ・東京中日スポーツ",
-     "date": "2026-11-25"
     }
    ],
    "origin": "wikipedia",
