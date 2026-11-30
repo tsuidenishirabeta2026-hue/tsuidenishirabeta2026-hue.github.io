@@ -1,11 +1,11 @@
 {
- "last_attempt_at": "2026-11-30T15:02:05.598Z",
- "last_success_at": "2026-11-30T15:02:05.598Z",
+ "last_attempt_at": "2026-11-30T22:54:38.258Z",
+ "last_success_at": "2026-11-30T22:54:38.258Z",
  "last_result": "updated",
  "last_error": null,
  "last_error_details": [],
  "consecutive_failures": 0,
  "articles": 514,
  "parsed": 360,
- "fetched": 14
+ "fetched": 6
 }
