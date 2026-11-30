@@ -1,15 +1,83 @@
 {
- "hash": "295ff3dc15facead1e22f96d8a9e5cb53f267abc6afe708852261b5d9da1d986",
- "saved_at": "2026-11-29T09:11:06.691Z",
+ "hash": "da35b4faccd3201f9ef31574500604ae182ecf605b9c028b282cef88e12e2834",
+ "saved_at": "2026-11-30T15:03:03.658Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111951758,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111951758",
-   "count": 256
+   "revid": 111966632,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111966632",
+   "count": 259
   }
  ],
  "events": [
+  {
+   "date": "2026-11-30",
+   "text": "千葉ロッテマリーンズは、広島東洋カープから国内FA権を行使していた坂倉将吾の獲得を発表。",
+   "details": [],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "FA",
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/30/articles/20261130s00001173082000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "オリックス・バファローズは、アンダーソン・エスピノーザ、アンドレス・マチャドと来季契約に合意したと発表。",
+   "details": [],
+   "teams": [
+    "B"
+   ],
+   "categories": [
+    "その他"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/30/articles/20261130s00001173159000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "埼玉西武ライオンズは、浜屋将太の背番号を90→42に変更すること、背番号が未定だった白崎浩之打撃コーチの背番号が90に決まったことを発表。また、ドイツ出身の外野手のルー・ヘルミグと育成契約を締結したことを発表。背番号は142。",
+   "details": [],
+   "teams": [
+    "L"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "首脳陣",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://news.ntv.co.jp/category/sports/d62a8bd3bc3a40e398c7659a38b5a9ec",
+     "site": "日テレNEWS NNN",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202611300001487.html",
+     "site": "日刊スポーツ",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-11-29",
    "text": "福岡ソフトバンクホークスは、U-15メキシコ代表の投手のホセ・パチェコと育成契約で合意したと発表。背番号は172。",
@@ -125,7 +193,7 @@
   },
   {
    "date": "2026-11-28",
-   "text": "（現地時間）埼玉西武ライオンズから海外FA権を行使していた高橋光成が、アリゾナ・ダイヤモンドバックスと1年契約。",
+   "text": "（現地時間）埼玉西武ライオンズから海外FA権を行使していた髙橋光成が、アリゾナ・ダイヤモンドバックスと1年契約。",
    "details": [],
    "teams": [
     "L"

@@ -1,6 +1,6 @@
 {
- "hash": "67f41f8024baef30efecfb75baaa78fdcfc8194ee431fd89eb92afc62310584b",
- "saved_at": "2026-11-29T22:32:36.428Z",
+ "hash": "28743b06989f3c3d743d0cd4247a940c68873ecffba860dffbb3e4459939491f",
+ "saved_at": "2026-11-30T15:02:05.109Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-11-30",
+     "as_of_date": "2026-12-01",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-11-30 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 111909239）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111896639）、Template:埼玉西武ライオンズの選手・スタッフ（版 111911702）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111835881）、Template:オリックス・バファローズの選手・スタッフ（版 111923772）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111885871）、2026年の日本プロ野球（版 111951758）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-01 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 111909239）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111896639）、Template:埼玉西武ライオンズの選手・スタッフ（版 111966485）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111961888）、Template:オリックス・バファローズの選手・スタッフ（版 111923772）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111885871）、2026年の日本プロ野球（版 111966632）"
     },
     "titles": [
      {
@@ -3010,6 +3010,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "wa5bb0f668b",
+      "team_id": "L",
+      "name": "浜屋将太",
+      "name_kana": null,
+      "number": "42",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "浜屋将太",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w51401f2a1c",
       "team_id": "L",
       "name": "羽田慎之介",
@@ -3217,21 +3232,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "佐藤爽",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "wa5bb0f668b",
-      "team_id": "L",
-      "name": "浜屋将太",
-      "name_kana": null,
-      "number": "90",
-      "position": "投手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "浜屋将太",
       "roster_type": "支配下"
      },
      {
@@ -3940,21 +3940,6 @@
       "roster_type": "育成"
      },
      {
-      "player_id": "wd46014689e",
-      "team_id": "L",
-      "name": "フレッド",
-      "name_kana": null,
-      "number": "142",
-      "position": "投手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "チャッゼ・フレッド",
-      "roster_type": "育成"
-     },
-     {
       "player_id": "w1f7e8b8467",
       "team_id": "L",
       "name": "ゴンザレス",
@@ -4255,18 +4240,18 @@
       "roster_type": "育成"
      },
      {
-      "player_id": "wb725dc70d5",
+      "player_id": "w61d4436865",
       "team_id": "L",
-      "name": "カルロス",
+      "name": "ヘルミグ",
       "name_kana": null,
-      "number": "143",
+      "number": "142",
       "position": "外野手",
       "throws": null,
       "bats": null,
       "birth_date": null,
       "from_date": null,
       "to_date": null,
-      "wiki_title": "カルロス・トーバー",
+      "wiki_title": "ルー・ヘルミグ",
       "roster_type": "育成"
      },
      {

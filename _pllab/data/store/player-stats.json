@@ -1,6 +1,6 @@
 {
- "hash": "4a81f17276cdb8281fcc8ed4a94765a59e59797d7e34a3d45b2fe850c829e705",
- "saved_at": "2026-11-29T22:32:37.749Z",
+ "hash": "09c1819b6a14bfea352a98aa8dee9ebd2f282d40a48bd400c699da664f7bb8fb",
+ "saved_at": "2026-11-30T15:02:05.598Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -817,7 +817,7 @@
    "salaryV": 2
   },
   "伊藤大海 (野球)": {
-   "revid": 111956761,
+   "revid": 111967332,
    "title": "伊藤大海 (野球)",
    "updatedThrough": 2026,
    "batting": null,
@@ -3223,7 +3223,7 @@
    "salaryV": 2
   },
   "タナー・レイニー": {
-   "revid": 111925693,
+   "revid": 111960378,
    "title": "タナー・レイニー",
    "updatedThrough": 2026,
    "batting": null,
@@ -7843,7 +7843,7 @@
    "salaryV": 2
   },
   "水野達稀": {
-   "revid": 111950486,
+   "revid": 111968581,
    "title": "水野達稀",
    "updatedThrough": 2026,
    "batting": [
@@ -9196,7 +9196,7 @@
    "salaryV": 2
   },
   "常谷拓輝": {
-   "revid": 111822648,
+   "revid": 111966711,
    "title": "常谷拓輝",
    "updatedThrough": null,
    "batting": null,
@@ -21529,7 +21529,7 @@
    "salaryV": 2
   },
   "佐藤直樹 (野球)": {
-   "revid": 111953379,
+   "revid": 111963470,
    "title": "佐藤直樹 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -22182,7 +22182,7 @@
    "salaryV": 2
   },
   "水上桂": {
-   "revid": 109527957,
+   "revid": 111960893,
    "title": "水上桂",
    "updatedThrough": null,
    "batting": null,
@@ -24327,6 +24327,135 @@
    },
    "salaryV": 2
   },
+  "浜屋将太": {
+   "revid": 111963096,
+   "title": "浜屋将太",
+   "updatedThrough": 2025,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2020,
+     "team": "西武",
+     "team_id": "L",
+     "G": 12,
+     "GS": 8,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 3,
+     "L": 3,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 217,
+     "outs": 152,
+     "H": 48,
+     "HR": 7,
+     "BB": 21,
+     "IBB": 0,
+     "HBP": 3,
+     "SO": 23,
+     "WP": 1,
+     "BK": 0,
+     "R": 30,
+     "ER": 28,
+     "valid": true
+    },
+    {
+     "year": 2021,
+     "team": "西武",
+     "team_id": "L",
+     "G": 8,
+     "GS": 8,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 6,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 174,
+     "outs": 110,
+     "H": 39,
+     "HR": 8,
+     "BB": 26,
+     "IBB": 0,
+     "HBP": 4,
+     "SO": 26,
+     "WP": 4,
+     "BK": 0,
+     "R": 27,
+     "ER": 27,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "西武",
+     "team_id": "L",
+     "G": 1,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 15,
+     "outs": 7,
+     "H": 3,
+     "HR": 0,
+     "BB": 3,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 1,
+     "WP": 0,
+     "BK": 0,
+     "R": 4,
+     "ER": 3,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "西武",
+     "team_id": "L",
+     "G": 16,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 60,
+     "outs": 42,
+     "H": 13,
+     "HR": 0,
+     "BB": 10,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 12,
+     "WP": 1,
+     "BK": 0,
+     "R": 8,
+     "ER": 7,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "750万円",
+    "yen": 7500000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "750万円",
+     "yen": 7500000
+    }
+   },
+   "salaryV": 2
+  },
   "羽田慎之介": {
    "revid": 111783071,
    "title": "羽田慎之介",
@@ -24864,7 +24993,7 @@
    "salaryV": 2
   },
   "篠原響": {
-   "revid": 111782470,
+   "revid": 111965113,
    "title": "篠原響",
    "updatedThrough": 2026,
    "batting": null,
@@ -25965,135 +26094,6 @@
     "2026": {
      "text": "400万円",
      "yen": 4000000
-    }
-   },
-   "salaryV": 2
-  },
-  "浜屋将太": {
-   "revid": 109338387,
-   "title": "浜屋将太",
-   "updatedThrough": 2025,
-   "batting": null,
-   "pitching": [
-    {
-     "year": 2020,
-     "team": "西武",
-     "team_id": "L",
-     "G": 12,
-     "GS": 8,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 3,
-     "L": 3,
-     "SV": 0,
-     "HLD": 0,
-     "BF": 217,
-     "outs": 152,
-     "H": 48,
-     "HR": 7,
-     "BB": 21,
-     "IBB": 0,
-     "HBP": 3,
-     "SO": 23,
-     "WP": 1,
-     "BK": 0,
-     "R": 30,
-     "ER": 28,
-     "valid": true
-    },
-    {
-     "year": 2021,
-     "team": "西武",
-     "team_id": "L",
-     "G": 8,
-     "GS": 8,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 1,
-     "L": 6,
-     "SV": 0,
-     "HLD": 0,
-     "BF": 174,
-     "outs": 110,
-     "H": 39,
-     "HR": 8,
-     "BB": 26,
-     "IBB": 0,
-     "HBP": 4,
-     "SO": 26,
-     "WP": 4,
-     "BK": 0,
-     "R": 27,
-     "ER": 27,
-     "valid": true
-    },
-    {
-     "year": 2024,
-     "team": "西武",
-     "team_id": "L",
-     "G": 1,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 0,
-     "L": 0,
-     "SV": 0,
-     "HLD": 0,
-     "BF": 15,
-     "outs": 7,
-     "H": 3,
-     "HR": 0,
-     "BB": 3,
-     "IBB": 0,
-     "HBP": 1,
-     "SO": 1,
-     "WP": 0,
-     "BK": 0,
-     "R": 4,
-     "ER": 3,
-     "valid": true
-    },
-    {
-     "year": 2025,
-     "team": "西武",
-     "team_id": "L",
-     "G": 16,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 0,
-     "L": 0,
-     "SV": 0,
-     "HLD": 0,
-     "BF": 60,
-     "outs": 42,
-     "H": 13,
-     "HR": 0,
-     "BB": 10,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 12,
-     "WP": 1,
-     "BK": 0,
-     "R": 8,
-     "ER": 7,
-     "valid": true
-    }
-   ],
-   "salary": {
-    "text": "750万円",
-    "yen": 7500000,
-    "year": 2026,
-    "note": ""
-   },
-   "salaryHistory": {
-    "2026": {
-     "text": "750万円",
-     "yen": 7500000
     }
    },
    "salaryV": 2
@@ -33827,7 +33827,7 @@
    "salaryV": 2
   },
   "小島和哉": {
-   "revid": 111943915,
+   "revid": 111969316,
    "title": "小島和哉",
    "updatedThrough": 2026,
    "batting": null,
@@ -42724,7 +42724,7 @@
    "salaryV": 2
   },
   "グレゴリー・ポランコ": {
-   "revid": 111882981,
+   "revid": 111964987,
    "title": "グレゴリー・ポランコ",
    "updatedThrough": 2025,
    "batting": [
@@ -59986,7 +59986,7 @@
    "salaryV": 2
   },
   "渡邉陸": {
-   "revid": 111538861,
+   "revid": 111968752,
    "title": "渡邉陸",
    "updatedThrough": 2025,
    "batting": [
@@ -60762,7 +60762,7 @@
    "salaryV": 2
   },
   "川瀬晃": {
-   "revid": 111958741,
+   "revid": 111964950,
    "title": "川瀬晃",
    "updatedThrough": 2025,
    "batting": [
@@ -65308,7 +65308,7 @@
    "salaryV": 2
   },
   "曽布川ザイレン": {
-   "revid": 111791760,
+   "revid": 111966450,
    "title": "曽布川ザイレン",
    "updatedThrough": null,
    "batting": null,
@@ -65458,7 +65458,7 @@
    "salaryV": 2
   },
   "ジョナサン・モレノ": {
-   "revid": 111951276,
+   "revid": 111960288,
    "title": "福岡ソフトバンクホークスの選手一覧",
    "updatedThrough": null,
    "batting": null,
