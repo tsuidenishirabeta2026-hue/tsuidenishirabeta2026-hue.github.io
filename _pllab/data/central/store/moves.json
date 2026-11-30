@@ -1,15 +1,105 @@
 {
- "hash": "0f2bc126d0d9bcb7f772dedff33d2aa560f7625d276e7634cd3ed2ea00a2276d",
- "saved_at": "2026-11-29T09:14:18.714Z",
+ "hash": "0e215db5486b7d36126280d80178773ed4860dbd19987d544faeb7bdec27661d",
+ "saved_at": "2026-11-30T15:10:00.827Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111951758,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111951758",
-   "count": 249
+   "revid": 111966632,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111966632",
+   "count": 253
   }
  ],
  "events": [
+  {
+   "date": "2026-11-30",
+   "text": "千葉ロッテマリーンズは、広島東洋カープから国内FA権を行使していた坂倉将吾の獲得を発表。",
+   "details": [],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "FA",
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/30/articles/20261130s00001173082000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "阪神タイガースは、ラファエル・ドリス、イーストン・ルーカス、アンダーソン・セベリーノと来季契約に合意したことと、2023年まで在籍し、その後は社会人野球の三菱重工Westに所属していた北條史也が現役を引退し、アカデミーコーチに就任することを発表。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "現役引退",
+    "首脳陣"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202611300000513.html",
+     "site": "日刊スポーツ",
+     "date": "2026-11-30"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/30/articles/20261128s00001003162000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "広島東洋カープから国内FA権を行使していた床田寛樹が、球団残留を表明。",
+   "details": [],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "FA"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/30/articles/20261130s00001173124000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "東京ヤクルトスワローズは、巨人を戦力外になっていた山田龍聖を育成契約で獲得したことを発表。背番号は014。",
+   "details": [],
+   "teams": [
+    "G",
+    "S"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/11/30/articles/20261130s00001173124000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-11-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-11-29",
    "text": "中日ドラゴンズは、前ボストン・レッドソックス傘下の投手のサム・マクウィリアムズと、前ロサンゼルス・ドジャースの外野手のライアン・ウォードを獲得したことを発表。",
