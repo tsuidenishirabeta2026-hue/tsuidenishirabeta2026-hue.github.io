@@ -1,15 +1,107 @@
 {
- "hash": "0e215db5486b7d36126280d80178773ed4860dbd19987d544faeb7bdec27661d",
- "saved_at": "2026-11-30T15:10:00.827Z",
+ "hash": "9220833ce2dd6cb3333e2a25333e3bc03a2bb812ecb7d8f2ae5312c68fdc0b91",
+ "saved_at": "2026-12-01T14:07:01.257Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111966632,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111966632",
-   "count": 253
+   "revid": 111980778,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111980778",
+   "count": 257
   }
  ],
  "events": [
+  {
+   "date": "2026-12-01",
+   "text": "広島東洋カープから戦力外通告を受けていた日髙暖己が、今季限りでの現役引退を表明。今後は野球関連の職業に就職予定。",
+   "details": [],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.daily.co.jp/baseball/carp/2026/12/01/0021091074.shtml",
+     "site": "デイリースポーツ",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "阪神タイガースは、新加入の上林誠知の入団会見を行い、背番号を51と発表。また、早川太貴が背番号を51→57に変更することを発表。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261201-OHT1T51206.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://hochi.news/articles/20261201-OHT1T51183.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "横浜DeNAベイスターズは、石田裕太郎の背番号を54→18に変更することを発表。",
+   "details": [],
+   "teams": [
+    "DB"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/01/articles/20261201s00001173241000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "読売ジャイアンツは、門脇誠の背番号を5→38に、代木大和の背番号を25→48にそれぞれ変更することを発表。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612010001453.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.daily.co.jp/baseball/2026/12/01/0021093384.shtml",
+     "site": "デイリースポーツ",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-11-30",
    "text": "千葉ロッテマリーンズは、広島東洋カープから国内FA権を行使していた坂倉将吾の獲得を発表。",
