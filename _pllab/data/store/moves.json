@@ -1,15 +1,150 @@
 {
- "hash": "da35b4faccd3201f9ef31574500604ae182ecf605b9c028b282cef88e12e2834",
- "saved_at": "2026-11-30T15:03:03.658Z",
+ "hash": "b44e149ced01bc088e1a24932f7f9b8748f83a2fa3177bf3af940cb2143e1acb",
+ "saved_at": "2026-12-01T14:15:03.822Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111966632,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111966632",
-   "count": 259
+   "revid": 111980778,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111980778",
+   "count": 264
   }
  ],
  "events": [
+  {
+   "date": "2026-12-01",
+   "text": "千葉ロッテマリーンズは、アンドレ・ジャクソン、ジョーイ・ルケーシーとの来季契約が合意に達したと発表。",
+   "details": [],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612010000514.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "東北楽天ゴールデンイーグルスは、戦力外としていた渡辺翔太と育成契約を締結したことを発表。また、番号未定だった選手・コーチの背番号、及び背番号変更を以下の通り発表。",
+   "details": [
+    "佐藤直樹：38→33",
+    "柴田大地：71→38",
+    "田中千晴：29→54",
+    "吉野創士：78→63",
+    "中込陽翔：26→64",
+    "大江竜聖：61",
+    "堀岡隼人：121",
+    "梅林優貴：127",
+    "渡辺翔太：31→131",
+    "金子京介：98→134",
+    "古賀康誠：61→161",
+    "林優樹：64→164",
+    "石原彪：70→170",
+    "大栄利哉：72→172",
+    "玉木朋孝内野守備走塁コーチ：78",
+    "小笠原道大打撃コーチ：87",
+    "辛島航投手コーチ：98"
+   ],
+   "teams": [
+    "E"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "首脳陣",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.baseballchannel.jp/npb/303883/",
+     "site": "スポニチアネックス",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/01/articles/20261201s00001173132000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "福岡ソフトバンクホークスから戦力外通告を受けていた田上奏大が、今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "H"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/01/post2052838/",
+     "site": "Full-Count",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "オリックス・バファローズは、戦力外としていた横山楓と育成で再契約したことを発表。背番号は52→123。また、山中稜真が来季から登録を捕手から外野手に変更することを表明。",
+   "details": [],
+   "teams": [
+    "B"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261201-OHT1T51103.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-01"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612010001023.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "埼玉西武ライオンズは、戦力外としていた中村祐太と育成契約を締結したことを発表。背番号は58→116。",
+   "details": [],
+   "teams": [
+    "L"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://news.ntv.co.jp/category/sports/4c12214fb3bb4f84882e37ccb365d639",
+     "site": "日テレNEWS NNN",
+     "date": "2026-12-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-11-30",
    "text": "千葉ロッテマリーンズは、広島東洋カープから国内FA権を行使していた坂倉将吾の獲得を発表。",
