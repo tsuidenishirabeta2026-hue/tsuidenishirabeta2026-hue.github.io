@@ -1,6 +1,6 @@
 {
- "hash": "cee4cd0fb0e1b0040afaf6a65c5e5d36943cd7470707fbabb88d6dab0c2e8900",
- "saved_at": "2026-12-01T14:14:25.508Z",
+ "hash": "148f9aa3dd1cd7418a7dcd36505d9d4bc6e5bd9309e2c7afc4ac5c269d7a97cb",
+ "saved_at": "2026-12-01T23:29:08.141Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-01",
+     "as_of_date": "2026-12-02",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-01 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 111909239）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111974631）、Template:埼玉西武ライオンズの選手・スタッフ（版 111979979）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111961888）、Template:オリックス・バファローズの選手・スタッフ（版 111976094）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111885871）、2026年の日本プロ野球（版 111980778）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-02 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 111909239）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111974631）、Template:埼玉西武ライオンズの選手・スタッフ（版 111979979）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111961888）、Template:オリックス・バファローズの選手・スタッフ（版 111976094）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111982184）、2026年の日本プロ野球（版 111980778）"
     },
     "titles": [
      {
@@ -7747,21 +7747,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "笹川吉康",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "w54071067eb",
-      "team_id": "H",
-      "name": "緒方理貢",
-      "name_kana": null,
-      "number": "57",
-      "position": "外野手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "緒方理貢",
       "roster_type": "支配下"
      },
      {
