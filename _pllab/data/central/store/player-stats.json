@@ -1,6 +1,6 @@
 {
- "hash": "1eb83b93eca37dd977e76d118d4f10773d193b860f6424f699c64d32f5a1585e",
- "saved_at": "2026-12-01T14:06:04.367Z",
+ "hash": "7247d85983e7b6d028a00ad4a9048d68c9d7a7a88548523d00206e9ed1417151",
+ "saved_at": "2026-12-01T23:31:12.008Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -1851,7 +1851,7 @@
    "salaryV": 2
   },
   "山城京平": {
-   "revid": 111936124,
+   "revid": 111985293,
    "title": "山城京平",
    "updatedThrough": 2026,
    "batting": null,
@@ -5208,7 +5208,7 @@
    "salaryV": 2
   },
   "小笠原慎之介": {
-   "revid": 111979313,
+   "revid": 111982303,
    "title": "小笠原慎之介",
    "updatedThrough": 2026,
    "batting": null,
@@ -8010,7 +8010,7 @@
    "salaryV": 2
   },
   "門脇誠": {
-   "revid": 111980598,
+   "revid": 111982407,
    "title": "門脇誠",
    "updatedThrough": 2026,
    "batting": [
@@ -19659,7 +19659,7 @@
    "salaryV": 2
   },
   "東克樹": {
-   "revid": 111851800,
+   "revid": 111982373,
    "title": "東克樹",
    "updatedThrough": 2026,
    "batting": null,
@@ -39110,7 +39110,7 @@
    "salaryV": 2
   },
   "小林結太": {
-   "revid": 111981558,
+   "revid": 111982381,
    "title": "小林結太",
    "updatedThrough": null,
    "batting": null,
