@@ -1,6 +1,6 @@
 {
- "hash": "0019f1f69188f6c49d58cb5719706362f774d1512fd139a611db3ec0f8cc73fc",
- "saved_at": "2026-12-02T14:28:48.799Z",
+ "hash": "56f60a7bb238fd6343861743dcdcca1b40a27802b9cd100dbe0e7506af518fcb",
+ "saved_at": "2026-12-02T23:41:55.159Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-02",
+     "as_of_date": "2026-12-03",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-02 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 111987791）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111987845）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111987911）、Template:オリックス・バファローズの選手・スタッフ（版 111987944）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111993177）、2026年の日本プロ野球（版 111991767）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-03 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 111987791）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111987845）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111995905）、Template:オリックス・バファローズの選手・スタッフ（版 111987944）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111993177）、2026年の日本プロ野球（版 111991767）"
     },
     "titles": [
      {
@@ -4117,21 +4117,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "毛利海大",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "w38a395665d",
-      "team_id": "M",
-      "name": "小島和哉",
-      "name_kana": null,
-      "number": "14",
-      "position": "投手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "小島和哉",
       "roster_type": "支配下"
      },
      {
