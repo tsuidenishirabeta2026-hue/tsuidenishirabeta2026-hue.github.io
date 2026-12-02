@@ -97,3 +97,6 @@
 {"at":"2026-12-02T14:41:43.844Z","result":"unchanged","source":"wikipedia","season":2026,"as_of":"2026-12-02","warnings":0}
 {"at":"2026-12-02T14:41:44.278Z","kind":"player-stats","result":"unchanged","articles":403,"parsed":327,"fetched":0}
 {"at":"2026-12-02T14:42:08.964Z","kind":"moves","result":"unchanged","events":261,"revids":[111991767]}
+{"at":"2026-12-02T23:43:51.845Z","result":"updated","source":"wikipedia","season":2026,"as_of":"2026-12-03","warnings":0}
+{"at":"2026-12-02T23:43:52.285Z","kind":"player-stats","result":"updated","articles":403,"parsed":327,"fetched":2}
+{"at":"2026-12-02T23:44:17.013Z","kind":"moves","result":"unchanged","events":261,"revids":[111991767]}

@@ -1,10 +1,10 @@
 {
- "hash": "39064daaf23bad732f49c3c7a223e66b5390c5ae7587c73239e84eba85b783d1",
- "saved_at": "2026-12-02T14:39:09.699Z",
+ "hash": "5aa3e15720ebbca180f1131d146d683984abbca62629abee1b244e61173e5d0b",
+ "saved_at": "2026-12-02T23:43:52.285Z",
  "season": 2026,
  "articles": {
   "田中将大": {
-   "revid": 111903809,
+   "revid": 111999094,
    "title": "田中将大",
    "updatedThrough": 2026,
    "batting": null,
@@ -47772,9 +47772,9 @@
    "salaryV": 2
   },
   "根尾昂": {
-   "revid": 111915271,
+   "revid": 111996631,
    "title": "根尾昂",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2019,
@@ -48055,6 +48055,33 @@
      "IBB": 0,
      "HBP": 0,
      "SO": 5,
+     "WP": 0,
+     "BK": 0,
+     "R": 5,
+     "ER": 5,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "中日",
+     "team_id": "D",
+     "G": 9,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 1,
+     "BF": 27,
+     "outs": 27,
+     "H": 9,
+     "HR": 3,
+     "BB": 3,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 13,
      "WP": 0,
      "BK": 0,
      "R": 5,
