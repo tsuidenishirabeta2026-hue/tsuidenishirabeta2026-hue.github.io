@@ -1,15 +1,135 @@
 {
- "hash": "9220833ce2dd6cb3333e2a25333e3bc03a2bb812ecb7d8f2ae5312c68fdc0b91",
- "saved_at": "2026-12-01T14:07:01.257Z",
+ "hash": "1a601febdf9a234805bcb7a5f9d42fb8b3b88d64644d863360f422c27b94b657",
+ "saved_at": "2026-12-02T14:40:01.376Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111980778,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111980778",
-   "count": 257
+   "revid": 111991767,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111991767",
+   "count": 261
   }
  ],
  "events": [
+  {
+   "date": "2026-12-02",
+   "text": "NPBは、2027年度契約保留選手名簿と、名簿から外れた143名を自由契約選手として公示。この日までに戦力外通告・現役引退・退団・自由契約の発表がないまま新たに自由契約となった選手は、ショーン・ジェリー、ボブ・シーモア（以上オリックス）、ホセ・カスティーヨ、サム・ロング、グレゴリー・ポランコ、ネフタリ・ソト（以上ロッテ）、中川勇斗、デルミス・ガルシア（以上阪神）、フォレスト・ウィットリー、スペンサー・ハワード、ブライアン・マタ、エルビス・ルシアーノ、アルベルト・バルドナード（以上巨人）、ホセ・キハダ、ヘスス・リランソ（以上ヤクルト）の15名。",
+   "details": [],
+   "teams": [
+    "G",
+    "T",
+    "S"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/02/post2053243/",
+     "site": "Full-Count（フルカウント） ― 野球ニュース・速報・コラム ―",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612020001542.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://full-count.jp/2026/12/02/post2053280/",
+     "site": "Full-Count",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://full-count.jp/2026/12/02/post2053227/",
+     "site": "Full-Count",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.sanspo.com/article/20261202-CX4QUQS7LFDZHLHKM54NVMO2G4/?outputType=theme_giants",
+     "site": "サンスポ",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612020000511.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-02"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "横浜DeNAベイスターズは、ホセ・ルイーズ、ハンセル・マルセリーノとの契約を今季限りで終了すると発表。",
+   "details": [],
+   "teams": [
+    "DB"
+   ],
+   "categories": [
+    "その他"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612020000559.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-02"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "阪神タイガースは、千葉ロッテマリーンズから国内FA権を行使していた小島和哉との契約合意を発表。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "FA",
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612020000585.html",
+     "site": "日刊スポーツ",
+     "date": null
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "広島東洋カープは、新入団選手の背番号を以下の通り発表。",
+   "details": [
+    "山里宝：6",
+    "西野啓也：23",
+    "野原元気：29",
+    "吉川凌平：39",
+    "光弘帆高：45",
+    "森煌誠：60",
+    "車谷仁：121",
+    "田代旭：127",
+    "皆吉海翔：129"
+   ],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.daily.co.jp/baseball/carp/2026/12/02/0021096422.shtml",
+     "site": "デイリースポーツ",
+     "date": "2026-12-02"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-01",
    "text": "広島東洋カープから戦力外通告を受けていた日髙暖己が、今季限りでの現役引退を表明。今後は野球関連の職業に就職予定。",
