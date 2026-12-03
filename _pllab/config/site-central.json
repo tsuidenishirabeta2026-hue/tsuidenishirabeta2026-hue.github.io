@@ -28,6 +28,10 @@
     "umamiScript": "https://cloud.umami.is/script.js",
     "_説明": "セ・リーグ版専用の GA4 測定ID（G-XXXX）を入れる。パ・リーグ版（G-WSNC046WSL）とは別のプロパティにする。空なら計測しない"
   },
+  "contact": {
+    "label": "X（旧Twitter）のダイレクトメッセージ @central_labo",
+    "url": "https://x.com/central_labo"
+  },
   "note": {
     "profileUrl": "https://note.com/central_labo",
     "_説明": "セ・リーグ版専用の note のクリエイターページURL。空なら note への導線は出さない"

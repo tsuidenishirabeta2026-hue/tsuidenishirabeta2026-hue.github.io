@@ -71,7 +71,7 @@ export function adsTag(ctx) {
   return `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${c}" crossorigin="anonymous"></script>`;
 }
 
-export function page({ title, root, current, body, ctx, teamColor, description, realPage = false, pageMeta = {} }) {
+export function page({ title, root, current, body, ctx, teamColor, description, realPage = false, pageMeta = {}, noindex = false }) {
   const { site, status, S } = ctx;
   const nav = [
     ['index', 'トップ', 'index.html'],
@@ -90,7 +90,7 @@ export function page({ title, root, current, body, ctx, teamColor, description, 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description || `${LEAGUE.name}6球団のチーム成績と選手成績・分析をスマートフォンで確認できる非公式サイト。`)}">
-${ctx.demo && !realPage ? '<meta name="robots" content="noindex">' : ''}
+${(ctx.demo && !realPage) || noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="stylesheet" href="${root}assets/style.css">
 ${siteTags(ctx)}
 ${analyticsTag(ctx, pageMeta)}

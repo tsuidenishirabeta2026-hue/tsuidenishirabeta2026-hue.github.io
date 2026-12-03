@@ -97,6 +97,7 @@ export async function runBuild({ config = loadConfig() } = {}) {
     adsense: config.adsense || {},
     noteProfileUrl: config.note?.profileUrl || '',
     repoSlug: config.repo || '',
+    contact: config.contact || null,
     moves: await readJson(join(config.storeDir, 'moves.json')),
     movesStatus: await readJson(join(config.storeDir, 'moves-status.json')),
   };
@@ -113,7 +114,7 @@ export async function runBuild({ config = loadConfig() } = {}) {
   const write = async (rel, html) => {
     const url = `${base}/${rel.replace(/(^|\/)index\.html$/, '$1')}`;
     await out(dir, rel, html.replace('<!--PL_CANONICAL-->', `<link rel="canonical" href="${url}">`));
-    pageList.push(url);
+    if (!html.includes('<meta name="robots" content="noindex">')) pageList.push(url);
     pages++;
   };
 
