@@ -29,7 +29,7 @@ ${
     : '<p>現在、広告は掲載していません。掲載する場合は、配信事業者と送信される情報をこのページでお知らせします。</p>'
 }
 <h2>お問い合わせ</h2>
-<p>このサイトは個人が運営する非公式のファンサイトです。お問い合わせは<a href="https://github.com/${esc(ctx.repoSlug || '')}" rel="noopener">GitHub リポジトリ</a>からお願いします。</p>
+<p>このサイトは個人が運営する非公式のファンサイトです。${ctx.contact ? `お問い合わせは${esc(ctx.contact.label)}（<a href="${esc(ctx.contact.url)}" rel="noopener">${esc(ctx.contact.url)}</a>）からお願いします。` : `お問い合わせは<a href="https://github.com/${esc(ctx.repoSlug || '')}" rel="noopener">GitHub リポジトリ</a>からお願いします。`}</p>
 `;
   return page({ title: 'プライバシーポリシー', root, current: '', body, ctx, realPage: true, pageMeta: { pageType: 'privacy' } });
 }
