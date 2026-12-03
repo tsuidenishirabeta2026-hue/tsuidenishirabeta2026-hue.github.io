@@ -1,6 +1,6 @@
 {
- "hash": "5cbfc9a7c9418bb4ea665b80f90e2a253dbcdbbe322a81c30bfdf932845d8131",
- "saved_at": "2026-12-02T23:43:51.845Z",
+ "hash": "469995aad5bdf7caf96387b9138fccdc2e9d68f37b58754a8ee21d987d92794e",
+ "saved_at": "2026-12-03T09:26:48.514Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-03 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 111987498）、Template:阪神タイガースの選手・スタッフ（版 111990537）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 111987674）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111987519）、Template:中日ドラゴンズの選手・スタッフ（版 111987557）、2026年の日本プロ野球（版 111991767）"
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 111987498）、Template:阪神タイガースの選手・スタッフ（版 112002527）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 111987674）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111987519）、Template:中日ドラゴンズの選手・スタッフ（版 111987557）、2026年の日本プロ野球（版 112004707）"
     },
     "titles": [
      {
@@ -2591,6 +2591,36 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "wb851024b49",
+      "team_id": "T",
+      "name": "福田俊",
+      "name_kana": null,
+      "number": "125",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "福田俊",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w2224894514",
+      "team_id": "T",
+      "name": "糸川亮太",
+      "name_kana": null,
+      "number": "126",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "糸川亮太",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "w3f3806f0ce",
       "team_id": "T",
       "name": "町田隼乙",
@@ -2678,6 +2708,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "山﨑照英",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w449090acb4",
+      "team_id": "T",
+      "name": "ガルシア",
+      "name_kana": null,
+      "number": "131",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "デルミス・ガルシア",
       "roster_type": "育成"
      },
      {
