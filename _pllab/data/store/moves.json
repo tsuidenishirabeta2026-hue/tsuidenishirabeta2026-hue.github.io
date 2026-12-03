@@ -1,12 +1,12 @@
 {
- "hash": "118293d5ff6764507a704bef9945d241b92e44ad9440b77e92d065c50f8f0836",
- "saved_at": "2026-12-02T14:29:17.089Z",
+ "hash": "218e6c65162e1d9054379452e65aad809d4e7d8f4abc2d1ddc28afe8cb0f4127",
+ "saved_at": "2026-12-03T09:27:13.231Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 111991767,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=111991767",
-   "count": 268
+   "revid": 112004707,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112004707",
+   "count": 269
   }
  ],
  "events": [
@@ -117,6 +117,81 @@
      "url": "https://news.ntv.co.jp/category/sports/6acb3663de29466cafe0eef2fb54096c",
      "site": "日テレNEWS NNN",
      "date": "2026-12-02"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "3日",
+   "details": [
+    "阪神タイガースは、前マイアミ・マーリンズ投手のブラッドリー・ブレイロックとの選手契約締結、デルミス・ガルシアとの育成契約締結、北海道日本ハムファイターズから戦力外通告を受けた福田俊、埼玉西武ライオンズから戦力外通告を受けた糸川亮太を育成契約で獲得したことをそれぞれ発表。背番号は以下の通り。",
+    "デルミス・ガルシア：94→131",
+    "福田俊：125",
+    "糸川亮太：126",
+    "広島東洋カープは、東北楽天ゴールデンイーグルスから国内FA権を行使していた太田光の獲得を発表、広島がFA選手を獲得するのは初。",
+    "読売ジャイアンツは、自由契約としていた浅野翔吾、北浦竜次、萩尾匡也と育成での再契約を締結したことを発表。",
+    "千葉ロッテマリーンズは、2006年に巨人に在籍したジョー・ディロンの一軍コーチ就任を発表。"
+   ],
+   "teams": [
+    "F",
+    "E",
+    "L",
+    "M"
+   ],
+   "categories": [
+    "FA",
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "首脳陣",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sanspo.com/article/20261203-ZJD4ZU6DDJBWFBCC4UZ6CTWPHQ/",
+     "site": "サンスポ",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://www.sanspo.com/article/20261203-3OF2SXUR3FEV3PTNOBMG32PKYU/",
+     "site": "サンスポ",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://www.sanspo.com/article/20261203-KB4OEENRIFGP5E6XQY7HIMGDVM/",
+     "site": "サンスポ",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://www.daily.co.jp/tigers/2026/12/03/0021099529.shtml",
+     "site": "デイリースポーツ online",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://hochi.news/articles/20261203-OHT1T51039.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/03/articles/20261203s00001173152000c.html",
+     "site": "スポニチ Sponichi Annex",
+     "date": null
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/03/kiji/20261203s00001173128000c.html",
+     "site": "スポニチ Sponichi Annex",
+     "date": null
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/03/kiji/20261203s00001173155000c.html",
+     "site": "スポニチ Sponichi Annex",
+     "date": null
+    },
+    {
+     "url": "https://www.marines.co.jp/news/detail/20261203-07.html",
+     "site": "千葉ロッテマリーンズ",
+     "date": "2026-12-03"
     }
    ],
    "origin": "wikipedia",

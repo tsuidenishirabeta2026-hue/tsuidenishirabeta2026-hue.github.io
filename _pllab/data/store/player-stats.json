@@ -1,6 +1,6 @@
 {
- "hash": "060abc9b9469600e299180c3bb85e087b9bcc4f5ec1ca215280be8795b7bea64",
- "saved_at": "2026-12-02T23:41:55.563Z",
+ "hash": "02feba4b1dd815184e0127ca241d61875c89d5dbe64a786157fc94d3fd2f5192",
+ "saved_at": "2026-12-03T09:26:45.502Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -6599,7 +6599,7 @@
    "salaryV": 2
   },
   "進藤勇也": {
-   "revid": 111895819,
+   "revid": 112004596,
    "title": "進藤勇也",
    "updatedThrough": 2025,
    "batting": [
@@ -7666,7 +7666,7 @@
    "salaryV": 2
   },
   "山縣秀": {
-   "revid": 111782543,
+   "revid": 112004725,
    "title": "山縣秀",
    "updatedThrough": 2025,
    "batting": [
@@ -9876,162 +9876,6 @@
     "2025": {
      "text": "260万円",
      "yen": 2600000
-    }
-   },
-   "salaryV": 2
-  },
-  "福田俊": {
-   "revid": 110137839,
-   "title": "福田俊",
-   "updatedThrough": 2025,
-   "batting": null,
-   "pitching": [
-    {
-     "year": 2020,
-     "team": "日本ハム",
-     "team_id": "F",
-     "G": 30,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 0,
-     "L": 0,
-     "SV": 0,
-     "HLD": 2,
-     "BF": 132,
-     "outs": 91,
-     "H": 29,
-     "HR": 4,
-     "BB": 14,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 27,
-     "WP": 1,
-     "BK": 0,
-     "R": 12,
-     "ER": 11,
-     "valid": true
-    },
-    {
-     "year": 2021,
-     "team": "日本ハム",
-     "team_id": "F",
-     "G": 5,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 0,
-     "L": 0,
-     "SV": 0,
-     "HLD": 0,
-     "BF": 25,
-     "outs": 14,
-     "H": 9,
-     "HR": 1,
-     "BB": 1,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 3,
-     "WP": 1,
-     "BK": 0,
-     "R": 8,
-     "ER": 6,
-     "valid": true
-    },
-    {
-     "year": 2022,
-     "team": "日本ハム",
-     "team_id": "F",
-     "G": 13,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 0,
-     "L": 0,
-     "SV": 0,
-     "HLD": 3,
-     "BF": 45,
-     "outs": 31,
-     "H": 7,
-     "HR": 0,
-     "BB": 7,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 11,
-     "WP": 0,
-     "BK": 0,
-     "R": 1,
-     "ER": 1,
-     "valid": true
-    },
-    {
-     "year": 2023,
-     "team": "日本ハム",
-     "team_id": "F",
-     "G": 29,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 1,
-     "L": 0,
-     "SV": 0,
-     "HLD": 3,
-     "BF": 100,
-     "outs": 79,
-     "H": 11,
-     "HR": 0,
-     "BB": 10,
-     "IBB": 0,
-     "HBP": 2,
-     "SO": 19,
-     "WP": 4,
-     "BK": 0,
-     "R": 0,
-     "ER": 0,
-     "valid": true
-    },
-    {
-     "year": 2024,
-     "team": "日本ハム",
-     "team_id": "F",
-     "G": 2,
-     "GS": 0,
-     "CG": 0,
-     "SHO": 0,
-     "NBB": 0,
-     "W": 0,
-     "L": 0,
-     "SV": 0,
-     "HLD": 0,
-     "BF": 9,
-     "outs": 6,
-     "H": 1,
-     "HR": 0,
-     "BB": 2,
-     "IBB": 1,
-     "HBP": 0,
-     "SO": 1,
-     "WP": 0,
-     "BK": 0,
-     "R": 0,
-     "ER": 0,
-     "valid": true
-    }
-   ],
-   "salary": {
-    "text": "800万円",
-    "yen": 8000000,
-    "year": 2026,
-    "note": ""
-   },
-   "salaryHistory": {
-    "2026": {
-     "text": "800万円",
-     "yen": 8000000
     }
    },
    "salaryV": 2
@@ -12911,7 +12755,7 @@
    "salaryV": 2
   },
   "九谷瑠": {
-   "revid": 111855641,
+   "revid": 112004498,
    "title": "九谷瑠",
    "updatedThrough": 2026,
    "batting": null,
@@ -14742,7 +14586,7 @@
    "salaryV": 2
   },
   "太田光 (野球)": {
-   "revid": 111998331,
+   "revid": 112002242,
    "title": "太田光 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -15997,7 +15841,7 @@
    "salaryV": 2
   },
   "宗山塁": {
-   "revid": 111989176,
+   "revid": 112004611,
    "title": "宗山塁",
    "updatedThrough": 2026,
    "batting": [
@@ -22574,7 +22418,7 @@
    "salaryV": 2
   },
   "篠原響": {
-   "revid": 111965113,
+   "revid": 112004535,
    "title": "篠原響",
    "updatedThrough": 2026,
    "batting": null,
@@ -23179,7 +23023,7 @@
    "salaryV": 2
   },
   "小島大河": {
-   "revid": 111946416,
+   "revid": 112004575,
    "title": "小島大河",
    "updatedThrough": 2026,
    "batting": [
@@ -27368,7 +27212,7 @@
    "salaryV": 2
   },
   "渡部聖弥": {
-   "revid": 111782502,
+   "revid": 112004627,
    "title": "渡部聖弥",
    "updatedThrough": 2026,
    "batting": [
@@ -33589,7 +33433,7 @@
    "salaryV": 2
   },
   "中森俊介": {
-   "revid": 111782477,
+   "revid": 112004551,
    "title": "中森俊介",
    "updatedThrough": 2026,
    "batting": null,
@@ -37627,7 +37471,7 @@
    "salaryV": 2
   },
   "山口航輝": {
-   "revid": 111911271,
+   "revid": 112004709,
    "title": "山口航輝",
    "updatedThrough": 2026,
    "batting": [
@@ -47726,7 +47570,7 @@
    "salaryV": 2
   },
   "上沢直之": {
-   "revid": 111893160,
+   "revid": 112002014,
    "title": "上沢直之",
    "updatedThrough": 2025,
    "batting": null,
@@ -51705,7 +51549,7 @@
    "salaryV": 2
   },
   "藤田悠太郎": {
-   "revid": 109848793,
+   "revid": 112001204,
    "title": "藤田悠太郎",
    "updatedThrough": 2025,
    "batting": [
@@ -53039,7 +52883,7 @@
    "salaryV": 2
   },
   "庄子雄大": {
-   "revid": 111782514,
+   "revid": 112004667,
    "title": "庄子雄大",
    "updatedThrough": 2025,
    "batting": [
@@ -54938,7 +54782,7 @@
    "salaryV": 2
   },
   "正木智也": {
-   "revid": 111929697,
+   "revid": 112004689,
    "title": "正木智也",
    "updatedThrough": 2026,
    "batting": [
