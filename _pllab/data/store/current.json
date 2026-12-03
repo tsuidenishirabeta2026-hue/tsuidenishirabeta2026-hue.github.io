@@ -1,6 +1,6 @@
 {
- "hash": "b9805d27e9ade867ffd00e2ea227ce1edda9626b298866c4b7e59088cd78a4d4",
- "saved_at": "2026-12-03T09:26:45.048Z",
+ "hash": "7c1f4a4fa506d06eea440b37a87ee7cac392c585dc288ae541c6eaac2b3d13de",
+ "saved_at": "2026-12-03T14:27:23.096Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-03 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112002294）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 111987845）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111995905）、Template:オリックス・バファローズの選手・スタッフ（版 111987944）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111993177）、2026年の日本プロ野球（版 112004707）"
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112002294）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112007244）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111995905）、Template:オリックス・バファローズの選手・スタッフ（版 112008537）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111993177）、2026年の日本プロ野球（版 112004707）"
     },
     "titles": [
      {
@@ -1990,21 +1990,6 @@
       "roster_type": "支配下"
      },
      {
-      "player_id": "wc556b7924d",
-      "team_id": "E",
-      "name": "太田光",
-      "name_kana": null,
-      "number": "2",
-      "position": "捕手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "太田光 (野球)",
-      "roster_type": "支配下"
-     },
-     {
       "player_id": "w094f66a9a7",
       "team_id": "E",
       "name": "甲斐拓也",
@@ -2302,21 +2287,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "辰己涼介",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "we85484de26",
-      "team_id": "E",
-      "name": "田中和基",
-      "name_kana": null,
-      "number": "25",
-      "position": "外野手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "田中和基",
       "roster_type": "支配下"
      },
      {
@@ -5302,21 +5272,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "田嶋大樹",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "wc8ed91bd8b",
-      "team_id": "B",
-      "name": "藤川敦也",
-      "name_kana": null,
-      "number": "31",
-      "position": "投手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "藤川敦也",
       "roster_type": "支配下"
      },
      {
