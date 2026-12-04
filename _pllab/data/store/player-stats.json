@@ -1,6 +1,6 @@
 {
- "hash": "04b000bb9ce9cfc7df6e9fae5906a8a28323fa565a3b7c26bc87a528aab02c4e",
- "saved_at": "2026-12-03T23:30:02.471Z",
+ "hash": "af85d82d421860105ef10ce193878c724df22f1d833c29ce34fe0b30674521e7",
+ "saved_at": "2026-12-04T13:31:11.038Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -532,7 +532,7 @@
    "salaryV": 2
   },
   "北山亘基": {
-   "revid": 111641001,
+   "revid": 112015852,
    "title": "北山亘基",
    "updatedThrough": 2026,
    "batting": null,
@@ -11542,7 +11542,7 @@
    "salaryV": 2
   },
   "早川隆久": {
-   "revid": 111424858,
+   "revid": 112016223,
    "title": "早川隆久",
    "updatedThrough": 2025,
    "batting": null,
@@ -12755,7 +12755,7 @@
    "salaryV": 2
   },
   "九谷瑠": {
-   "revid": 112004498,
+   "revid": 112015764,
    "title": "九谷瑠",
    "updatedThrough": 2026,
    "batting": null,
@@ -12803,7 +12803,7 @@
    "salaryV": 2
   },
   "藤平尚真": {
-   "revid": 111210804,
+   "revid": 112015831,
    "title": "藤平尚真",
    "updatedThrough": 2025,
    "batting": null,
@@ -13997,7 +13997,7 @@
    "salaryV": 2
   },
   "泰勝利": {
-   "revid": 110321761,
+   "revid": 112015301,
    "title": "泰勝利",
    "updatedThrough": 2025,
    "batting": null,
@@ -18041,7 +18041,7 @@
    "salaryV": 2
   },
   "中島大輔 (野球)": {
-   "revid": 111947246,
+   "revid": 112016215,
    "title": "中島大輔 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -18419,7 +18419,7 @@
    "salaryV": 2
   },
   "阪上翔也": {
-   "revid": 111238554,
+   "revid": 112019688,
    "title": "阪上翔也",
    "updatedThrough": null,
    "batting": null,
@@ -22556,7 +22556,7 @@
    "salaryV": 2
   },
   "小島大河": {
-   "revid": 112004575,
+   "revid": 112013338,
    "title": "小島大河",
    "updatedThrough": 2026,
    "batting": [
@@ -22588,15 +22588,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "1600万円",
-    "yen": 16000000,
-    "year": 2026,
+    "text": "3600万円",
+    "yen": 36000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "1600万円",
      "yen": 16000000
+    },
+    "2027": {
+     "text": "3600万円",
+     "yen": 36000000
     }
    },
    "salaryV": 2
@@ -24411,7 +24415,7 @@
    "salaryV": 2
   },
   "源田壮亮": {
-   "revid": 111775303,
+   "revid": 112017221,
    "title": "源田壮亮",
    "updatedThrough": 2026,
    "batting": [
@@ -29750,7 +29754,7 @@
    "salaryV": 2
   },
   "種市篤暉": {
-   "revid": 111848132,
+   "revid": 112015780,
    "title": "種市篤暉",
    "updatedThrough": 2026,
    "batting": null,
@@ -39491,7 +39495,7 @@
    "salaryV": 2
   },
   "藤浪晋太郎": {
-   "revid": 111985960,
+   "revid": 112014470,
    "title": "藤浪晋太郎",
    "updatedThrough": 2025,
    "batting": null,
@@ -41105,7 +41109,7 @@
    "salaryV": 2
   },
   "髙谷舟": {
-   "revid": 109453692,
+   "revid": 112019684,
    "title": "髙谷舟",
    "updatedThrough": null,
    "batting": null,
@@ -41887,7 +41891,7 @@
    "salaryV": 2
   },
   "若月健矢": {
-   "revid": 111946390,
+   "revid": 112017133,
    "title": "若月健矢",
    "updatedThrough": 2026,
    "batting": [
@@ -46139,6 +46143,125 @@
    },
    "salaryV": 2
   },
+  "曽谷龍平": {
+   "revid": 112017684,
+   "title": "曽谷龍平",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2023,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 10,
+     "GS": 7,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 2,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 138,
+     "outs": 98,
+     "H": 33,
+     "HR": 0,
+     "BB": 15,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 27,
+     "WP": 2,
+     "BK": 0,
+     "R": 16,
+     "ER": 14,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 20,
+     "GS": 20,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 7,
+     "L": 11,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 490,
+     "outs": 357,
+     "H": 112,
+     "HR": 4,
+     "BB": 27,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 117,
+     "WP": 1,
+     "BK": 0,
+     "R": 37,
+     "ER": 31,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 21,
+     "GS": 21,
+     "CG": 1,
+     "SHO": 0,
+     "NBB": 1,
+     "W": 8,
+     "L": 8,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 486,
+     "outs": 343,
+     "H": 125,
+     "HR": 7,
+     "BB": 25,
+     "IBB": 1,
+     "HBP": 8,
+     "SO": 102,
+     "WP": 3,
+     "BK": 0,
+     "R": 55,
+     "ER": 51,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 14,
+     "GS": 14,
+     "CG": 1,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 5,
+     "L": 8,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 330,
+     "outs": 235,
+     "H": 79,
+     "HR": 9,
+     "BB": 15,
+     "IBB": 0,
+     "HBP": 6,
+     "SO": 73,
+     "WP": 1,
+     "BK": 0,
+     "R": 40,
+     "ER": 36,
+     "valid": true
+    }
+   ],
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "上原堆我": {
    "revid": 111569608,
    "title": "上原堆我",
@@ -49816,7 +49939,7 @@
    "salaryV": 2
   },
   "松本裕樹": {
-   "revid": 111511176,
+   "revid": 112015860,
    "title": "松本裕樹",
    "updatedThrough": 2026,
    "batting": null,
@@ -50673,6 +50796,177 @@
    },
    "salaryV": 2
   },
+  "海野隆司": {
+   "revid": 112013806,
+   "title": "海野隆司",
+   "updatedThrough": 2025,
+   "batting": [
+    {
+     "year": 2020,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 5,
+     "PA": 4,
+     "AB": 4,
+     "R": 0,
+     "H": 0,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 0,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 2,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2021,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 11,
+     "PA": 5,
+     "AB": 4,
+     "R": 1,
+     "H": 1,
+     "D": 1,
+     "T": 0,
+     "HR": 0,
+     "TB": 2,
+     "RBI": 2,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 1,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 1,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2022,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 47,
+     "PA": 42,
+     "AB": 42,
+     "R": 3,
+     "H": 7,
+     "D": 2,
+     "T": 0,
+     "HR": 1,
+     "TB": 12,
+     "RBI": 4,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 11,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2023,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 8,
+     "PA": 2,
+     "AB": 1,
+     "R": 0,
+     "H": 0,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 0,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 1,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "GDP": 1,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 51,
+     "PA": 120,
+     "AB": 104,
+     "R": 10,
+     "H": 18,
+     "D": 5,
+     "T": 0,
+     "HR": 2,
+     "TB": 29,
+     "RBI": 10,
+     "SB": 0,
+     "CS": 0,
+     "SH": 9,
+     "SF": 0,
+     "BB": 6,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 30,
+     "GDP": 3,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 105,
+     "PA": 281,
+     "AB": 246,
+     "R": 24,
+     "H": 54,
+     "D": 11,
+     "T": 2,
+     "HR": 0,
+     "TB": 69,
+     "RBI": 21,
+     "SB": 0,
+     "CS": 0,
+     "SH": 24,
+     "SF": 0,
+     "BB": 10,
+     "IBB": 1,
+     "HBP": 1,
+     "SO": 76,
+     "GDP": 4,
+     "valid": true
+    }
+   ],
+   "pitching": null,
+   "salary": {
+    "text": "5500万円",
+    "yen": 55000000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "5500万円",
+     "yen": 55000000
+    }
+   },
+   "salaryV": 2
+  },
   "谷川原健太": {
    "revid": 111792322,
    "title": "谷川原健太",
@@ -50886,177 +51180,6 @@
     "2025": {
      "text": "700万円",
      "yen": 7000000
-    }
-   },
-   "salaryV": 2
-  },
-  "海野隆司": {
-   "revid": 110294563,
-   "title": "海野隆司",
-   "updatedThrough": 2025,
-   "batting": [
-    {
-     "year": 2020,
-     "team": "ソフトバンク",
-     "team_id": "H",
-     "G": 5,
-     "PA": 4,
-     "AB": 4,
-     "R": 0,
-     "H": 0,
-     "D": 0,
-     "T": 0,
-     "HR": 0,
-     "TB": 0,
-     "RBI": 0,
-     "SB": 0,
-     "CS": 0,
-     "SH": 0,
-     "SF": 0,
-     "BB": 0,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 2,
-     "GDP": 0,
-     "valid": true
-    },
-    {
-     "year": 2021,
-     "team": "ソフトバンク",
-     "team_id": "H",
-     "G": 11,
-     "PA": 5,
-     "AB": 4,
-     "R": 1,
-     "H": 1,
-     "D": 1,
-     "T": 0,
-     "HR": 0,
-     "TB": 2,
-     "RBI": 2,
-     "SB": 0,
-     "CS": 0,
-     "SH": 0,
-     "SF": 1,
-     "BB": 0,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 1,
-     "GDP": 0,
-     "valid": true
-    },
-    {
-     "year": 2022,
-     "team": "ソフトバンク",
-     "team_id": "H",
-     "G": 47,
-     "PA": 42,
-     "AB": 42,
-     "R": 3,
-     "H": 7,
-     "D": 2,
-     "T": 0,
-     "HR": 1,
-     "TB": 12,
-     "RBI": 4,
-     "SB": 0,
-     "CS": 0,
-     "SH": 0,
-     "SF": 0,
-     "BB": 0,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 11,
-     "GDP": 0,
-     "valid": true
-    },
-    {
-     "year": 2023,
-     "team": "ソフトバンク",
-     "team_id": "H",
-     "G": 8,
-     "PA": 2,
-     "AB": 1,
-     "R": 0,
-     "H": 0,
-     "D": 0,
-     "T": 0,
-     "HR": 0,
-     "TB": 0,
-     "RBI": 0,
-     "SB": 0,
-     "CS": 0,
-     "SH": 1,
-     "SF": 0,
-     "BB": 0,
-     "IBB": 0,
-     "HBP": 0,
-     "SO": 0,
-     "GDP": 1,
-     "valid": true
-    },
-    {
-     "year": 2024,
-     "team": "ソフトバンク",
-     "team_id": "H",
-     "G": 51,
-     "PA": 120,
-     "AB": 104,
-     "R": 10,
-     "H": 18,
-     "D": 5,
-     "T": 0,
-     "HR": 2,
-     "TB": 29,
-     "RBI": 10,
-     "SB": 0,
-     "CS": 0,
-     "SH": 9,
-     "SF": 0,
-     "BB": 6,
-     "IBB": 0,
-     "HBP": 1,
-     "SO": 30,
-     "GDP": 3,
-     "valid": true
-    },
-    {
-     "year": 2025,
-     "team": "ソフトバンク",
-     "team_id": "H",
-     "G": 105,
-     "PA": 281,
-     "AB": 246,
-     "R": 24,
-     "H": 54,
-     "D": 11,
-     "T": 2,
-     "HR": 0,
-     "TB": 69,
-     "RBI": 21,
-     "SB": 0,
-     "CS": 0,
-     "SH": 24,
-     "SF": 0,
-     "BB": 10,
-     "IBB": 1,
-     "HBP": 1,
-     "SO": 76,
-     "GDP": 4,
-     "valid": true
-    }
-   ],
-   "pitching": null,
-   "salary": {
-    "text": "5500万円",
-    "yen": 55000000,
-    "year": 2026,
-    "note": ""
-   },
-   "salaryHistory": {
-    "2026": {
-     "text": "5500万円",
-     "yen": 55000000
     }
    },
    "salaryV": 2
@@ -53086,7 +53209,7 @@
    "salaryV": 2
   },
   "近藤健介": {
-   "revid": 111943706,
+   "revid": 112017304,
    "title": "近藤健介",
    "updatedThrough": 2026,
    "batting": [
@@ -54074,7 +54197,7 @@
    "salaryV": 2
   },
   "周東佑京": {
-   "revid": 111974834,
+   "revid": 112018773,
    "title": "周東佑京",
    "updatedThrough": 2026,
    "batting": [
@@ -55170,7 +55293,7 @@
    "salaryV": 2
   },
   "ジョナサン・モレノ": {
-   "revid": 112008184,
+   "revid": 112014042,
    "title": "福岡ソフトバンクホークスの選手一覧",
    "updatedThrough": null,
    "batting": null,

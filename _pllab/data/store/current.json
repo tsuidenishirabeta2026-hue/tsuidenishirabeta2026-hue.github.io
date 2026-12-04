@@ -1,6 +1,6 @@
 {
- "hash": "80f545e6980715b9e62c3549afe9f8948a63b0a9c90c2695c1f57881d3c0189f",
- "saved_at": "2026-12-03T23:30:01.707Z",
+ "hash": "f8183be9f842094607de6a81c5d7403eb679aea26e14f5691ce6162180744636",
+ "saved_at": "2026-12-04T13:31:10.555Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-04 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112002294）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112007244）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 111995905）、Template:オリックス・バファローズの選手・スタッフ（版 112008537）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 111993177）、2026年の日本プロ野球（版 112004707）"
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112002294）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112007244）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112012545）、Template:オリックス・バファローズの選手・スタッフ（版 112017207）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112017144）、2026年の日本プロ野球（版 112017023）"
     },
     "titles": [
      {
@@ -5935,6 +5935,21 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "w85741e8e1f",
+      "team_id": "B",
+      "name": "曽谷龍平",
+      "name_kana": null,
+      "number": "017",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "曽谷龍平",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "w91b3a260ab",
       "team_id": "B",
       "name": "上原堆我",
@@ -6670,6 +6685,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "wc24656416d",
+      "team_id": "H",
+      "name": "海野隆司",
+      "name_kana": null,
+      "number": "12",
+      "position": "捕手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "海野隆司",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w5edd27d504",
       "team_id": "H",
       "name": "谷川原健太",
@@ -6697,21 +6727,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "石塚綜一郎",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "wc24656416d",
-      "team_id": "H",
-      "name": "海野隆司",
-      "name_kana": null,
-      "number": "62",
-      "position": "捕手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "海野隆司",
       "roster_type": "支配下"
      },
      {
