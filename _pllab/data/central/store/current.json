@@ -1,6 +1,6 @@
 {
- "hash": "c81c27e6ca4aa94fc939629ccfa80df1f8af36512ea70f545793c0a0605e3fe9",
- "saved_at": "2026-12-03T23:31:11.056Z",
+ "hash": "5128889c99a6bb0327cbb4ad76ca8e9a842284d95f0a3b48cd368ae291495b56",
+ "saved_at": "2026-12-04T13:29:05.992Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-04 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112006205）、Template:阪神タイガースの選手・スタッフ（版 112002527）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 112007228）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111987519）、Template:中日ドラゴンズの選手・スタッフ（版 111987557）、2026年の日本プロ野球（版 112004707）"
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112006205）、Template:阪神タイガースの選手・スタッフ（版 112002527）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 112007228）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111987519）、Template:中日ドラゴンズの選手・スタッフ（版 112016100）、2026年の日本プロ野球（版 112017023）"
     },
     "titles": [
      {
@@ -6491,6 +6491,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w4803aee7b0",
+      "team_id": "D",
+      "name": "牧野憲伸",
+      "name_kana": null,
+      "number": "201",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "牧野憲伸",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "we5384621e0",
       "team_id": "D",
       "name": "井上剣也",
@@ -6506,6 +6521,36 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "w8c08ee136e",
+      "team_id": "D",
+      "name": "福田幸之介",
+      "name_kana": null,
+      "number": "207",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "福田幸之介",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w51ff720fc1",
+      "team_id": "D",
+      "name": "有馬惠叶",
+      "name_kana": null,
+      "number": "208",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "有馬惠叶",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "wedaa865410",
       "team_id": "D",
       "name": "梅津晃大",
@@ -6518,6 +6563,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "梅津晃大",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "wefec49d9c7",
+      "team_id": "D",
+      "name": "松木平優太",
+      "name_kana": null,
+      "number": "212",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "松木平優太",
       "roster_type": "育成"
      },
      {

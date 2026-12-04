@@ -1,6 +1,6 @@
 {
- "hash": "c2f7a55bb4288f8bfecd1a3374ec50b3791996798e9bc1285ba180cddbb4d78b",
- "saved_at": "2026-12-03T23:31:11.426Z",
+ "hash": "1a9e5dab5a0eb4c22ac3bf40f1d8d62ee40455df76eec1bd1c411a37e7e1ba1d",
+ "saved_at": "2026-12-04T13:29:06.686Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -6373,7 +6373,7 @@
    "salaryV": 2
   },
   "坂本勇人": {
-   "revid": 112009266,
+   "revid": 112017250,
    "title": "坂本勇人",
    "updatedThrough": 2026,
    "batting": [
@@ -8728,7 +8728,7 @@
    "salaryV": 2
   },
   "トレイ・キャベッジ": {
-   "revid": 112011628,
+   "revid": 112016317,
    "title": "トレイ・キャベッジ",
    "updatedThrough": 2026,
    "batting": [
@@ -9041,7 +9041,7 @@
    "salaryV": 2
   },
   "佐々木俊輔": {
-   "revid": 112007010,
+   "revid": 112014644,
    "title": "佐々木俊輔",
    "updatedThrough": 2026,
    "batting": [
@@ -9123,15 +9123,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "2300万円",
-    "yen": 23000000,
-    "year": 2026,
+    "text": "4400万円",
+    "yen": 44000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "2300万円",
      "yen": 23000000
+    },
+    "2027": {
+     "text": "4400万円",
+     "yen": 44000000
     }
    },
    "salaryV": 2
@@ -13576,7 +13580,7 @@
    "salaryV": 2
   },
   "坂本誠志郎": {
-   "revid": 111988668,
+   "revid": 112017145,
    "title": "坂本誠志郎",
    "updatedThrough": 2026,
    "batting": [
@@ -23921,7 +23925,7 @@
    "salaryV": 2
   },
   "牧秀悟": {
-   "revid": 111937757,
+   "revid": 112017176,
    "title": "牧秀悟",
    "updatedThrough": 2026,
    "batting": [
@@ -26456,7 +26460,7 @@
    "salaryV": 2
   },
   "佐野恵太": {
-   "revid": 111949455,
+   "revid": 112012523,
    "title": "佐野恵太",
    "updatedThrough": 2026,
    "batting": [
@@ -29669,7 +29673,7 @@
    "salaryV": 2
   },
   "床田寛樹": {
-   "revid": 111981935,
+   "revid": 112014702,
    "title": "床田寛樹",
    "updatedThrough": 2026,
    "batting": null,
@@ -33843,7 +33847,7 @@
    "salaryV": 2
   },
   "菊池涼介": {
-   "revid": 111948925,
+   "revid": 112016222,
    "title": "菊池涼介",
    "updatedThrough": 2026,
    "batting": [
@@ -41082,7 +41086,7 @@
    "salaryV": 2
   },
   "中村悠平": {
-   "revid": 111334634,
+   "revid": 112017170,
    "title": "中村悠平",
    "updatedThrough": 2026,
    "batting": [
@@ -46359,7 +46363,7 @@
    "salaryV": 2
   },
   "櫻井頼之介": {
-   "revid": 111651070,
+   "revid": 112017776,
    "title": "櫻井頼之介",
    "updatedThrough": 2026,
    "batting": null,
@@ -46698,7 +46702,7 @@
    "salaryV": 2
   },
   "髙橋宏斗": {
-   "revid": 111953885,
+   "revid": 112015816,
    "title": "髙橋宏斗",
    "updatedThrough": 2026,
    "batting": null,
@@ -50063,7 +50067,7 @@
    "salaryV": 2
   },
   "篠﨑国忠": {
-   "revid": 110133361,
+   "revid": 112017899,
    "title": "篠﨑国忠",
    "updatedThrough": null,
    "batting": null,
@@ -50686,7 +50690,7 @@
    "salaryV": 2
   },
   "高橋幸佑": {
-   "revid": 108485913,
+   "revid": 112017917,
    "title": "高橋幸佑",
    "updatedThrough": null,
    "batting": null,
@@ -55720,6 +55724,26 @@
    },
    "salaryV": 2
   },
+  "牧野憲伸": {
+   "revid": 111929679,
+   "title": "牧野憲伸",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "900万円",
+    "yen": 9000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "900万円",
+     "yen": 9000000
+    }
+   },
+   "salaryV": 2
+  },
   "井上剣也": {
    "revid": 111631515,
    "title": "井上剣也",
@@ -55736,6 +55760,74 @@
     "2026": {
      "text": "300万円",
      "yen": 3000000
+    }
+   },
+   "salaryV": 2
+  },
+  "福田幸之介": {
+   "revid": 112017939,
+   "title": "福田幸之介",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2025,
+     "team": "中日",
+     "team_id": "D",
+     "G": 1,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 3,
+     "outs": 3,
+     "H": 0,
+     "HR": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 1,
+     "WP": 0,
+     "BK": 0,
+     "R": 0,
+     "ER": 0,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "630万円",
+    "yen": 6300000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "630万円",
+     "yen": 6300000
+    }
+   },
+   "salaryV": 2
+  },
+  "有馬惠叶": {
+   "revid": 111847427,
+   "title": "有馬惠叶",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "540万円",
+    "yen": 5400000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "540万円",
+     "yen": 5400000
     }
    },
    "salaryV": 2
@@ -55896,6 +55988,81 @@
    },
    "salaryV": 2
   },
+  "松木平優太": {
+   "revid": 112017964,
+   "title": "松木平優太",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2024,
+     "team": "中日",
+     "team_id": "D",
+     "G": 8,
+     "GS": 8,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 4,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 206,
+     "outs": 146,
+     "H": 46,
+     "HR": 5,
+     "BB": 16,
+     "IBB": 1,
+     "HBP": 4,
+     "SO": 40,
+     "WP": 1,
+     "BK": 1,
+     "R": 20,
+     "ER": 20,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "中日",
+     "team_id": "D",
+     "G": 1,
+     "GS": 1,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 10,
+     "outs": 9,
+     "H": 2,
+     "HR": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 3,
+     "WP": 0,
+     "BK": 0,
+     "R": 0,
+     "ER": 0,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "900万円",
+    "yen": 9000000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "900万円",
+     "yen": 9000000
+    }
+   },
+   "salaryV": 2
+  },
   "森山暁生": {
    "revid": 109971101,
    "title": "森山暁生",
@@ -56028,7 +56195,7 @@
    "salaryV": 2
   },
   "緒方理貢": {
-   "revid": 111836026,
+   "revid": 112018081,
    "title": "緒方理貢",
    "updatedThrough": 2025,
    "batting": [
