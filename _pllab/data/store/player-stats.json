@@ -1,6 +1,6 @@
 {
- "hash": "a0c5d8aa2dece856d96340c4cf14c62ea04fc736a77c2619b39b978facf3f2cf",
- "saved_at": "2026-12-05T13:10:21.317Z",
+ "hash": "6ec30062a6637cdec2390661f59bdd1e5c688aa9367928dcfe19c3b464f19549",
+ "saved_at": "2026-12-05T22:32:24.385Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -6159,7 +6159,7 @@
    "salaryV": 2
   },
   "田宮裕涼": {
-   "revid": 111912690,
+   "revid": 112036062,
    "title": "田宮裕涼",
    "updatedThrough": 2026,
    "batting": [
@@ -7885,7 +7885,7 @@
    "salaryV": 2
   },
   "奈良間大己": {
-   "revid": 111976295,
+   "revid": 112036051,
    "title": "奈良間大己",
    "updatedThrough": 2026,
    "batting": [
@@ -9348,7 +9348,7 @@
    "salaryV": 2
   },
   "万波中正": {
-   "revid": 111947207,
+   "revid": 112036119,
    "title": "万波中正",
    "updatedThrough": 2026,
    "batting": [
@@ -17695,7 +17695,7 @@
    "salaryV": 2
   },
   "青野拓海": {
-   "revid": 111028611,
+   "revid": 112035259,
    "title": "青野拓海",
    "updatedThrough": null,
    "batting": null,
@@ -20647,7 +20647,7 @@
    "salaryV": 2
   },
   "武内夏暉": {
-   "revid": 111953763,
+   "revid": 112036965,
    "title": "武内夏暉",
    "updatedThrough": 2026,
    "batting": null,
@@ -22263,7 +22263,7 @@
    "salaryV": 2
   },
   "黒田将矢": {
-   "revid": 111573339,
+   "revid": 112036081,
    "title": "黒田将矢",
    "updatedThrough": 2026,
    "batting": null,
@@ -25518,7 +25518,7 @@
    "salaryV": 2
   },
   "横田蒼和": {
-   "revid": 111839799,
+   "revid": 112035142,
    "title": "横田蒼和",
    "updatedThrough": null,
    "batting": null,
@@ -29304,7 +29304,7 @@
    "salaryV": 2
   },
   "今岡拓夢": {
-   "revid": 111608019,
+   "revid": 112035021,
    "title": "今岡拓夢",
    "updatedThrough": null,
    "batting": null,
@@ -35087,7 +35087,7 @@
    "salaryV": 2
   },
   "上田希由翔": {
-   "revid": 112026413,
+   "revid": 112037513,
    "title": "上田希由翔",
    "updatedThrough": 2026,
    "batting": [
@@ -37918,7 +37918,7 @@
    "salaryV": 2
   },
   "中山優人": {
-   "revid": 110524645,
+   "revid": 112034852,
    "title": "中山優人",
    "updatedThrough": null,
    "batting": null,
@@ -37978,7 +37978,7 @@
    "salaryV": 2
   },
   "武内涼太": {
-   "revid": 109165688,
+   "revid": 112036967,
    "title": "武内涼太",
    "updatedThrough": null,
    "batting": null,
@@ -46470,6 +46470,16 @@
    },
    "salaryV": 2
   },
+  "渡邉一生": {
+   "revid": 112036779,
+   "title": "渡邉一生",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "曽谷龍平": {
    "revid": 112024684,
    "title": "曽谷龍平",
@@ -48044,7 +48054,7 @@
    "salaryV": 2
   },
   "稲川竜汰": {
-   "revid": 110478312,
+   "revid": 112034684,
    "title": "稲川竜汰",
    "updatedThrough": null,
    "batting": null,
@@ -53942,7 +53952,7 @@
    "salaryV": 2
   },
   "柳町達": {
-   "revid": 111992371,
+   "revid": 112035786,
    "title": "柳町達",
    "updatedThrough": 2025,
    "batting": [
