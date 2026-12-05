@@ -1,6 +1,6 @@
 {
- "hash": "db049326b7921b0b1a54983f24fed7df5b51900abcf06146a69839cfe1b06959",
- "saved_at": "2026-12-05T13:21:13.900Z",
+ "hash": "b82fc9e72d04d363e38291028429ba7bb4242fa8d1dbdfd9e9b745c191b080b9",
+ "saved_at": "2026-12-05T22:34:55.998Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -979,7 +979,7 @@
    "salaryV": 2
   },
   "戸郷翔征": {
-   "revid": 111850757,
+   "revid": 112036731,
    "title": "戸郷翔征",
    "updatedThrough": 2026,
    "batting": null,
@@ -1202,15 +1202,19 @@
     }
    ],
    "salary": {
-    "text": "2億4000万円",
-    "yen": 240000000,
-    "year": 2026,
+    "text": "2億円",
+    "yen": 200000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "2億4000万円",
      "yen": 240000000
+    },
+    "2027": {
+     "text": "2億円",
+     "yen": 200000000
     }
    },
    "salaryV": 2
@@ -9393,6 +9397,26 @@
     "2025": {
      "text": "390万円",
      "yen": 3900000
+    }
+   },
+   "salaryV": 2
+  },
+  "西川歩": {
+   "revid": 112035702,
+   "title": "西川歩",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "370万円|経歴=* 山村学園高等学校",
+    "yen": 3700000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "370万円|経歴=* 山村学園高等学校",
+     "yen": 3700000
     }
    },
    "salaryV": 2
@@ -55831,7 +55855,7 @@
    "salaryV": 2
   },
   "牧野憲伸": {
-   "revid": 111929679,
+   "revid": 112035999,
    "title": "牧野憲伸",
    "updatedThrough": null,
    "batting": null,
@@ -55871,7 +55895,7 @@
    "salaryV": 2
   },
   "福田幸之介": {
-   "revid": 112017939,
+   "revid": 112036005,
    "title": "福田幸之介",
    "updatedThrough": 2026,
    "batting": null,
@@ -55919,7 +55943,7 @@
    "salaryV": 2
   },
   "有馬惠叶": {
-   "revid": 111847427,
+   "revid": 112036009,
    "title": "有馬惠叶",
    "updatedThrough": null,
    "batting": null,
@@ -56095,7 +56119,7 @@
    "salaryV": 2
   },
   "松木平優太": {
-   "revid": 112017964,
+   "revid": 112036013,
    "title": "松木平優太",
    "updatedThrough": 2026,
    "batting": null,
