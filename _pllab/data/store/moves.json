@@ -1,15 +1,35 @@
 {
- "hash": "22f2a9635e1b9b8f7585e4d3e704d4ac2dbed45ed27cfd01e7a575a8f30216a5",
- "saved_at": "2026-12-04T13:32:01.215Z",
+ "hash": "b93173069e32a0fc0d3e5ea34ab880951c9528f9e532916211bc3374fdef4256",
+ "saved_at": "2026-12-05T13:11:01.338Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112017023,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112017023",
-   "count": 273
+   "revid": 112028755,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112028755",
+   "count": 274
   }
  ],
  "events": [
+  {
+   "date": "2026-12-05",
+   "text": "千葉ロッテマリーンズは、前サムスン・ライオンズの投手のクリス・パダックを獲得したことを発表。",
+   "details": [],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/05/articles/20261205s00001173085000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-05"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-04",
    "text": "千葉ロッテマリーンズは、広島を戦力外となっていた小園海斗を獲得したことを発表。",
