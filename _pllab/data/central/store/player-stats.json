@@ -1,6 +1,6 @@
 {
- "hash": "9e85114afb88e6b7b22fd33096a4d5180ed96dae98ba07647cef068138df9979",
- "saved_at": "2026-12-04T22:44:12.363Z",
+ "hash": "db049326b7921b0b1a54983f24fed7df5b51900abcf06146a69839cfe1b06959",
+ "saved_at": "2026-12-05T13:21:13.900Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -2944,7 +2944,7 @@
    "salaryV": 2
   },
   "宮原駿介": {
-   "revid": 111850912,
+   "revid": 112032603,
    "title": "宮原駿介",
    "updatedThrough": 2026,
    "batting": null,
@@ -6373,7 +6373,7 @@
    "salaryV": 2
   },
   "坂本勇人": {
-   "revid": 112017250,
+   "revid": 112031824,
    "title": "坂本勇人",
    "updatedThrough": 2026,
    "batting": [
@@ -7745,7 +7745,7 @@
    "salaryV": 2
   },
   "増田陸 (野球)": {
-   "revid": 111999129,
+   "revid": 112033448,
    "title": "増田陸 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -9298,7 +9298,7 @@
    "salaryV": 2
   },
   "鈴木圭晋": {
-   "revid": 111685531,
+   "revid": 112029212,
    "title": "鈴木圭晋",
    "updatedThrough": null,
    "batting": null,
@@ -10709,7 +10709,7 @@
    "salaryV": 2
   },
   "今朝丸裕喜": {
-   "revid": 111929377,
+   "revid": 112032740,
    "title": "今朝丸裕喜",
    "updatedThrough": 2026,
    "batting": null,
@@ -12096,7 +12096,7 @@
    "salaryV": 2
   },
   "工藤泰成": {
-   "revid": 111929702,
+   "revid": 112032652,
    "title": "工藤泰成",
    "updatedThrough": 2026,
    "batting": null,
@@ -12803,7 +12803,7 @@
    "salaryV": 2
   },
   "神宮僚介": {
-   "revid": 111909895,
+   "revid": 112028099,
    "title": "神宮僚介",
    "updatedThrough": 2026,
    "batting": null,
@@ -19737,9 +19737,9 @@
    "salaryV": 2
   },
   "石田健大": {
-   "revid": 111927133,
+   "revid": 112024860,
    "title": "石田健大",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -20010,6 +20010,33 @@
      "BK": 0,
      "R": 13,
      "ER": 12,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": "DB",
+     "G": 10,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 2,
+     "BF": 54,
+     "outs": 40,
+     "H": 13,
+     "HR": 3,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 14,
+     "WP": 0,
+     "BK": 0,
+     "R": 5,
+     "ER": 4,
      "valid": true
     }
    ],
@@ -20496,9 +20523,9 @@
    "salaryV": 2
   },
   "坂本裕哉": {
-   "revid": 111211211,
+   "revid": 112025288,
    "title": "坂本裕哉",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -20661,6 +20688,33 @@
      "BK": 0,
      "R": 14,
      "ER": 13,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": "DB",
+     "G": 32,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 1,
+     "SV": 0,
+     "HLD": 4,
+     "BF": 140,
+     "outs": 91,
+     "H": 31,
+     "HR": 5,
+     "BB": 15,
+     "IBB": 4,
+     "HBP": 1,
+     "SO": 24,
+     "WP": 2,
+     "BK": 0,
+     "R": 16,
+     "ER": 11,
      "valid": true
     }
    ],
@@ -20910,9 +20964,9 @@
    "salaryV": 2
   },
   "篠木健太郎": {
-   "revid": 111298422,
+   "revid": 112025513,
    "title": "篠木健太郎",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -20940,6 +20994,33 @@
      "BK": 0,
      "R": 6,
      "ER": 6,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": "DB",
+     "G": 13,
+     "GS": 13,
+     "CG": 1,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 5,
+     "L": 2,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 308,
+     "outs": 215,
+     "H": 75,
+     "HR": 4,
+     "BB": 24,
+     "IBB": 2,
+     "HBP": 2,
+     "SO": 57,
+     "WP": 0,
+     "BK": 0,
+     "R": 37,
+     "ER": 37,
      "valid": true
     }
    ],
@@ -21006,7 +21087,7 @@
    "salaryV": 2
   },
   "尾形崇斗": {
-   "revid": 111929723,
+   "revid": 112025354,
    "title": "尾形崇斗",
    "updatedThrough": 2026,
    "batting": null,
@@ -34389,7 +34470,7 @@
    "salaryV": 2
   },
   "渡邉悠斗": {
-   "revid": 110757184,
+   "revid": 112032685,
    "title": "渡邉悠斗",
    "updatedThrough": 2025,
    "batting": [
@@ -37628,7 +37709,7 @@
    "salaryV": 2
   },
   "吉村貢司郎": {
-   "revid": 111424822,
+   "revid": 112025565,
    "title": "吉村貢司郎",
    "updatedThrough": 2026,
    "batting": null,
@@ -42408,7 +42489,7 @@
    "salaryV": 2
   },
   "山田哲人": {
-   "revid": 111809456,
+   "revid": 112027924,
    "title": "山田哲人",
    "updatedThrough": 2026,
    "batting": [
@@ -53670,9 +53751,9 @@
    "salaryV": 2
   },
   "山本泰寛": {
-   "revid": 111176376,
+   "revid": 112028775,
    "title": "山本泰寛",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2016,
@@ -53872,6 +53953,31 @@
      "HBP": 1,
      "SO": 62,
      "GDP": 5,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "中日",
+     "team_id": "D",
+     "G": 33,
+     "PA": 80,
+     "AB": 69,
+     "R": 3,
+     "H": 12,
+     "D": 1,
+     "T": 0,
+     "HR": 1,
+     "TB": 16,
+     "RBI": 4,
+     "SB": 0,
+     "CS": 0,
+     "SH": 4,
+     "SF": 0,
+     "BB": 7,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 18,
+     "GDP": 0,
      "valid": true
     }
    ],
