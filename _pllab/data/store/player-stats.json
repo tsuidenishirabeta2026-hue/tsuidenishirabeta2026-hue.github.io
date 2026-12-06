@@ -1,6 +1,6 @@
 {
- "hash": "112ed5ea09109d7856926c7d99c901b464d8f4736a445e0294ce804ad42cf145",
- "saved_at": "2026-12-06T12:03:21.854Z",
+ "hash": "0555abd04e79f809f689f8638637a3070b24423d85f23e5df0daba56e935c115",
+ "saved_at": "2026-12-06T22:32:59.246Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -22373,7 +22373,7 @@
    "salaryV": 2
   },
   "冨士大和": {
-   "revid": 111648913,
+   "revid": 112048861,
    "title": "冨士大和",
    "updatedThrough": 2026,
    "batting": null,
@@ -28393,7 +28393,7 @@
    "salaryV": 2
   },
   "中村祐太": {
-   "revid": 112032879,
+   "revid": 112048850,
    "title": "中村祐太",
    "updatedThrough": 2026,
    "batting": null,
@@ -28643,15 +28643,19 @@
     }
    ],
    "salary": {
-    "text": "1800万円",
-    "yen": 18000000,
-    "year": 2026,
+    "text": "2000万円",
+    "yen": 20000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "1800万円",
      "yen": 18000000
+    },
+    "2027": {
+     "text": "2000万円",
+     "yen": 20000000
     }
    },
    "salaryV": 2
@@ -28677,7 +28681,7 @@
    "salaryV": 2
   },
   "斎藤佳紳": {
-   "revid": 111179976,
+   "revid": 112048895,
    "title": "斎藤佳紳",
    "updatedThrough": null,
    "batting": null,
@@ -29319,10 +29323,10 @@
    "salaryV": 2
   },
   "新井唯斗": {
-   "revid": 111783090,
+   "revid": 112048876,
    "title": "新井唯斗",
    "updatedThrough": null,
-   "batting": [],
+   "batting": null,
    "pitching": null,
    "salary": {
     "text": "280万円",
@@ -29429,7 +29433,7 @@
    "salaryV": 2
   },
   "フアン・コルニエル": {
-   "revid": 110571593,
+   "revid": 112048865,
    "title": "フアン・コルニエル",
    "updatedThrough": null,
    "batting": null,
@@ -29525,7 +29529,7 @@
    "salaryV": 2
   },
   "安藤銀杜": {
-   "revid": 111138347,
+   "revid": 112048913,
    "title": "安藤銀杜",
    "updatedThrough": 2026,
    "batting": null,
@@ -39227,7 +39231,7 @@
    "salaryV": 2
   },
   "九里亜蓮": {
-   "revid": 111637616,
+   "revid": 112049764,
    "title": "九里亜蓮",
    "updatedThrough": 2026,
    "batting": null,
@@ -47296,7 +47300,7 @@
    "salaryV": 2
   },
   "田島光祐": {
-   "revid": 111791669,
+   "revid": 112048742,
    "title": "田島光祐",
    "updatedThrough": null,
    "batting": null,
@@ -47336,7 +47340,7 @@
    "salaryV": 2
   },
   "今坂幸暉": {
-   "revid": 110221259,
+   "revid": 112048751,
    "title": "今坂幸暉",
    "updatedThrough": null,
    "batting": null,
@@ -55901,7 +55905,7 @@
    "salaryV": 2
   },
   "鈴木貴大": {
-   "revid": 111911656,
+   "revid": 112048781,
    "title": "鈴木貴大",
    "updatedThrough": null,
    "batting": null,
