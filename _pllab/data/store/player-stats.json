@@ -1,6 +1,6 @@
 {
- "hash": "6ec30062a6637cdec2390661f59bdd1e5c688aa9367928dcfe19c3b464f19549",
- "saved_at": "2026-12-05T22:32:24.385Z",
+ "hash": "112ed5ea09109d7856926c7d99c901b464d8f4736a445e0294ce804ad42cf145",
+ "saved_at": "2026-12-06T12:03:21.854Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -7693,9 +7693,9 @@
    "salaryV": 2
   },
   "山縣秀": {
-   "revid": 112032126,
+   "revid": 112043060,
    "title": "山縣秀",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2025,
@@ -7720,6 +7720,31 @@
      "HBP": 2,
      "SO": 34,
      "GDP": 4,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "日本ハム",
+     "team_id": "F",
+     "G": 61,
+     "PA": 107,
+     "AB": 97,
+     "R": 9,
+     "H": 22,
+     "D": 4,
+     "T": 0,
+     "HR": 0,
+     "TB": 26,
+     "RBI": 5,
+     "SB": 2,
+     "CS": 0,
+     "SH": 5,
+     "SF": 0,
+     "BB": 5,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 16,
+     "GDP": 0,
      "valid": true
     }
    ],
@@ -9905,6 +9930,16 @@
      "yen": 2600000
     }
    },
+   "salaryV": 2
+  },
+  "横山永遠": {
+   "revid": 112040237,
+   "title": "横山永遠",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 2
   },
   "安西叶翔": {
@@ -17408,7 +17443,7 @@
    "salaryV": 2
   },
   "伊藤裕季也": {
-   "revid": 111996412,
+   "revid": 112044602,
    "title": "伊藤裕季也",
    "updatedThrough": 2025,
    "batting": [
@@ -33478,7 +33513,7 @@
    "salaryV": 2
   },
   "松川虎生": {
-   "revid": 112026065,
+   "revid": 112042866,
    "title": "松川虎生",
    "updatedThrough": 2026,
    "batting": [
@@ -34353,7 +34388,7 @@
    "salaryV": 2
   },
   "池田来翔": {
-   "revid": 112026204,
+   "revid": 112042905,
    "title": "池田来翔",
    "updatedThrough": 2026,
    "batting": [
@@ -34499,7 +34534,7 @@
    "salaryV": 2
   },
   "友杉篤輝": {
-   "revid": 112026298,
+   "revid": 112042942,
    "title": "友杉篤輝",
    "updatedThrough": 2026,
    "batting": [
@@ -34841,7 +34876,7 @@
    "salaryV": 2
   },
   "藤岡裕大": {
-   "revid": 112026348,
+   "revid": 112042998,
    "title": "藤岡裕大",
    "updatedThrough": 2026,
    "batting": [
@@ -35379,7 +35414,7 @@
    "salaryV": 2
   },
   "宮崎竜成": {
-   "revid": 112027061,
+   "revid": 112043028,
    "title": "宮崎竜成",
    "updatedThrough": 2026,
    "batting": [
@@ -35738,7 +35773,7 @@
    "salaryV": 2
   },
   "茶谷健太": {
-   "revid": 112026881,
+   "revid": 112043049,
    "title": "茶谷健太",
    "updatedThrough": 2026,
    "batting": [
@@ -35934,7 +35969,7 @@
    "salaryV": 2
   },
   "髙部瑛斗": {
-   "revid": 112025921,
+   "revid": 112043176,
    "title": "髙部瑛斗",
    "updatedThrough": 2026,
    "batting": [
@@ -36397,7 +36432,7 @@
    "salaryV": 2
   },
   "石川慎吾": {
-   "revid": 112026509,
+   "revid": 112043204,
    "title": "石川慎吾",
    "updatedThrough": 2026,
    "batting": [
@@ -46471,7 +46506,7 @@
    "salaryV": 2
   },
   "渡邉一生": {
-   "revid": 112036779,
+   "revid": 112038573,
    "title": "渡邉一生",
    "updatedThrough": null,
    "batting": null,
@@ -55419,6 +55454,36 @@
    },
    "salaryV": 2
   },
+  "安德駿": {
+   "revid": 112043052,
+   "title": "安德駿",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
+  "相良雅斗": {
+   "revid": 112043062,
+   "title": "相良雅斗",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
+  "木村大成": {
+   "revid": 112043032,
+   "title": "木村大成",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "飛田悠成": {
    "revid": 110205433,
    "title": "飛田悠成",
@@ -55619,6 +55684,142 @@
    },
    "salaryV": 2
   },
+  "秋広優人": {
+   "revid": 112043018,
+   "title": "秋広優人",
+   "updatedThrough": 2026,
+   "batting": [
+    {
+     "year": 2021,
+     "team": "巨人",
+     "team_id": null,
+     "G": 1,
+     "PA": 1,
+     "AB": 1,
+     "R": 0,
+     "H": 0,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 0,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2023,
+     "team": "巨人",
+     "team_id": null,
+     "G": 121,
+     "PA": 439,
+     "AB": 406,
+     "R": 36,
+     "H": 111,
+     "D": 18,
+     "T": 2,
+     "HR": 10,
+     "TB": 163,
+     "RBI": 41,
+     "SB": 0,
+     "CS": 1,
+     "SH": 2,
+     "SF": 3,
+     "BB": 26,
+     "IBB": 2,
+     "HBP": 2,
+     "SO": 79,
+     "GDP": 9,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "巨人",
+     "team_id": null,
+     "G": 26,
+     "PA": 48,
+     "AB": 46,
+     "R": 5,
+     "H": 12,
+     "D": 1,
+     "T": 0,
+     "HR": 0,
+     "TB": 13,
+     "RBI": 1,
+     "SB": 1,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 12,
+     "GDP": 1,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "巨人",
+     "team_id": null,
+     "G": 5,
+     "PA": 8,
+     "AB": 7,
+     "R": 0,
+     "H": 1,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 1,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 1,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 22,
+     "PA": 59,
+     "AB": 53,
+     "R": 4,
+     "H": 11,
+     "D": 2,
+     "T": 0,
+     "HR": 1,
+     "TB": 16,
+     "RBI": 4,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 5,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 16,
+     "GDP": 1,
+     "valid": true
+    }
+   ],
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "西尾歩真": {
    "revid": 110902883,
    "title": "西尾歩真",
@@ -55640,7 +55841,7 @@
    "salaryV": 2
   },
   "ジョナサン・モレノ": {
-   "revid": 112032029,
+   "revid": 112045940,
    "title": "福岡ソフトバンクホークスの選手一覧",
    "updatedThrough": null,
    "batting": null,

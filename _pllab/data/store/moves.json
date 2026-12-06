@@ -1,15 +1,41 @@
 {
- "hash": "b93173069e32a0fc0d3e5ea34ab880951c9528f9e532916211bc3374fdef4256",
- "saved_at": "2026-12-05T13:11:01.338Z",
+ "hash": "3b4aee22eac746f20c422538911ce7be774808bc6adc2defc90b665ca0ac89a3",
+ "saved_at": "2026-12-06T12:04:01.527Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112028755,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112028755",
-   "count": 274
+   "revid": 112042386,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112042386",
+   "count": 275
   }
  ],
  "events": [
+  {
+   "date": "2026-12-06",
+   "text": "福岡ソフトバンクホークスは、戦力外になっていた安徳駿、相良雅斗、木村大成、秋広優人と育成再契約を締結したことを発表。背番号は以下の通り。",
+   "details": [
+    "安徳駿：28→165",
+    "相良雅斗：50→166",
+    "木村大成：56→167",
+    "秋広優人：52→168"
+   ],
+   "teams": [
+    "H"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/06/post2054997/",
+     "site": "Full-Count（フルカウント） ― 野球ニュース・速報・コラム ―",
+     "date": "2026-12-06"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-05",
    "text": "千葉ロッテマリーンズは、前サムスン・ライオンズの投手のクリス・パダックを獲得したことを発表。",
