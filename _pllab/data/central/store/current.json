@@ -1,6 +1,6 @@
 {
- "hash": "33181181c19604f08f0f77050ee8ade53dbb9215f92f83a63a4bab1d6aab410a",
- "saved_at": "2026-12-05T22:34:55.707Z",
+ "hash": "5a86979e0a10df12c89ff41d7cc9e2a0806a09b386dd934b6a01540efbbd1f0b",
+ "saved_at": "2026-12-06T12:11:03.519Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-06 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112006205）、Template:阪神タイガースの選手・スタッフ（版 112002527）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 112007228）、Template:東京ヤクルトスワローズの選手・スタッフ（版 111987519）、Template:中日ドラゴンズの選手・スタッフ（版 112016100）、2026年の日本プロ野球（版 112028755）"
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112006205）、Template:阪神タイガースの選手・スタッフ（版 112002527）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 112007228）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112039280）、Template:中日ドラゴンズの選手・スタッフ（版 112016100）、2026年の日本プロ野球（版 112042386）"
     },
     "titles": [
      {
@@ -4706,6 +4706,21 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "w364668b7bc",
+      "team_id": "S",
+      "name": "アクトン",
+      "name_kana": null,
+      "number": "11",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ギャレット・アクトン",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w5e06a05370",
       "team_id": "S",
       "name": "石山泰稚",
@@ -5036,6 +5051,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w370f370cc5",
+      "team_id": "S",
+      "name": "{{仮リンク|ニック・ガルシア|En|Nick_Garcia_",
+      "name_kana": null,
+      "number": "50",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": null,
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w7f9805c528",
       "team_id": "S",
       "name": "飯田琉斗",
@@ -5108,6 +5138,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "廣澤優",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w583521004f",
+      "team_id": "S",
+      "name": "ブラッサ",
+      "name_kana": null,
+      "number": "71",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ランデン・ブラッサ",
       "roster_type": "支配下"
      },
      {

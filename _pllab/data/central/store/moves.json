@@ -1,15 +1,35 @@
 {
- "hash": "abf291903a67f553f8b5f8c8ea2602983fa5a0042fdf8cba3f4bf113b6ad0bd7",
- "saved_at": "2026-12-05T13:22:00.756Z",
+ "hash": "2a4c621622ca3c1aff224576bd99d33fa2895f279a4230db5d79d51848d787ce",
+ "saved_at": "2026-12-06T12:12:00.549Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112028755,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112028755",
-   "count": 267
+   "revid": 112042386,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112042386",
+   "count": 269
   }
  ],
  "events": [
+  {
+   "date": "2026-12-06",
+   "text": "中日ドラゴンズは、来季のチームスローガンが「変革」に決定したことを発表。",
+   "details": [],
+   "teams": [
+    "D"
+   ],
+   "categories": [
+    "その他"
+   ],
+   "sources": [
+    {
+     "url": "https://dragons.jp/news/2026/info-slogan.php",
+     "site": "中日ドラゴンズ オフィシャルウェブサイト",
+     "date": null
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-05",
    "text": "横浜DeNAベイスターズは、新入団選手の背番号を以下の通り発表。なお、ドラフト3位で指名を受けた杉本寛斎は、仮契約を結んでおらず、この日行われた新入団選手発表会を欠席した。",
@@ -39,6 +59,27 @@
      "url": "https://hochi.news/articles/20261104-OHT1T51054.html?page=1#goog_rewarded",
      "site": "スポーツ報知",
      "date": "2026-11-04"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "東京ヤクルトスワローズは、今季メキシカン・リーグでプレーしていた投手のランデン・ブラッサ、ミネソタ・ツインズでプレーしていた投手のギャレット・アクトン、シアトル・マリナーズでプレーしていた投手のニック・ガルシアを獲得したことを発表。背番号はブラッサが71、アクトンが11、ガルシアが50。",
+   "details": [],
+   "teams": [
+    "S"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/05/post2054719/",
+     "site": "Full-Count",
+     "date": "2026-12-05"
     }
    ],
    "origin": "wikipedia",
@@ -274,7 +315,7 @@
     "森煌誠：60",
     "車谷仁：121",
     "田代旭：127",
-    "皆吉&#xfa45;翔：129"
+    "皆吉海翔：129"
    ],
    "teams": [
     "C"

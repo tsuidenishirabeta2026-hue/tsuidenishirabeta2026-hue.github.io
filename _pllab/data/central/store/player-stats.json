@@ -1,6 +1,6 @@
 {
- "hash": "b82fc9e72d04d363e38291028429ba7bb4242fa8d1dbdfd9e9b745c191b080b9",
- "saved_at": "2026-12-05T22:34:55.998Z",
+ "hash": "25706867e74022502e84f6e0ff6ddcd45adcd0096d0852a30908c4a167b457da",
+ "saved_at": "2026-12-06T12:11:03.862Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -7165,7 +7165,7 @@
    "salaryV": 2
   },
   "浦田俊輔": {
-   "revid": 111989376,
+   "revid": 112038986,
    "title": "浦田俊輔",
    "updatedThrough": 2026,
    "batting": [
@@ -9402,7 +9402,7 @@
    "salaryV": 2
   },
   "西川歩": {
-   "revid": 112035702,
+   "revid": 112039667,
    "title": "西川歩",
    "updatedThrough": null,
    "batting": null,
@@ -16664,7 +16664,7 @@
    "salaryV": 2
   },
   "近本光司": {
-   "revid": 111814452,
+   "revid": 112044253,
    "title": "近本光司",
    "updatedThrough": 2026,
    "batting": [
@@ -18410,7 +18410,7 @@
    "salaryV": 2
   },
   "小川一平 (野球)": {
-   "revid": 111742498,
+   "revid": 112043587,
    "title": "小川一平 (野球)",
    "updatedThrough": 2026,
    "batting": null,
@@ -28406,7 +28406,7 @@
    "salaryV": 2
   },
   "東浜巨": {
-   "revid": 111823693,
+   "revid": 112046220,
    "title": "東浜巨",
    "updatedThrough": 2026,
    "batting": null,
@@ -31997,7 +31997,7 @@
    "salaryV": 2
   },
   "斉藤優汰": {
-   "revid": 111679463,
+   "revid": 112044002,
    "title": "斉藤優汰",
    "updatedThrough": 2025,
    "batting": null,
@@ -36659,6 +36659,98 @@
      "yen": 3000000
     }
    },
+   "salaryV": 2
+  },
+  "ギャレット・アクトン": {
+   "revid": 112041599,
+   "title": "ギャレット・アクトン",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2023,
+     "team": "OAK",
+     "team_id": null,
+     "G": 6,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 32,
+     "outs": 17,
+     "H": 9,
+     "HR": 3,
+     "BB": 5,
+     "IBB": 2,
+     "HBP": 1,
+     "SO": 5,
+     "WP": 0,
+     "BK": 0,
+     "R": 8,
+     "ER": 8,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "TB",
+     "team_id": null,
+     "G": 1,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 5,
+     "outs": 3,
+     "H": 0,
+     "HR": 0,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "WP": 0,
+     "BK": 0,
+     "R": 0,
+     "ER": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "MIN",
+     "team_id": null,
+     "G": 7,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 51,
+     "outs": 33,
+     "H": 10,
+     "HR": 1,
+     "BB": 6,
+     "IBB": 1,
+     "HBP": 2,
+     "SO": 14,
+     "WP": 0,
+     "BK": 0,
+     "R": 10,
+     "ER": 7,
+     "valid": true
+    }
+   ],
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 2
   },
   "石山泰稚": {
@@ -55176,7 +55268,7 @@
    "salaryV": 2
   },
   "川越誠司": {
-   "revid": 112005380,
+   "revid": 112041086,
    "title": "川越誠司",
    "updatedThrough": 2025,
    "batting": [
