@@ -1,15 +1,189 @@
 {
- "hash": "3b4aee22eac746f20c422538911ce7be774808bc6adc2defc90b665ca0ac89a3",
- "saved_at": "2026-12-06T12:04:01.527Z",
+ "hash": "1db4fa52f8a85adda146979d22ee156dc4291abb39c615ec41dc7469bd7bf53c",
+ "saved_at": "2026-12-07T13:01:24.817Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112042386,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112042386",
-   "count": 275
+   "revid": 112060398,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112060398",
+   "count": 282
   }
  ],
  "events": [
+  {
+   "date": "2026-12-07",
+   "text": "オイシックス新潟アルビレックス・ベースボール・クラブは、オリックスを戦力外となっていた寿賀弘都を獲得したことを発表。",
+   "details": [],
+   "teams": [
+    "B"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.niigata-albirex-bc.jp/news/32490/",
+     "site": "オイシックス新潟アルビレックス・ベースボール・クラブ",
+     "date": "2026-12-07"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "北海道日本ハムファイターズは、ソフトバンクを戦力外となっていた長谷川威展を育成契約で獲得したことを発表。",
+   "details": [],
+   "teams": [
+    "F",
+    "H"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612070000868.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-07"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "オリックス・バファローズは、陳睦衡と来季の契約を締結したことと、西武を戦力外となっていたシンクレアとの育成契約の締結を発表、シンクレアの背番号は129。",
+   "details": [],
+   "teams": [
+    "L",
+    "B"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/07/articles/20261207s00001173171000c.html",
+     "site": "スポニチ Sponichi Annex",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/07/articles/20261207s00001173170000c.html",
+     "site": "スポニチ Sponichi Annex",
+     "date": "2026-12-07"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "福岡ソフトバンクホークスは、新入団選手の背番号を以下の通り発表。なお、ドラフト9位で指名を受けた佐藤幻瑛は、仮契約を結んでおらず、この日行われた新入団選手発表会を欠席した。",
+   "details": [
+    "鈴木泰成：14",
+    "有馬伽久：27",
+    "渡辺和大：29",
+    "藤森康淳：39",
+    "猪俣駿太：50",
+    "小坪碧人：57",
+    "中川大雅：52",
+    "深見一騎：58",
+    "丹羽涼介：120",
+    "管田彪翔：124",
+    "杉本幸基：126",
+    "田本聖貴：130",
+    "亀田優次郎：132",
+    "木下瑛二：135",
+    "辻村大我：136",
+    "村山勇太：142",
+    "根鈴風大：153",
+    "神谷虎之介：156",
+    "鶴川内陽：157",
+    "松林幸紀：162",
+    "村雲脩吾：163",
+    "平山護：164"
+   ],
+   "teams": [
+    "H"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "ドラフト",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://nishispo.nishinippon.co.jp/article/1063698",
+     "site": "西スポWEB OTTO!",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://www.daily.co.jp/baseball/2026/12/07/0021112245.shtml",
+     "site": "デイリースポーツ",
+     "date": "2026-12-07"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "東北楽天ゴールデンイーグルスは、戦力外通告を受けていた前田銀治、DeNAを今季限りで引退した西巻賢二、前投手コーチの塩見貴洋のアカデミーコーチ就任を発表。",
+   "details": [],
+   "teams": [
+    "E"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退",
+    "首脳陣"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/07/post2055344/",
+     "site": "Full-Count",
+     "date": "2026-12-07"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "千葉ロッテマリーンズは、新入団選手の背番号を以下の通り発表。",
+   "details": [
+    "米沢友翔：11",
+    "前田侑大：28",
+    "長屋竣大：41",
+    "黒田義信：50",
+    "新城楓雅：59",
+    "田中皐晴：68",
+    "若藤芽空：141",
+    "佐々木十央真：142",
+    "内田心温：143"
+   ],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612070001055.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-07"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-06",
    "text": "福岡ソフトバンクホークスは、戦力外になっていた安徳駿、相良雅斗、木村大成、秋広優人と育成再契約を締結したことを発表。背番号は以下の通り。",
@@ -31,6 +205,27 @@
      "url": "https://full-count.jp/2026/12/06/post2054997/",
      "site": "Full-Count（フルカウント） ― 野球ニュース・速報・コラム ―",
      "date": "2026-12-06"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "東北楽天ゴールデンイーグルスから戦力外通告を受けていた伊藤光が、今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "E"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612060001503.html",
+     "site": "www.nikkansports.com",
+     "date": "2026-12-07"
     }
    ],
    "origin": "wikipedia",
