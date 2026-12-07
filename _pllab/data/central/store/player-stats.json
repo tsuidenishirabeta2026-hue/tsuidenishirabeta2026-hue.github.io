@@ -1,6 +1,6 @@
 {
- "hash": "3f577cabecf195fca19fa11e5c00246975e2e29c7424221e73446dafbe61afc3",
- "saved_at": "2026-12-06T22:35:11.068Z",
+ "hash": "5c935f7b28263fe92154d75f13737e35d6c1e347581854e87dc45582131cd4bd",
+ "saved_at": "2026-12-07T13:01:35.657Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -10285,6 +10285,26 @@
    },
    "salaryV": 2
   },
+  "馬場拓海 (野球)": {
+   "revid": 112055813,
+   "title": "馬場拓海 (野球)",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "1000万円",
+    "yen": 10000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "1000万円",
+     "yen": 10000000
+    }
+   },
+   "salaryV": 2
+  },
   "大竹耕太郎": {
    "revid": 111854684,
    "title": "大竹耕太郎",
@@ -11356,6 +11376,16 @@
    },
    "salaryV": 2
   },
+  "常深颯大": {
+   "revid": 112055859,
+   "title": "常深颯大",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "及川雅貴": {
    "revid": 111741508,
    "title": "及川雅貴",
@@ -11884,6 +11914,26 @@
     "2026": {
      "text": "480万円",
      "yen": 4800000
+    }
+   },
+   "salaryV": 2
+  },
+  "的場吏玖": {
+   "revid": 112060243,
+   "title": "的場吏玖",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "700万円",
+    "yen": 7000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "700万円",
+     "yen": 7000000
     }
    },
    "salaryV": 2
@@ -14416,6 +14466,16 @@
    },
    "salaryV": 2
   },
+  "越川海翔": {
+   "revid": 112056013,
+   "title": "越川海翔",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "藤田健斗": {
    "revid": 111404641,
    "title": "藤田健斗",
@@ -16100,6 +16160,26 @@
    },
    "salaryV": 2
   },
+  "相羽寛太": {
+   "revid": 112055895,
+   "title": "相羽寛太",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "1000万円",
+    "yen": 10000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "1000万円",
+     "yen": 10000000
+    }
+   },
+   "salaryV": 2
+  },
   "百﨑蒼生": {
    "revid": 111844611,
    "title": "百﨑蒼生",
@@ -16880,6 +16960,26 @@
     "2026": {
      "text": "5億円",
      "yen": 500000000
+    }
+   },
+   "salaryV": 2
+  },
+  "榊原七斗": {
+   "revid": 112060561,
+   "title": "榊原七斗",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "1600万円",
+    "yen": 16000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "1600万円",
+     "yen": 16000000
     }
    },
    "salaryV": 2
@@ -17811,7 +17911,7 @@
    "salaryV": 2
   },
   "福島圭音": {
-   "revid": 111845073,
+   "revid": 112058312,
    "title": "福島圭音",
    "updatedThrough": 2026,
    "batting": [
@@ -18848,6 +18948,26 @@
    },
    "salaryV": 2
   },
+  "山下健信": {
+   "revid": 112060309,
+   "title": "山下健信",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "300万円",
+    "yen": 3000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "300万円",
+     "yen": 3000000
+    }
+   },
+   "salaryV": 2
+  },
   "町田隼乙": {
    "revid": 111859176,
    "title": "町田隼乙",
@@ -18869,7 +18989,7 @@
    "salaryV": 2
   },
   "川﨑俊哲": {
-   "revid": 105657266,
+   "revid": 112058549,
    "title": "川﨑俊哲",
    "updatedThrough": null,
    "batting": null,
@@ -25406,7 +25526,7 @@
    "salaryV": 2
   },
   "柴田竜拓": {
-   "revid": 111909037,
+   "revid": 112055260,
    "title": "柴田竜拓",
    "updatedThrough": 2026,
    "batting": [
@@ -25686,7 +25806,35 @@
      "valid": true
     }
    ],
-   "pitching": null,
+   "pitching": [
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": "DB",
+     "G": 1,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 1,
+     "outs": 1,
+     "H": 0,
+     "HR": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "WP": 0,
+     "BK": 0,
+     "R": 0,
+     "ER": 0,
+     "valid": true
+    }
+   ],
    "salary": {
     "text": "4700万円",
     "yen": 47000000,
@@ -32269,9 +32417,9 @@
    "salaryV": 2
   },
   "玉村昇悟": {
-   "revid": 108160555,
+   "revid": 112058772,
    "title": "玉村昇悟",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -32407,6 +32555,33 @@
      "BK": 0,
      "R": 40,
      "ER": 38,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "広島",
+     "team_id": "C",
+     "G": 16,
+     "GS": 16,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 6,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 341,
+     "outs": 256,
+     "H": 74,
+     "HR": 7,
+     "BB": 17,
+     "IBB": 0,
+     "HBP": 4,
+     "SO": 61,
+     "WP": 1,
+     "BK": 1,
+     "R": 28,
+     "ER": 25,
      "valid": true
     }
    ],
@@ -40524,6 +40699,16 @@
    },
    "salaryV": 2
   },
+  "ニック・ガルシア (野球)": {
+   "revid": 112054518,
+   "title": "ニック・ガルシア (野球)",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 2
+  },
   "飯田琉斗": {
    "revid": 111328094,
    "title": "飯田琉斗",
@@ -41059,6 +41244,16 @@
      "yen": 3000000
     }
    },
+   "salaryV": 2
+  },
+  "ランデン・ブラッサ": {
+   "revid": 112059010,
+   "title": "ランデン・ブラッサ",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 2
   },
   "古賀優大": {
