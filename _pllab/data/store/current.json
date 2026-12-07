@@ -1,6 +1,6 @@
 {
- "hash": "2040249d2450121dff2d7dbbcc83dd836316af1e8632d9a583eb2975078705cc",
- "saved_at": "2026-12-07T13:00:55.776Z",
+ "hash": "4fa50ff4ea90c3d3743efd3f9db7ba62cfed0941275d9a998b20c28cb65f7dae",
+ "saved_at": "2026-12-07T22:49:53.432Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-07",
+     "as_of_date": "2026-12-08",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-07 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112002294）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112007244）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112026916）、Template:オリックス・バファローズの選手・スタッフ（版 112057911）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112042967）、2026年の日本プロ野球（版 112060398）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-08 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112062189）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112007244）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112061463）、Template:オリックス・バファローズの選手・スタッフ（版 112057911）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112042967）、2026年の日本プロ野球（版 112061627）"
     },
     "titles": [
      {
@@ -4972,6 +4972,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "武内涼太",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w1d104e1628",
+      "team_id": "M",
+      "name": "佐々木十央真",
+      "name_kana": null,
+      "number": "142",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "佐々木十央真",
       "roster_type": "育成"
      },
      {
