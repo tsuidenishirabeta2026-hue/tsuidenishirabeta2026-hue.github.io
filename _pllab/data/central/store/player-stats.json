@@ -1,6 +1,6 @@
 {
- "hash": "5c935f7b28263fe92154d75f13737e35d6c1e347581854e87dc45582131cd4bd",
- "saved_at": "2026-12-07T13:01:35.657Z",
+ "hash": "9333da32db1fb8054d70d3d228576f54a76939e656f01e74d262402d7dfc9084",
+ "saved_at": "2026-12-07T22:50:37.423Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -8732,7 +8732,7 @@
    "salaryV": 2
   },
   "トレイ・キャベッジ": {
-   "revid": 112016317,
+   "revid": 112064491,
    "title": "トレイ・キャベッジ",
    "updatedThrough": 2026,
    "batting": [
@@ -12693,6 +12693,26 @@
    },
    "salaryV": 2
   },
+  "石井康輝": {
+   "revid": 112063245,
+   "title": "石井康輝",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "600万円|経歴=* 箕面学園高等学校",
+    "yen": 6000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "600万円|経歴=* 箕面学園高等学校",
+     "yen": 6000000
+    }
+   },
+   "salaryV": 2
+  },
   "石井大智": {
    "revid": 111937746,
    "title": "石井大智",
@@ -14467,7 +14487,7 @@
    "salaryV": 2
   },
   "越川海翔": {
-   "revid": 112056013,
+   "revid": 112061954,
    "title": "越川海翔",
    "updatedThrough": null,
    "batting": null,
@@ -16623,7 +16643,7 @@
    "salaryV": 2
   },
   "森下翔太": {
-   "revid": 111955787,
+   "revid": 112064467,
    "title": "森下翔太",
    "updatedThrough": 2026,
    "batting": [
@@ -18949,7 +18969,7 @@
    "salaryV": 2
   },
   "山下健信": {
-   "revid": 112060309,
+   "revid": 112063198,
    "title": "山下健信",
    "updatedThrough": null,
    "batting": null,
@@ -56592,7 +56612,7 @@
    "salaryV": 2
   },
   "石川大峨": {
-   "revid": 112020323,
+   "revid": 112062382,
    "title": "石川大峨",
    "updatedThrough": null,
    "batting": null,
