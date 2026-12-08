@@ -1,6 +1,6 @@
 {
- "hash": "e036da4300f967800bdd1a504bb70d67e3e1f0425069d538acb0eb3af0af1831",
- "saved_at": "2026-12-08T13:16:49.964Z",
+ "hash": "583ad99e189f7805df707f94e182e8da42080a6a6fd0f589088515b13b2561ad",
+ "saved_at": "2026-12-08T22:44:37.475Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -20789,7 +20789,7 @@
    "salaryV": 2
   },
   "岩城颯空": {
-   "revid": 111539939,
+   "revid": 112075177,
    "title": "岩城颯空",
    "updatedThrough": 2026,
    "batting": null,
@@ -20822,8 +20822,18 @@
      "valid": true
     }
    ],
-   "salary": null,
-   "salaryHistory": {},
+   "salary": {
+    "text": "2500万円",
+    "yen": 25000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "2500万円",
+     "yen": 25000000
+    }
+   },
    "salaryV": 2
   },
   "武内夏暉": {
@@ -23701,7 +23711,7 @@
    "salaryV": 2
   },
   "龍山暖": {
-   "revid": 107832191,
+   "revid": 112075734,
    "title": "龍山暖",
    "updatedThrough": null,
    "batting": null,
@@ -23984,7 +23994,7 @@
    "salaryV": 2
   },
   "齋藤大翔": {
-   "revid": 111300263,
+   "revid": 112076406,
    "title": "齋藤大翔",
    "updatedThrough": 2026,
    "batting": [
@@ -32177,11 +32187,174 @@
    "salaryV": 2
   },
   "鈴木昭汰": {
-   "revid": 112052316,
+   "revid": 112074714,
    "title": "鈴木昭汰",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
-   "pitching": null,
+   "pitching": [
+    {
+     "year": 2021,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 23,
+     "GS": 12,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 4,
+     "SV": 0,
+     "HLD": 1,
+     "BF": 341,
+     "outs": 238,
+     "H": 78,
+     "HR": 10,
+     "BB": 28,
+     "IBB": 0,
+     "HBP": 2,
+     "SO": 76,
+     "WP": 2,
+     "BK": 0,
+     "R": 38,
+     "ER": 36,
+     "valid": true
+    },
+    {
+     "year": 2022,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 6,
+     "GS": 3,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 3,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 65,
+     "outs": 37,
+     "H": 22,
+     "HR": 1,
+     "BB": 9,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 5,
+     "WP": 0,
+     "BK": 0,
+     "R": 10,
+     "ER": 10,
+     "valid": true
+    },
+    {
+     "year": 2023,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 13,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 67,
+     "outs": 49,
+     "H": 12,
+     "HR": 2,
+     "BB": 7,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 13,
+     "WP": 0,
+     "BK": 0,
+     "R": 8,
+     "ER": 5,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 51,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 2,
+     "SV": 5,
+     "HLD": 27,
+     "BF": 194,
+     "outs": 148,
+     "H": 32,
+     "HR": 2,
+     "BB": 18,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 42,
+     "WP": 1,
+     "BK": 0,
+     "R": 7,
+     "ER": 5,
+     "valid": false
+    },
+    {
+     "year": 2025,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 29,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 3,
+     "SV": 5,
+     "HLD": 14,
+     "BF": 122,
+     "outs": 84,
+     "H": 32,
+     "HR": 1,
+     "BB": 8,
+     "IBB": 0,
+     "HBP": 2,
+     "SO": 27,
+     "WP": 2,
+     "BK": 0,
+     "R": 15,
+     "ER": 15,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 55,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 6,
+     "L": 3,
+     "SV": 1,
+     "HLD": 33,
+     "BF": 208,
+     "outs": 158,
+     "H": 43,
+     "HR": 5,
+     "BB": 12,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 43,
+     "WP": 0,
+     "BK": 0,
+     "R": 14,
+     "ER": 14,
+     "valid": true
+    }
+   ],
    "salary": {
     "text": "5100万円",
     "yen": 51000000,
@@ -47772,7 +47945,7 @@
    "salaryV": 2
   },
   "頓宮裕真": {
-   "revid": 112068566,
+   "revid": 112075036,
    "title": "頓宮裕真",
    "updatedThrough": 2026,
    "batting": [
@@ -55915,7 +56088,7 @@
    "salaryV": 2
   },
   "杉本幸基": {
-   "revid": 112067053,
+   "revid": 112074409,
    "title": "杉本幸基",
    "updatedThrough": 2026,
    "batting": null,

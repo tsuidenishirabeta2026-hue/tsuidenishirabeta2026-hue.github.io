@@ -1,6 +1,6 @@
 {
- "hash": "749016197b7fa725dc3362f3c517bc2bf02a9bd9b5fb476a6a4c2f626e9fa414",
- "saved_at": "2026-12-08T13:16:49.590Z",
+ "hash": "dd2c3c7dd2954b17c141982513b935234a3738717695c8e604322fe16c08d1b1",
+ "saved_at": "2026-12-08T22:44:37.150Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,14 +283,14 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-08",
+     "as_of_date": "2026-12-09",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-08 取得、支配下・育成を含む）です。",
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-09 取得、支配下・育成を含む）です。",
      "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112071516）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112007244）、Template:埼玉西武ライオンズの選手・スタッフ（版 111987877）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112070598）、Template:オリックス・バファローズの選手・スタッフ（版 112068632）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112066268）、2026年の日本プロ野球（版 112071639）"
     },
     "titles": [
