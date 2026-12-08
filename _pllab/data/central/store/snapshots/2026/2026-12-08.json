@@ -1,6 +1,6 @@
 {
- "hash": "e8c5505a19f44db2bc1617c94becc68b2b3d7a5495b456ba2750e0fd05703410",
- "saved_at": "2026-12-07T22:50:37.060Z",
+ "hash": "3f21feed5152406cff12f4d81f6a3fdadf9a3ff311b6b13ecb7ef68558474fed",
+ "saved_at": "2026-12-08T13:12:59.344Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-08 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112006205）、Template:阪神タイガースの選手・スタッフ（版 112055807）、Template:横浜DeNAベイスターズの選手・スタッフ（版 111988102）、Template:広島東洋カープの選手・スタッフ（版 112007228）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112060833）、Template:中日ドラゴンズの選手・スタッフ（版 112016100）、2026年の日本プロ野球（版 112061627）"
+   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112069328）、Template:阪神タイガースの選手・スタッフ（版 112067221）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112071020）、Template:広島東洋カープの選手・スタッフ（版 112069789）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112071112）、Template:中日ドラゴンズの選手・スタッフ（版 112071168）、2026年の日本プロ野球（版 112071639）"
   },
   "titles": [
    {
@@ -483,6 +483,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w23e9905c18",
+    "team_id": "G",
+    "name": "平田玲翔",
+    "name_kana": null,
+    "number": "54",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "平田玲翔",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w54136db4c1",
     "team_id": "G",
     "name": "宮原駿介",
@@ -543,6 +558,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "wecb4932625",
+    "team_id": "G",
+    "name": "杉本真滉",
+    "name_kana": null,
+    "number": "64",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "杉本真滉",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "wc2776e913c",
     "team_id": "G",
     "name": "石川達也",
@@ -570,6 +600,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "平内龍太",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "we519fc4d90",
+    "team_id": "G",
+    "name": "松平快聖",
+    "name_kana": null,
+    "number": "68",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "松平快聖",
     "roster_type": "支配下"
    },
    {
@@ -840,6 +885,36 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "砂川リチャード",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "wd2652abe6d",
+    "team_id": "G",
+    "name": "池田聖摩",
+    "name_kana": null,
+    "number": "56",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "池田聖摩",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w73b869bf3a",
+    "team_id": "G",
+    "name": "伊藤櫂人",
+    "name_kana": null,
+    "number": "59",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "伊藤櫂人",
     "roster_type": "支配下"
    },
    {
@@ -1338,6 +1413,21 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "w394f83d715",
+    "team_id": "G",
+    "name": "谷渕瑛仁",
+    "name_kana": null,
+    "number": "027",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "谷渕瑛仁",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "we20f9e473a",
     "team_id": "G",
     "name": "中田歩夢",
@@ -1383,6 +1473,21 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "wa2bac99f20",
+    "team_id": "G",
+    "name": "柳井球汰",
+    "name_kana": null,
+    "number": "005",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "柳井球汰",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "w0c24a73f3c",
     "team_id": "G",
     "name": "竹下徠空",
@@ -1413,6 +1518,21 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "wde7cc3e14f",
+    "team_id": "G",
+    "name": "松田陸斗",
+    "name_kana": null,
+    "number": "001",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "松田陸斗",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "w553f755564",
     "team_id": "G",
     "name": "相澤白虎",
@@ -1440,6 +1560,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "クリスチャン・フェリス",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "w7249240c08",
+    "team_id": "G",
+    "name": "嶋武仁",
+    "name_kana": null,
+    "number": "055",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "嶋武仁",
     "roster_type": "育成"
    },
    {
@@ -2070,6 +2205,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "中野拓夢",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "wd7b8b85ed3",
+    "team_id": "T",
+    "name": "中川圭太",
+    "name_kana": null,
+    "number": "8",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "中川圭太",
     "roster_type": "支配下"
    },
    {
@@ -2733,6 +2883,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w759dd5a2f0",
+    "team_id": "DB",
+    "name": "星野世那",
+    "name_kana": null,
+    "number": "27",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "星野世那",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w1ab61a9ac6",
     "team_id": "DB",
     "name": "篠木健太郎",
@@ -2745,6 +2910,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "篠木健太郎",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w085082e211",
+    "team_id": "DB",
+    "name": "小金井凌生",
+    "name_kana": null,
+    "number": "32",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "小金井凌生",
     "roster_type": "支配下"
    },
    {
@@ -2805,6 +2985,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "若松尚輝",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "wb07cc3c81d",
+    "team_id": "DB",
+    "name": "木口永翔",
+    "name_kana": null,
+    "number": "41",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "木口永翔",
     "roster_type": "支配下"
    },
    {
@@ -3003,6 +3198,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w927c4ea6b3",
+    "team_id": "DB",
+    "name": "神里陸",
+    "name_kana": null,
+    "number": "35",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "神里陸",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w7e5d5851ba",
     "team_id": "DB",
     "name": "古市尊",
@@ -3060,6 +3270,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "林琢真",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w7cd769b592",
+    "team_id": "DB",
+    "name": "保西雅則",
+    "name_kana": null,
+    "number": "0",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "保西雅則",
     "roster_type": "支配下"
    },
    {
@@ -3345,6 +3570,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "勝又温史",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "wed353b30e9",
+    "team_id": "DB",
+    "name": "坂口渉",
+    "name_kana": null,
+    "number": "57",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "坂口渉",
     "roster_type": "支配下"
    },
    {
@@ -3648,21 +3888,6 @@
     "roster_type": "支配下"
    },
    {
-    "player_id": "w8ae98a0c9c",
-    "team_id": "C",
-    "name": "森下暢仁",
-    "name_kana": null,
-    "number": "18",
-    "position": "投手",
-    "throws": null,
-    "bats": null,
-    "birth_date": null,
-    "from_date": null,
-    "to_date": null,
-    "wiki_title": "森下暢仁",
-    "roster_type": "支配下"
-   },
-   {
     "player_id": "wc53de9cd57",
     "team_id": "C",
     "name": "床田寛樹",
@@ -3768,6 +3993,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w77e703c596",
+    "team_id": "C",
+    "name": "野原元気",
+    "name_kana": null,
+    "number": "29",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "野原元気",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w6b1da38584",
     "team_id": "C",
     "name": "滝田一希",
@@ -3840,6 +4080,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "赤木晴哉",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w45993b2b97",
+    "team_id": "C",
+    "name": "吉川凌平",
+    "name_kana": null,
+    "number": "39",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "吉川凌平",
     "roster_type": "支配下"
    },
    {
@@ -3963,6 +4218,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "we6ab029e7d",
+    "team_id": "C",
+    "name": "森煌誠",
+    "name_kana": null,
+    "number": "60",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "森煌誠",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w7472596aa8",
     "team_id": "C",
     "name": "玉村昇悟",
@@ -4020,6 +4290,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "河野佳",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "wa69277dcbd",
+    "team_id": "C",
+    "name": "西野啓也",
+    "name_kana": null,
+    "number": "23",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "西野啓也",
     "roster_type": "支配下"
    },
    {
@@ -4113,6 +4398,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "wa306da2379",
+    "team_id": "C",
+    "name": "山里宝",
+    "name_kana": null,
+    "number": "6",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "山里宝",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "wf80ebcda6e",
     "team_id": "C",
     "name": "堂林翔太",
@@ -4170,6 +4470,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "林晃汰",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w9c64998989",
+    "team_id": "C",
+    "name": "光弘帆高",
+    "name_kana": null,
+    "number": "45",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "光弘帆高",
     "roster_type": "支配下"
    },
    {
@@ -4518,6 +4833,36 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "w950fa0172d",
+    "team_id": "C",
+    "name": "田代旭",
+    "name_kana": null,
+    "number": "127",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "田代旭",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "w483300f7c6",
+    "team_id": "C",
+    "name": "車谷仁",
+    "name_kana": null,
+    "number": "121",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "車谷仁",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "w09dee95d9b",
     "team_id": "C",
     "name": "岸本大希",
@@ -4530,6 +4875,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "岸本大希",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "w8c4af8c7e6",
+    "team_id": "C",
+    "name": "皆吉海翔",
+    "name_kana": null,
+    "number": "129",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "皆吉海翔",
     "roster_type": "育成"
    },
    {
@@ -4938,6 +5298,36 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "wedb72b0472",
+    "team_id": "S",
+    "name": "川平真也",
+    "name_kana": null,
+    "number": "53",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "川平真也",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w906175ae9f",
+    "team_id": "S",
+    "name": "石澤大和",
+    "name_kana": null,
+    "number": "58",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "石澤大和",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w7f9805c528",
     "team_id": "S",
     "name": "飯田琉斗",
@@ -5040,6 +5430,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "古賀優大",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "wfce8b8bb41",
+    "team_id": "S",
+    "name": "福原聖矢",
+    "name_kana": null,
+    "number": "22",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "福原聖矢",
     "roster_type": "支配下"
    },
    {
@@ -5268,6 +5673,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "wdce54fd915",
+    "team_id": "S",
+    "name": "高田瑛大",
+    "name_kana": null,
+    "number": "51",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "高田瑛大",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "wcad960594b",
     "team_id": "S",
     "name": "田中陽翔",
@@ -5280,6 +5700,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "田中陽翔",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w90b0734e50",
+    "team_id": "S",
+    "name": "渡邊隼輔",
+    "name_kana": null,
+    "number": "59",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "渡邊隼輔",
     "roster_type": "支配下"
    },
    {
@@ -5343,6 +5778,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "wd1c55b96ad",
+    "team_id": "S",
+    "name": "佐藤悠太",
+    "name_kana": null,
+    "number": "5",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "佐藤悠太",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w2efe71ffeb",
     "team_id": "S",
     "name": "塩見泰隆",
@@ -5355,6 +5805,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "塩見泰隆",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w9b3d795658",
+    "team_id": "S",
+    "name": "藤澤涼介",
+    "name_kana": null,
+    "number": "23",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "藤澤涼介",
     "roster_type": "支配下"
    },
    {
@@ -5463,6 +5928,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w8fd110a703",
+    "team_id": "S",
+    "name": "髙橋将大",
+    "name_kana": null,
+    "number": "011",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "髙橋将大",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "w5a2b3e7fcb",
     "team_id": "S",
     "name": "竹山日向",
@@ -5505,6 +5985,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "小宮悠瞳",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "wd60a03b74d",
+    "team_id": "S",
+    "name": "尾﨑完太",
+    "name_kana": null,
+    "number": "016",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "尾﨑完太",
     "roster_type": "育成"
    },
    {
@@ -5583,6 +6078,21 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "wafd30bd286",
+    "team_id": "S",
+    "name": "西野日向",
+    "name_kana": null,
+    "number": "023",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "西野日向",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "wa463dddd63",
     "team_id": "S",
     "name": "津田啓史",
@@ -5625,6 +6135,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "中西聖輝",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w10d88eeac4",
+    "team_id": "D",
+    "name": "宮原廉",
+    "name_kana": null,
+    "number": "12",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "宮原廉",
     "roster_type": "支配下"
    },
    {
@@ -5973,6 +6498,36 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w1e495fe4c3",
+    "team_id": "D",
+    "name": "鈴木悠悟",
+    "name_kana": null,
+    "number": "64",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "鈴木悠悟",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w54d20b1092",
+    "team_id": "D",
+    "name": "西田櫂吏",
+    "name_kana": null,
+    "number": "65",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "西田櫂吏",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w626f120037",
     "team_id": "D",
     "name": "近藤廉",
@@ -6018,6 +6573,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "wb1c1886c94",
+    "team_id": "D",
+    "name": "前嶋藍",
+    "name_kana": null,
+    "number": "27",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "前嶋藍",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w8e13ae0353",
     "team_id": "D",
     "name": "木下拓哉",
@@ -6045,6 +6615,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "味谷大誠",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w70b0a0e34b",
+    "team_id": "D",
+    "name": "清水智裕",
+    "name_kana": null,
+    "number": "44",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "清水智裕",
     "roster_type": "支配下"
    },
    {
@@ -6318,6 +6903,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w1981601686",
+    "team_id": "D",
+    "name": "柴崎聖人",
+    "name_kana": null,
+    "number": "24",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "柴崎聖人",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w6c632cac83",
     "team_id": "D",
     "name": "福元悠真",
@@ -6513,6 +7113,21 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "w22da7d8c3e",
+    "team_id": "D",
+    "name": "内藤崚",
+    "name_kana": null,
+    "number": "214",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "内藤崚",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "w1c4994eae6",
     "team_id": "D",
     "name": "山浅龍之介",
@@ -6570,6 +7185,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "緒方理貢",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "w785d4622d6",
+    "team_id": "D",
+    "name": "中西佳虎",
+    "name_kana": null,
+    "number": "215",
+    "position": "外野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "中西佳虎",
     "roster_type": "育成"
    },
    {
