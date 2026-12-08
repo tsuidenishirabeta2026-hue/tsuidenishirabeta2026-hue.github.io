@@ -1,6 +1,6 @@
 {
- "hash": "ac98932c50574e07e91215d9acea5b5911a466d719d17331cb2bf00796e2fbb4",
- "saved_at": "2026-12-08T13:12:59.920Z",
+ "hash": "c5ec76b5674738c993aa9d57186d777667825eb5e2a27567436d2ea8194b6ed2",
+ "saved_at": "2026-12-08T22:45:58.330Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -4914,7 +4914,7 @@
    "salaryV": 2
   },
   "小林誠司": {
-   "revid": 112071771,
+   "revid": 112076666,
    "title": "小林誠司",
    "updatedThrough": 2026,
    "batting": [
@@ -5246,15 +5246,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "4000万円",
-    "yen": 40000000,
-    "year": 2026,
+    "text": "3600万円",
+    "yen": 36000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "4000万円",
      "yen": 40000000
+    },
+    "2027": {
+     "text": "3600万円",
+     "yen": 36000000
     }
    },
    "salaryV": 2
@@ -41621,7 +41625,7 @@
    "salaryV": 2
   },
   "ランデン・ブラッサ": {
-   "revid": 112059010,
+   "revid": 112075795,
    "title": "ランデン・ブラッサ",
    "updatedThrough": null,
    "batting": null,
@@ -42942,7 +42946,7 @@
    "salaryV": 2
   },
   "鈴木叶": {
-   "revid": 111946048,
+   "revid": 112075968,
    "title": "鈴木叶",
    "updatedThrough": 2026,
    "batting": [
