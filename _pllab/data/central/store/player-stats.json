@@ -1,6 +1,6 @@
 {
- "hash": "141fb5cbb2ffab7aa1fb32b6c2ee052fc52e0d3b4aa254448c68f37599cfc448",
- "saved_at": "2026-12-09T14:48:32.640Z",
+ "hash": "4bc8b29ed8ed68a663106a8bdd5b3655a8aebc236d06c305a35f2dd6e1578861",
+ "saved_at": "2026-12-09T22:57:01.193Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -10184,7 +10184,7 @@
    "salaryV": 2
   },
   "馬場拓海 (野球)": {
-   "revid": 112055813,
+   "revid": 112088560,
    "title": "馬場拓海 (野球)",
    "updatedThrough": null,
    "batting": null,
@@ -15472,7 +15472,7 @@
    "salaryV": 2
   },
   "中川圭太": {
-   "revid": 112067728,
+   "revid": 112088592,
    "title": "中川圭太",
    "updatedThrough": 2025,
    "batting": [
@@ -16227,7 +16227,7 @@
    "salaryV": 2
   },
   "相羽寛太": {
-   "revid": 112055895,
+   "revid": 112088587,
    "title": "相羽寛太",
    "updatedThrough": null,
    "batting": null,
@@ -17031,7 +17031,7 @@
    "salaryV": 2
   },
   "榊原七斗": {
-   "revid": 112060561,
+   "revid": 112088601,
    "title": "榊原七斗",
    "updatedThrough": null,
    "batting": null,
@@ -33265,7 +33265,7 @@
    "salaryV": 2
   },
   "山里宝": {
-   "revid": 112001657,
+   "revid": 112088613,
    "title": "山里宝",
    "updatedThrough": null,
    "batting": null,
@@ -34244,7 +34244,7 @@
    "salaryV": 2
   },
   "光弘帆高": {
-   "revid": 112024775,
+   "revid": 112088616,
    "title": "光弘帆高",
    "updatedThrough": null,
    "batting": null,
@@ -44558,14 +44558,24 @@
    },
    "salaryV": 2
   },
-  "佐藤悠太": {
-   "revid": 111479614,
-   "title": "佐藤悠太",
+  "佐藤悠太 (野球)": {
+   "revid": 112048693,
+   "title": "佐藤悠太 (野球)",
    "updatedThrough": null,
    "batting": null,
    "pitching": null,
-   "salary": null,
-   "salaryHistory": {},
+   "salary": {
+    "text": "1600万円",
+    "yen": 16000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "1600万円",
+     "yen": 16000000
+    }
+   },
    "salaryV": 2
   },
   "塩見泰隆": {
@@ -54194,6 +54204,26 @@
     "2027": {
      "text": "2800万円",
      "yen": 28000000
+    }
+   },
+   "salaryV": 2
+  },
+  "鈴木悠悟": {
+   "revid": 112089993,
+   "title": "鈴木悠悟",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "540万円",
+    "yen": 5400000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "540万円",
+     "yen": 5400000
     }
    },
    "salaryV": 2
