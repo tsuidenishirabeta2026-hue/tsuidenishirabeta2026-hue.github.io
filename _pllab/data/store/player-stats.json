@@ -1,6 +1,6 @@
 {
- "hash": "3e5d172766d2dd88757405fda5d894fbeb3df70c3b2db208d5ec85758a914a2e",
- "saved_at": "2026-12-09T14:47:45.538Z",
+ "hash": "06cd0bcb429012d46019e615d92fbde6853fb49c6f32e6788882e0c88aefbd1d",
+ "saved_at": "2026-12-09T22:54:51.201Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -19742,7 +19742,7 @@
    "salaryV": 2
   },
   "川尻啓人": {
-   "revid": 111939492,
+   "revid": 112088658,
    "title": "川尻啓人",
    "updatedThrough": null,
    "batting": null,
@@ -21030,7 +21030,7 @@
    "salaryV": 2
   },
   "沢山優介": {
-   "revid": 111975354,
+   "revid": 112088685,
    "title": "沢山優介",
    "updatedThrough": null,
    "batting": null,
@@ -29295,7 +29295,7 @@
    "salaryV": 2
   },
   "後藤幸樹 (野球)": {
-   "revid": 112072623,
+   "revid": 112088687,
    "title": "後藤幸樹 (野球)",
    "updatedThrough": null,
    "batting": null,
@@ -30371,7 +30371,7 @@
    "salaryV": 2
   },
   "前田侑大": {
-   "revid": 112058182,
+   "revid": 112088642,
    "title": "前田侑大",
    "updatedThrough": null,
    "batting": null,
@@ -31682,7 +31682,7 @@
    "salaryV": 2
   },
   "長屋竣大": {
-   "revid": 112087435,
+   "revid": 112088645,
    "title": "長屋竣大",
    "updatedThrough": null,
    "batting": null,
@@ -33719,7 +33719,7 @@
    "salaryV": 2
   },
   "田村龍弘": {
-   "revid": 112026769,
+   "revid": 112088945,
    "title": "田村龍弘",
    "updatedThrough": 2026,
    "batting": [
@@ -37430,7 +37430,7 @@
    "salaryV": 2
   },
   "黒田義信": {
-   "revid": 112058190,
+   "revid": 112088654,
    "title": "黒田義信",
    "updatedThrough": null,
    "batting": null,
@@ -38535,7 +38535,7 @@
    "salaryV": 2
   },
   "角田楓斗": {
-   "revid": 112003378,
+   "revid": 112088524,
    "title": "角田楓斗",
    "updatedThrough": null,
    "batting": null,
@@ -39174,6 +39174,26 @@
     "2025": {
      "text": "6800万円",
      "yen": 68000000
+    }
+   },
+   "salaryV": 2
+  },
+  "仲井慎": {
+   "revid": 112088530,
+   "title": "仲井慎",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "1200万円",
+    "yen": 12000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "1200万円",
+     "yen": 12000000
     }
    },
    "salaryV": 2
@@ -46060,7 +46080,7 @@
    "salaryV": 2
   },
   "春山陽登": {
-   "revid": 111967333,
+   "revid": 112088544,
    "title": "春山陽登",
    "updatedThrough": null,
    "batting": null,
@@ -46642,7 +46662,7 @@
    "salaryV": 2
   },
   "渡邉一生": {
-   "revid": 112038573,
+   "revid": 112087625,
    "title": "渡邉一生",
    "updatedThrough": null,
    "batting": null,
@@ -47814,7 +47834,7 @@
    "salaryV": 2
   },
   "菅原大奨": {
-   "revid": 112073381,
+   "revid": 112088548,
    "title": "菅原大奨",
    "updatedThrough": null,
    "batting": null,

@@ -1,6 +1,6 @@
 {
- "hash": "d18563c000f75d44e3fdb85707fb728df45d1f9bebc9e257ae9d079e2b1706eb",
- "saved_at": "2026-12-09T14:47:44.945Z",
+ "hash": "e9a0dcc8a4ba4b4a328cf01ac1a5207f3d74a19586c394d3704967b1bfd48243",
+ "saved_at": "2026-12-09T22:54:50.445Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-09",
+     "as_of_date": "2026-12-10",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-09 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112083108）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112083058）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112083005）、2026年の日本プロ野球（版 112084467）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-10 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112083108）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112087977）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112083005）、2026年の日本プロ野球（版 112084467）"
     },
     "titles": [
      {
@@ -5695,9 +5695,9 @@
       "roster_type": "支配下"
      },
      {
-      "player_id": "wb6828dc468",
+      "player_id": "wcbde3c03c1",
       "team_id": "B",
-      "name": "仲居慎",
+      "name": "仲井慎",
       "name_kana": null,
       "number": "20",
       "position": "投手",
@@ -5706,7 +5706,7 @@
       "birth_date": null,
       "from_date": null,
       "to_date": null,
-      "wiki_title": "仲居慎",
+      "wiki_title": "仲井慎",
       "roster_type": "支配下"
      },
      {
