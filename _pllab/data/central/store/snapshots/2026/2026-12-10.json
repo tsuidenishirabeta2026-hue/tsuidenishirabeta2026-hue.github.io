@@ -1,6 +1,6 @@
 {
- "hash": "8e0fb7fd178ed7bd574f22eb391cb27d72651f75be98989bd5dd8f19bd458f73",
- "saved_at": "2026-12-09T22:57:00.790Z",
+ "hash": "2089bbee8e62dd765ccff22bf0e606cc23b10aef9ee22a554f221e26b2f33054",
+ "saved_at": "2026-12-10T14:49:34.098Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-10 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112083041）、Template:阪神タイガースの選手・スタッフ（版 112083054）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112083080）、Template:広島東洋カープの選手・スタッフ（版 112082963）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112088851）、Template:中日ドラゴンズの選手・スタッフ（版 112083038）、2026年の日本プロ野球（版 112084467）"
+   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112083041）、Template:阪神タイガースの選手・スタッフ（版 112094036）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112095482）、Template:広島東洋カープの選手・スタッフ（版 112082963）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112088851）、Template:中日ドラゴンズの選手・スタッフ（版 112083038）、2026年の日本プロ野球（版 112097274）"
   },
   "titles": [
    {
@@ -1590,6 +1590,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "岩崎優",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w38a395665d",
+    "team_id": "T",
+    "name": "小島和哉",
+    "name_kana": null,
+    "number": "14",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "小島和哉",
     "roster_type": "支配下"
    },
    {
@@ -3675,6 +3690,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "吉岡暖",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "wa621c845b6",
+    "team_id": "DB",
+    "name": "橋本達弥",
+    "name_kana": null,
+    "number": "128",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "橋本達弥",
     "roster_type": "育成"
    },
    {
