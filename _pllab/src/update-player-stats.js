@@ -12,8 +12,9 @@ import { fetchPages, fetchRevids, userAgent } from './wiki/client.js';
 import { parseArticle } from './sources/player-articles.js';
 import { parseSalary } from './sources/salary.js';
 
-// 年俸の読み取り方の版。読み取り方を直したら上げる（次の更新で全記事を一度だけ取り直す）
-const SALARY_V = 2;
+// 記事の読み取り方の版（年俸・年度別成績の表）。読み取り方を直したら上げる（次の更新で全記事を一度だけ取り直す）
+// 3: 行が「||」で始まる表（属性が空のセル）を読めるようにした
+const SALARY_V = 3;
 
 export async function runPlayerStatsUpdate({ config = loadConfig(), env = process.env, now = () => new Date(), fetchImpl, pauseMs = 3000, log = () => {} } = {}) {
   const storeFile = join(config.storeDir, 'player-stats.json');
