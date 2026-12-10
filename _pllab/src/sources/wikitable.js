@@ -28,7 +28,8 @@ function parseCell(raw, header) {
   const parts = splitOutside(raw, '|');
   let attrs = '';
   let content = raw;
-  if (parts.length > 1 && /^\s*(?:[a-z-]+\s*=\s*("[^"]*"|'[^']*'|\S+)\s*)+$/i.test(parts[0])) {
+  // 「|属性|内容」の属性部分。行頭が「||23||…」のように始まるときは属性が空（MediaWiki と同じく、内容は 23）
+  if (parts.length > 1 && /^\s*(?:[a-z-]+\s*=\s*("[^"]*"|'[^']*'|\S+)\s*)*$/i.test(parts[0])) {
     attrs = parts[0];
     content = parts.slice(1).join('|');
   }

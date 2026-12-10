@@ -148,3 +148,20 @@ test('計測タグ: 正しい ID のときだけ出力', () => {
   assert.match(analyticsTag({ analytics: { provider: 'ga4', id: 'G-ABC123' } }, { pageType: 'player', playerId: 'a' }), /gtag\/js\?id=G-ABC123/);
   assert.match(analyticsTag({ analytics: { provider: 'umami', id: '12345678-1234-1234-1234-123456789abc', umamiScript: 'https://cloud.umami.is/script.js' } }), /data-website-id/);
 });
+
+test('年度別投手成績: 行が「||」で始まる書き方（属性が空のセル）も読む', () => {
+  const text = `=== 年度別投手成績 ===
+{|{{投手成績|リーグ=日本野球機構}}
+|-
+|style="text-align:center;"|{{By2|2025}}
+|rowspan="2" style="text-align:center;"|[[埼玉西武ライオンズ|西武]]
+|20||20||1||0||0||8||8||0||0||.500||500||120.0||120||12||40||1||5||90||2||0||60||56||4.20||1.33
+|-
+|style="text-align:center;"|{{By2|2026}}
+||25||25||2||1||1||12||6||0||0||.667||600||150.1||120||10||35||0||4||140||1||0||45||40||2.39||1.03
+|}
+`;
+  const rows = parsePitching(text);
+  assert.equal(rows.length, 2);
+  assert.deepEqual([rows[1].year, rows[1].G, rows[1].outs, rows[1].team_id, rows[1].valid], [2026, 25, 451, 'L', true]);
+});
