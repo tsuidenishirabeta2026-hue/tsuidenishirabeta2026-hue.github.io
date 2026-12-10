@@ -1,6 +1,6 @@
 {
- "hash": "e9a0dcc8a4ba4b4a328cf01ac1a5207f3d74a19586c394d3704967b1bfd48243",
- "saved_at": "2026-12-09T22:54:50.445Z",
+ "hash": "257807d62c40cfb3d698619037c170009075fb63332740cee4fb86f1aed066e6",
+ "saved_at": "2026-12-10T14:48:37.594Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-10 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112083108）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112087977）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112083005）、2026年の日本プロ野球（版 112084467）"
+   "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112095536）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112097403）、2026年の日本プロ野球（版 112097274）"
   },
   "titles": [
    {
@@ -3302,6 +3302,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w8cf622192b",
+    "team_id": "L",
+    "name": "渡部聖弥",
+    "name_kana": null,
+    "number": "8",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "渡部聖弥",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "w027be2987f",
     "team_id": "L",
     "name": "ネビン",
@@ -3434,21 +3449,6 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "桑原将志",
-    "roster_type": "支配下"
-   },
-   {
-    "player_id": "w8cf622192b",
-    "team_id": "L",
-    "name": "渡部聖弥",
-    "name_kana": null,
-    "number": "8",
-    "position": "外野手",
-    "throws": null,
-    "bats": null,
-    "birth_date": null,
-    "from_date": null,
-    "to_date": null,
-    "wiki_title": "渡部聖弥",
     "roster_type": "支配下"
    },
    {
@@ -3854,21 +3854,6 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "ホルヘ・ゴンザレス",
-    "roster_type": "育成"
-   },
-   {
-    "player_id": "w71d14c011d",
-    "team_id": "L",
-    "name": "オリバー",
-    "name_kana": null,
-    "number": "145",
-    "position": "投手",
-    "throws": null,
-    "bats": null,
-    "birth_date": null,
-    "from_date": null,
-    "to_date": null,
-    "wiki_title": "ロニー・オリバー",
     "roster_type": "育成"
    },
    {
@@ -6347,6 +6332,36 @@
     "roster_type": "育成"
    },
    {
+    "player_id": "w9bcf0a0b67",
+    "team_id": "B",
+    "name": "東晃平",
+    "name_kana": null,
+    "number": "124",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "東晃平",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "wc8ed91bd8b",
+    "team_id": "B",
+    "name": "藤川敦也",
+    "name_kana": null,
+    "number": "125",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "藤川敦也",
+    "roster_type": "育成"
+   },
+   {
     "player_id": "wfa0462936c",
     "team_id": "B",
     "name": "酒居知史",
@@ -6394,7 +6409,7 @@
    {
     "player_id": "w3033e73fd7",
     "team_id": "B",
-    "name": "許宸緯",
+    "name": "チェンウェイ",
     "name_kana": null,
     "number": "131",
     "position": "投手",
@@ -6484,7 +6499,7 @@
    {
     "player_id": "w27e54ebbf8",
     "team_id": "B",
-    "name": "河田ハウエルエバン盛児",
+    "name": "盛児",
     "name_kana": null,
     "number": "014",
     "position": "内野手",
@@ -6589,7 +6604,7 @@
    {
     "player_id": "w9ba9a05da6",
     "team_id": "B",
-    "name": "張乙安",
+    "name": "イーアン",
     "name_kana": null,
     "number": "153",
     "position": "内野手",
@@ -7799,6 +7814,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "村山勇太",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "wccb923d06f",
+    "team_id": "H",
+    "name": "川瀬堅斗",
+    "name_kana": null,
+    "number": "145",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "川瀬堅斗",
     "roster_type": "育成"
    },
    {
