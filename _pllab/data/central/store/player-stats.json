@@ -1,6 +1,6 @@
 {
- "hash": "d3d7c924af8c7fc7dab81e19a388445ce6e78fd24feff802a0358e460f95fd26",
- "saved_at": "2026-12-11T15:15:18.801Z",
+ "hash": "d64bedb3b5c93644f242a3e49353787fcadfcaa0993da14e82c3760069c160c0",
+ "saved_at": "2026-12-11T22:54:57.405Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -10061,7 +10061,7 @@
    "salaryV": 3
   },
   "小島和哉": {
-   "revid": 112094046,
+   "revid": 112112786,
    "title": "小島和哉",
    "updatedThrough": 2026,
    "batting": null,
@@ -21435,9 +21435,9 @@
    "salaryV": 3
   },
   "吉野光樹": {
-   "revid": 111074876,
+   "revid": 112114616,
    "title": "吉野光樹",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -21492,6 +21492,33 @@
      "BK": 0,
      "R": 5,
      "ER": 4,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": "DB",
+     "G": 31,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 5,
+     "BF": 123,
+     "outs": 88,
+     "H": 25,
+     "HR": 3,
+     "BB": 11,
+     "IBB": 1,
+     "HBP": 1,
+     "SO": 30,
+     "WP": 1,
+     "BK": 1,
+     "R": 10,
+     "ER": 9,
      "valid": true
     }
    ],
