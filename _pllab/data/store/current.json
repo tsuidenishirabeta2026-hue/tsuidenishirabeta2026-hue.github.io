@@ -1,6 +1,6 @@
 {
- "hash": "beaec529e3f8f1a4c50b5d8acda1e12491638d7da04fd564e08afca4954d5224",
- "saved_at": "2026-12-10T23:00:06.407Z",
+ "hash": "8791e50f0bb9737dc22d449bb2c04b82bb0397b72f43343500d9be7793ba23bf",
+ "saved_at": "2026-12-11T15:08:16.924Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-11",
+     "as_of_date": "2026-12-12",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-11 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112095536）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112097403）、2026年の日本プロ野球（版 112097274）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-12 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112108342）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112097403）、2026年の日本プロ野球（版 112104861）"
     },
     "titles": [
      {
@@ -5890,6 +5890,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w4cd5247455",
+      "team_id": "B",
+      "name": "ニコラス",
+      "name_kana": null,
+      "number": "45",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "カイル・ニコラス",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "wc10bd9c682",
       "team_id": "B",
       "name": "山口廉王",
@@ -6205,6 +6220,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w58db6cb107",
+      "team_id": "B",
+      "name": "紅林弘太郎",
+      "name_kana": null,
+      "number": "6",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "紅林弘太郎",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w2657c274f0",
       "team_id": "B",
       "name": "野口智哉",
@@ -6232,21 +6262,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "大城滉二",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "w58db6cb107",
-      "team_id": "B",
-      "name": "紅林弘太郎",
-      "name_kana": null,
-      "number": "24",
-      "position": "内野手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "紅林弘太郎",
       "roster_type": "支配下"
      },
      {
@@ -6952,6 +6967,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "元謙太",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w79050f8236",
+      "team_id": "B",
+      "name": "ピネダ",
+      "name_kana": null,
+      "number": "130",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "レアンドロ・ピネダ",
       "roster_type": "育成"
      },
      {
