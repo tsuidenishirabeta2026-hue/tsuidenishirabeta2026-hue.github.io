@@ -1,6 +1,6 @@
 {
- "hash": "6425f97c84a329f9a7d87a6ff5370d50a791d0d21bb677c253d417a08e5cbafa",
- "saved_at": "2026-12-10T23:01:37.280Z",
+ "hash": "d3d7c924af8c7fc7dab81e19a388445ce6e78fd24feff802a0358e460f95fd26",
+ "saved_at": "2026-12-11T15:15:18.801Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -5494,7 +5494,7 @@
    "salaryV": 3
   },
   "山瀬慎之助": {
-   "revid": 111901170,
+   "revid": 112102967,
    "title": "山瀬慎之助",
    "updatedThrough": 2026,
    "batting": [
@@ -7767,7 +7767,7 @@
    "salaryV": 3
   },
   "丸佳浩": {
-   "revid": 111924363,
+   "revid": 112102883,
    "title": "丸佳浩",
    "updatedThrough": 2026,
    "batting": [
@@ -15997,7 +15997,7 @@
    "salaryV": 3
   },
   "糸原健斗": {
-   "revid": 112098280,
+   "revid": 112111566,
    "title": "糸原健斗",
    "updatedThrough": 2026,
    "batting": [
@@ -16464,7 +16464,7 @@
    "salaryV": 3
   },
   "相羽寛太": {
-   "revid": 112088587,
+   "revid": 112103003,
    "title": "相羽寛太",
    "updatedThrough": null,
    "batting": null,
@@ -24150,7 +24150,7 @@
    "salaryV": 3
   },
   "嶺井博希": {
-   "revid": 111893518,
+   "revid": 112103234,
    "title": "嶺井博希",
    "updatedThrough": 2026,
    "batting": [
@@ -30731,9 +30731,9 @@
    "salaryV": 3
   },
   "髙太一": {
-   "revid": 112093815,
+   "revid": 112109302,
    "title": "髙太一",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -30788,6 +30788,33 @@
      "BK": 0,
      "R": 13,
      "ER": 13,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "広島",
+     "team_id": "C",
+     "G": 56,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 3,
+     "L": 2,
+     "SV": 0,
+     "HLD": 24,
+     "BF": 211,
+     "outs": 156,
+     "H": 39,
+     "HR": 2,
+     "BB": 17,
+     "IBB": 1,
+     "HBP": 3,
+     "SO": 53,
+     "WP": 0,
+     "BK": 0,
+     "R": 13,
+     "ER": 11,
      "valid": true
     }
    ],
@@ -36772,7 +36799,7 @@
    "salaryV": 3
   },
   "ギャレット・アクトン": {
-   "revid": 112041599,
+   "revid": 112109129,
    "title": "ギャレット・アクトン",
    "updatedThrough": 2026,
    "batting": null,
@@ -40754,7 +40781,7 @@
    "salaryV": 3
   },
   "ニック・ガルシア (野球)": {
-   "revid": 112054518,
+   "revid": 112109152,
    "title": "ニック・ガルシア (野球)",
    "updatedThrough": null,
    "batting": null,
@@ -41301,7 +41328,7 @@
    "salaryV": 3
   },
   "ランデン・ブラッサ": {
-   "revid": 112075795,
+   "revid": 112110099,
    "title": "ランデン・ブラッサ",
    "updatedThrough": null,
    "batting": null,
@@ -45809,7 +45836,7 @@
    "salaryV": 3
   },
   "増田珠": {
-   "revid": 112101743,
+   "revid": 112106886,
    "title": "増田珠",
    "updatedThrough": 2026,
    "batting": [
@@ -51102,6 +51129,81 @@
    },
    "salaryV": 3
   },
+  "佐藤一磨": {
+   "revid": 112103416,
+   "title": "佐藤一磨",
+   "updatedThrough": 2025,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2024,
+     "team": "オリックス",
+     "team_id": null,
+     "G": 5,
+     "GS": 3,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 1,
+     "BF": 53,
+     "outs": 35,
+     "H": 13,
+     "HR": 1,
+     "BB": 4,
+     "IBB": 0,
+     "HBP": 2,
+     "SO": 5,
+     "WP": 1,
+     "BK": 0,
+     "R": 11,
+     "ER": 7,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "オリックス",
+     "team_id": null,
+     "G": 3,
+     "GS": 3,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 64,
+     "outs": 40,
+     "H": 22,
+     "HR": 5,
+     "BB": 5,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 13,
+     "WP": 0,
+     "BK": 0,
+     "R": 10,
+     "ER": 10,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "900万円",
+    "yen": 9000000,
+    "year": 2025,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2025": {
+     "text": "900万円",
+     "yen": 9000000
+    }
+   },
+   "salaryV": 3
+  },
   "近藤廉": {
    "revid": 111929686,
    "title": "近藤廉",
@@ -51405,7 +51507,7 @@
    "salaryV": 3
   },
   "前嶋藍": {
-   "revid": 112048597,
+   "revid": 112104702,
    "title": "前嶋藍",
    "updatedThrough": null,
    "batting": null,
@@ -54932,7 +55034,7 @@
    "salaryV": 3
   },
   "大島洋平": {
-   "revid": 111395272,
+   "revid": 112103532,
    "title": "大島洋平",
    "updatedThrough": 2026,
    "batting": [
