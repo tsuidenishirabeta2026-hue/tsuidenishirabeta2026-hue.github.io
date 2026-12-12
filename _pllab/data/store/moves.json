@@ -1,15 +1,65 @@
 {
- "hash": "166ddf44f028bbf5264186e6b8af0bed28746e4fec433b263bb16d637ca3393a",
- "saved_at": "2026-12-11T22:53:04.308Z",
+ "hash": "5992851025cec07516f6b891fa608db989c2e11b8b1118b8174d84b130df8ef9",
+ "saved_at": "2026-12-12T13:17:22.606Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112114114,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112114114",
-   "count": 294
+   "revid": 112120271,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112120271",
+   "count": 296
   }
  ],
  "events": [
+  {
+   "date": "2026-12-12",
+   "text": "オリックス・バファローズは、楽天を戦力外となっていた入江大樹を育成契約で獲得したことを発表。背番号は133。また、仲地礼亜の背番号が67に決まったことも発表。",
+   "details": [],
+   "teams": [
+    "E",
+    "B"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612120000488.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-12"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/12/articles/20261212s00001173152000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-12"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "北海道日本ハムファイターズは、戦力外としていた清宮虎多朗と育成契約を締結したことを発表。背番号は94→115。",
+   "details": [],
+   "teams": [
+    "F"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/12/post2057303/",
+     "site": "Full-Count",
+     "date": "2026-12-12"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-11",
    "text": "東北楽天ゴールデンイーグルスは、ロッテを自由契約となっていたネフタリ・ソトの獲得を発表。",
@@ -34,18 +84,24 @@
   },
   {
    "date": "2026-12-11",
-   "text": "オリックス・バファローズは、紅林弘太郎が背番号を24→6に変更することを発表。",
+   "text": "オリックス・バファローズは、紅林弘太郎が背番号を24→6に変更することを発表。また、前ワシントン・ナショナルズの投手のカイル・ニコラスを支配下で、同傘下の外野手のレアンドロ・ピネダを育成契約で、それぞれ獲得したことを発表。背番号はニコラスが45、ピネダが130。",
    "details": [],
    "teams": [
     "B"
    ],
    "categories": [
+    "獲得・入団・契約",
     "背番号"
    ],
    "sources": [
     {
      "url": "https://www.sanspo.com/article/20261211-FRTB7ZTYSVGMZIKHYTDWCERDIY/?outputType=theme_buffaloes",
      "site": "サンスポ",
+     "date": "2026-12-11"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612110001351.html",
+     "site": "日刊スポーツ",
      "date": "2026-12-11"
     }
    ],
@@ -54,7 +110,7 @@
   },
   {
    "date": "2026-12-10",
-   "text": "埼玉西武ライオンズは、育成選手のロニー・オリバーに来季契約を結ばない旨を通告したと発表。",
+   "text": "埼玉西武ライオンズは、育成選手のロニー・オリバーに来季契約を結ばない旨を通告したと発表。また、渡部聖弥が来季から登録を外野手から内野手に変更することを表明。",
    "details": [],
    "teams": [
     "L"
@@ -66,6 +122,11 @@
     {
      "url": "https://full-count.jp/2026/12/10/post2056487/",
      "site": "Full-Count",
+     "date": "2026-12-10"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612100000856.html",
+     "site": "日刊スポーツ",
      "date": "2026-12-10"
     }
    ],

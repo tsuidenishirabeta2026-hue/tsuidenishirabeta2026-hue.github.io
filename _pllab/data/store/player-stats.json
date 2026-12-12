@@ -1,6 +1,6 @@
 {
- "hash": "a846d1fe2e7eacd0a288129f7489d9a1c108177e097df074a9651379b1225c22",
- "saved_at": "2026-12-11T22:52:21.680Z",
+ "hash": "f9a3d4711eed5aad32250382d7dd7a303ec3d97f765e353b06491768e2089bae",
+ "saved_at": "2026-12-12T13:16:47.680Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -4935,6 +4935,21 @@
      "yen": 20000000
     }
    },
+   "salaryV": 3
+  },
+  "加藤宇": {
+   "revid": 112120816,
+   "title": "加藤宇",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "700万|所属球団=北海道日本ハムファイターズ|背番号=59}}",
+    "yen": null,
+    "year": null,
+    "note": ""
+   },
+   "salaryHistory": {},
    "salaryV": 3
   },
   "清水大暉": {
@@ -19742,6 +19757,26 @@
     "2026": {
      "text": "250万円",
      "yen": 2500000
+    }
+   },
+   "salaryV": 3
+  },
+  "藤原佑": {
+   "revid": 112121051,
+   "title": "藤原佑",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "270万円",
+    "yen": 2700000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "270万円",
+     "yen": 2700000
     }
    },
    "salaryV": 3
@@ -37348,7 +37383,7 @@
    "salaryV": 3
   },
   "井上広大": {
-   "revid": 111683019,
+   "revid": 112115497,
    "title": "井上広大",
    "updatedThrough": 2026,
    "batting": [
@@ -38393,7 +38428,7 @@
    "salaryV": 3
   },
   "アンダーソン・エスピノーザ": {
-   "revid": 111764287,
+   "revid": 112117900,
    "title": "アンダーソン・エスピノーザ",
    "updatedThrough": 2026,
    "batting": null,
@@ -41762,7 +41797,7 @@
    "salaryV": 3
   },
   "カイル・ニコラス": {
-   "revid": 112109182,
+   "revid": 112117238,
    "title": "カイル・ニコラス",
    "updatedThrough": 2026,
    "batting": null,
@@ -42297,6 +42332,108 @@
     "2025": {
      "text": "2700万円",
      "yen": 27000000
+    }
+   },
+   "salaryV": 3
+  },
+  "仲地礼亜": {
+   "revid": 112118709,
+   "title": "仲地礼亜",
+   "updatedThrough": 2025,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2023,
+     "team": "中日",
+     "team_id": null,
+     "G": 9,
+     "GS": 9,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 5,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 194,
+     "outs": 130,
+     "H": 41,
+     "HR": 6,
+     "BB": 25,
+     "IBB": 1,
+     "HBP": 0,
+     "SO": 37,
+     "WP": 0,
+     "BK": 0,
+     "R": 24,
+     "ER": 24,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "中日",
+     "team_id": null,
+     "G": 1,
+     "GS": 1,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 3,
+     "outs": 3,
+     "H": 0,
+     "HR": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 2,
+     "WP": 0,
+     "BK": 0,
+     "R": 0,
+     "ER": 0,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "中日",
+     "team_id": null,
+     "G": 1,
+     "GS": 1,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 15,
+     "outs": 8,
+     "H": 3,
+     "HR": 0,
+     "BB": 4,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 1,
+     "WP": 1,
+     "BK": 0,
+     "R": 1,
+     "ER": 1,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "900万円",
+    "yen": 9000000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "900万円",
+     "yen": 9000000
     }
    },
    "salaryV": 3
@@ -47315,7 +47452,7 @@
    "salaryV": 3
   },
   "横山楓": {
-   "revid": 112068593,
+   "revid": 112117619,
    "title": "横山楓",
    "updatedThrough": 2025,
    "batting": null,
@@ -47390,7 +47527,7 @@
    "salaryV": 3
   },
   "東晃平": {
-   "revid": 112020238,
+   "revid": 112117664,
    "title": "東晃平",
    "updatedThrough": 2025,
    "batting": null,
@@ -47509,7 +47646,7 @@
    "salaryV": 3
   },
   "藤川敦也": {
-   "revid": 112007814,
+   "revid": 112120661,
    "title": "藤川敦也",
    "updatedThrough": null,
    "batting": null,
@@ -48036,6 +48173,67 @@
    },
    "salaryV": 3
   },
+  "入江大樹": {
+   "revid": 112120640,
+   "title": "入江大樹",
+   "updatedThrough": 2025,
+   "batting": [
+    {
+     "year": 2024,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 5,
+     "PA": 14,
+     "AB": 12,
+     "R": 2,
+     "H": 5,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 5,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 1,
+     "SF": 0,
+     "BB": 1,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 3,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 4,
+     "PA": 10,
+     "AB": 10,
+     "R": 0,
+     "H": 1,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 1,
+     "RBI": 2,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 3,
+     "GDP": 0,
+     "valid": true
+    }
+   ],
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 3
+  },
   "頓宮裕真": {
    "revid": 112105645,
    "title": "頓宮裕真",
@@ -48223,7 +48421,7 @@
    "salaryV": 3
   },
   "菅原大奨": {
-   "revid": 112107366,
+   "revid": 112120654,
    "title": "菅原大奨",
    "updatedThrough": null,
    "batting": null,
@@ -49710,7 +49908,7 @@
    "salaryV": 3
   },
   "杉山一樹": {
-   "revid": 111912553,
+   "revid": 112122518,
    "title": "杉山一樹",
    "updatedThrough": 2025,
    "batting": null,
@@ -50043,7 +50241,7 @@
    "salaryV": 3
   },
   "大山北斗": {
-   "revid": 111686176,
+   "revid": 112116032,
    "title": "大山北斗",
    "updatedThrough": 2026,
    "batting": null,
@@ -50661,9 +50859,9 @@
    "salaryV": 3
   },
   "大山凌": {
-   "revid": 109072938,
+   "revid": 112115988,
    "title": "大山凌",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -50718,6 +50916,33 @@
      "BK": 0,
      "R": 9,
      "ER": 8,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 4,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 17,
+     "outs": 10,
+     "H": 5,
+     "HR": 1,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 3,
+     "WP": 0,
+     "BK": 0,
+     "R": 4,
+     "ER": 4,
      "valid": true
     }
    ],
@@ -56470,7 +56695,7 @@
    "salaryV": 3
   },
   "川瀬堅斗": {
-   "revid": 112112796,
+   "revid": 112116087,
    "title": "川瀬堅斗",
    "updatedThrough": 2025,
    "batting": null,

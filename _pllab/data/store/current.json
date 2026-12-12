@@ -1,6 +1,6 @@
 {
- "hash": "b3eab42ea7e1cf3baccdc8c445f56da31206aefb2d74e4585d203a105f82167c",
- "saved_at": "2026-12-11T22:52:21.017Z",
+ "hash": "05bdf4b345044853054ea4b19dbcdd7745cc92c2122fbef2ae21a6bcf8c2254a",
+ "saved_at": "2026-12-12T13:16:46.979Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-12 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112108342）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112097403）、2026年の日本プロ野球（版 112114114）"
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112083136）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112097403）、2026年の日本プロ野球（版 112120271）"
     },
     "titles": [
      {
@@ -6040,6 +6040,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "wa39865cdf5",
+      "team_id": "B",
+      "name": "仲地礼亜",
+      "name_kana": null,
+      "number": "67",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "仲地礼亜",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "wb2f6ffde7c",
       "team_id": "B",
       "name": "入山海斗",
@@ -6877,6 +6892,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "大里昂生",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "wcc06fb71c8",
+      "team_id": "B",
+      "name": "入江大樹",
+      "name_kana": null,
+      "number": "133",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "入江大樹",
       "roster_type": "育成"
      },
      {
