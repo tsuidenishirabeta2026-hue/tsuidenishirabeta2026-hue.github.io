@@ -1,6 +1,6 @@
 {
- "hash": "d64bedb3b5c93644f242a3e49353787fcadfcaa0993da14e82c3760069c160c0",
- "saved_at": "2026-12-11T22:54:57.405Z",
+ "hash": "5895d332e02e4e8a78bccacd528d343fd39ae08badbaa08e3275242f2b0ecbec",
+ "saved_at": "2026-12-12T13:21:53.312Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -3358,6 +3358,26 @@
    },
    "salaryV": 3
   },
+  "杉本真滉": {
+   "revid": 112121384,
+   "title": "杉本真滉",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "600万円",
+    "yen": 6000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "600万円",
+     "yen": 6000000
+    }
+   },
+   "salaryV": 3
+  },
   "石川達也 (野球)": {
    "revid": 111911502,
    "title": "石川達也 (野球)",
@@ -5027,7 +5047,7 @@
    "salaryV": 3
   },
   "大城卓三": {
-   "revid": 112022434,
+   "revid": 112122978,
    "title": "大城卓三",
    "updatedThrough": 2026,
    "batting": [
@@ -8213,7 +8233,7 @@
    "salaryV": 3
   },
   "松本剛 (野球)": {
-   "revid": 111902194,
+   "revid": 112120000,
    "title": "松本剛 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -9397,7 +9417,7 @@
    "salaryV": 3
   },
   "松井蓮太朗": {
-   "revid": 111720556,
+   "revid": 112121806,
    "title": "松井蓮太朗",
    "updatedThrough": null,
    "batting": null,
@@ -10061,7 +10081,7 @@
    "salaryV": 3
   },
   "小島和哉": {
-   "revid": 112112786,
+   "revid": 112116066,
    "title": "小島和哉",
    "updatedThrough": 2026,
    "batting": null,
@@ -15042,7 +15062,7 @@
    "salaryV": 3
   },
   "大山悠輔": {
-   "revid": 111969853,
+   "revid": 112120163,
    "title": "大山悠輔",
    "updatedThrough": 2026,
    "batting": [
@@ -15709,9 +15729,9 @@
    "salaryV": 3
   },
   "中川圭太": {
-   "revid": 112088592,
+   "revid": 112116025,
    "title": "中川圭太",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2019,
@@ -15886,6 +15906,31 @@
      "HBP": 1,
      "SO": 49,
      "GDP": 9,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": null,
+     "G": 113,
+     "PA": 438,
+     "AB": 393,
+     "R": 44,
+     "H": 99,
+     "D": 14,
+     "T": 1,
+     "HR": 6,
+     "TB": 133,
+     "RBI": 33,
+     "SB": 3,
+     "CS": 3,
+     "SH": 2,
+     "SF": 5,
+     "BB": 33,
+     "IBB": 1,
+     "HBP": 5,
+     "SO": 46,
+     "GDP": 3,
      "valid": true
     }
    ],
@@ -21690,7 +21735,7 @@
    "salaryV": 3
   },
   "尾形崇斗": {
-   "revid": 112025354,
+   "revid": 112121647,
    "title": "尾形崇斗",
    "updatedThrough": 2026,
    "batting": null,
@@ -28380,7 +28425,7 @@
    "salaryV": 3
   },
   "金渕光希": {
-   "revid": 110620742,
+   "revid": 112121429,
    "title": "金渕光希",
    "updatedThrough": null,
    "batting": null,
@@ -36826,7 +36871,7 @@
    "salaryV": 3
   },
   "ギャレット・アクトン": {
-   "revid": 112109129,
+   "revid": 112117026,
    "title": "ギャレット・アクトン",
    "updatedThrough": 2026,
    "batting": null,
@@ -39161,7 +39206,7 @@
    "salaryV": 3
   },
   "ジャレッド・シュースター": {
-   "revid": 112063456,
+   "revid": 112117050,
    "title": "ジャレッド・シュスター",
    "updatedThrough": 2026,
    "batting": null,
@@ -51157,7 +51202,7 @@
    "salaryV": 3
   },
   "佐藤一磨": {
-   "revid": 112103416,
+   "revid": 112122825,
    "title": "佐藤一磨",
    "updatedThrough": 2025,
    "batting": null,
@@ -53046,7 +53091,7 @@
    "salaryV": 3
   },
   "福永裕基": {
-   "revid": 111925014,
+   "revid": 112122694,
    "title": "福永裕基",
    "updatedThrough": 2026,
    "batting": [
@@ -55506,7 +55551,7 @@
    },
    "salaryV": 3
   },
-  "柴崎聖人": {
+  "柴﨑聖人": {
    "revid": 112048614,
    "title": "柴﨑聖人",
    "updatedThrough": null,
