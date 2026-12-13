@@ -1,6 +1,6 @@
 {
- "hash": "ddd60497b30fa29f752118733bad8959594361150292d08174670bfabddb1d4d",
- "saved_at": "2026-12-13T09:22:08.431Z",
+ "hash": "390415b1bf8e6741c99a7b164cdfe56b0594d0bd99c70b77d74dca70b12b3881",
+ "saved_at": "2026-12-13T14:25:09.555Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -22576,7 +22576,7 @@
    "salaryV": 3
   },
   "カルロス・ヘルナンデス (右投手)": {
-   "revid": 112132463,
+   "revid": 112136150,
    "title": "カルロス・ヘルナンデス (右投手)",
    "updatedThrough": 2026,
    "batting": null,
@@ -31917,7 +31917,7 @@
    "salaryV": 3
   },
   "吉川凌平": {
-   "revid": 112134651,
+   "revid": 112135728,
    "title": "吉川凌平",
    "updatedThrough": null,
    "batting": null,
@@ -51593,6 +51593,26 @@
    },
    "salaryV": 3
   },
+  "西田櫂吏": {
+   "revid": 112136327,
+   "title": "西田櫂吏",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "480万円",
+    "yen": 4800000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "480万円",
+     "yen": 4800000
+    }
+   },
+   "salaryV": 3
+  },
   "佐藤一磨": {
    "revid": 112122825,
    "title": "佐藤一磨",
@@ -57081,6 +57101,16 @@
      "yen": 12000000
     }
    },
+   "salaryV": 3
+  },
+  "中西佳虎": {
+   "revid": 112136883,
+   "title": "中西佳虎",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 3
   },
   "三上愛介": {

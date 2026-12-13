@@ -1,15 +1,35 @@
 {
- "hash": "f8526b01b3ed9c0d0797b6970a5ba573b8c63d4a0d0181276df5562f1bc16eb6",
- "saved_at": "2026-12-13T09:23:00.443Z",
+ "hash": "252c366e6807973821f4973c8a9e98283e8e1e0150f7dda01ef5859dc97e21a8",
+ "saved_at": "2026-12-13T14:26:00.261Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112128908,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112128908",
-   "count": 283
+   "revid": 112135381,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112135381",
+   "count": 284
   }
  ],
  "events": [
+  {
+   "date": "2026-12-13",
+   "text": "横浜DeNAベイスターズは、前クリーブランド・ガーディアンズのカルロス・ヘルナンデスとの契約合意を発表。",
+   "details": [],
+   "teams": [
+    "DB"
+   ],
+   "categories": [
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612130000358.html",
+     "site": "日刊スポーツ",
+     "date": null
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-11",
    "text": "中日ドラゴンズは、佐藤一磨の入団会見を行い、背番号が69に決まったと発表。",
