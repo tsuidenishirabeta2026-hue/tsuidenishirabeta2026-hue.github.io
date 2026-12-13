@@ -1,6 +1,6 @@
 {
- "hash": "159e7aa1a26fd2d919e2a41e6b4333dc320ca5050b2b5b48a3821729ff756001",
- "saved_at": "2026-12-13T09:20:31.012Z",
+ "hash": "503f319b41182f297c931d30724760edada6c9cd5038f45a24c98b138f92b98f",
+ "saved_at": "2026-12-13T14:17:50.151Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -7595,7 +7595,7 @@
    "salaryV": 3
   },
   "大塚瑠晏": {
-   "revid": 111101593,
+   "revid": 112135307,
    "title": "大塚瑠晏",
    "updatedThrough": null,
    "batting": null,
@@ -27717,7 +27717,7 @@
    "salaryV": 3
   },
   "長谷川信哉": {
-   "revid": 112007046,
+   "revid": 112136637,
    "title": "長谷川信哉",
    "updatedThrough": 2026,
    "batting": [
@@ -42107,7 +42107,7 @@
    "salaryV": 3
   },
   "近藤琉唯斗": {
-   "revid": 112134113,
+   "revid": 112136348,
    "title": "近藤琉唯斗",
    "updatedThrough": null,
    "batting": null,
@@ -48065,7 +48065,7 @@
    "salaryV": 3
   },
   "河田ハウエルエバン盛児": {
-   "revid": 112134775,
+   "revid": 112136791,
    "title": "河田ハウエルエバン盛児",
    "updatedThrough": null,
    "batting": null,
@@ -48478,7 +48478,7 @@
    "salaryV": 3
   },
   "菅原大奨": {
-   "revid": 112120654,
+   "revid": 112135701,
    "title": "菅原大奨",
    "updatedThrough": null,
    "batting": null,
@@ -48601,6 +48601,16 @@
      "yen": 7000000
     }
    },
+   "salaryV": 3
+  },
+  "レアンドロ・ピネダ": {
+   "revid": 112138250,
+   "title": "レアンドロ・ピネダ",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 3
   },
   "上沢直之": {
@@ -49517,21 +49527,25 @@
    "salaryV": 3
   },
   "鈴木豪太": {
-   "revid": 111991929,
+   "revid": 112137332,
    "title": "鈴木豪太",
    "updatedThrough": null,
    "batting": null,
    "pitching": null,
    "salary": {
-    "text": "1100万円",
-    "yen": 11000000,
-    "year": 2026,
+    "text": "3800万円",
+    "yen": 38000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "1100万円",
      "yen": 11000000
+    },
+    "2027": {
+     "text": "3800万円",
+     "yen": 38000000
     }
    },
    "salaryV": 3
@@ -50861,7 +50875,7 @@
    "salaryV": 3
   },
   "猪俣駿太": {
-   "revid": 112131783,
+   "revid": 112136747,
    "title": "猪俣駿太",
    "updatedThrough": null,
    "batting": null,
@@ -57496,7 +57510,7 @@
    "salaryV": 3
   },
   "エミール・セラーノ・プレンサ": {
-   "revid": 112134917,
+   "revid": 112136816,
    "title": "エミール・セラーノ・プレンサ",
    "updatedThrough": null,
    "batting": null,
