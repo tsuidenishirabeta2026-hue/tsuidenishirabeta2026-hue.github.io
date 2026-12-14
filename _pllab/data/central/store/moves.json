@@ -1,12 +1,12 @@
 {
- "hash": "ed9c1b47f9f5afdde59712666128ea5ad3dea51939411d5984cc7618eb47a97f",
- "saved_at": "2026-12-14T09:47:00.405Z",
+ "hash": "763ae0e2dc09b569c8c591e542a1967b0f69069bdda55f973dbfc507f266cfc6",
+ "saved_at": "2026-12-14T11:56:03.492Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112146532,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112146532",
-   "count": 286
+   "revid": 112148931,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112148931",
+   "count": 287
   }
  ],
  "events": [
@@ -33,19 +33,46 @@
   },
   {
    "date": "2026-12-14",
-   "text": "広島東洋カープは、育成契約が満了し自由契約となっていたモイセス・ラミレスと育成再契約を行ったことを発表。",
+   "text": "広島東洋カープは、育成契約が満了し自由契約となっていたモイセス・ラミレスと育成再契約を行ったことを発表。また、太田光の入団会見を行い、背番号が2に決まったことを発表。",
    "details": [],
    "teams": [
     "C"
    ],
    "categories": [
     "戦力外・退団",
-    "獲得・入団・契約"
+    "獲得・入団・契約",
+    "背番号"
    ],
    "sources": [
     {
      "url": "https://baseballking.jp/ns/715239/",
      "site": "BASEBALL KING",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/14/articles/20261214s00001173156000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-14"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "阪神タイガースは、山村崇嘉の入団会見を行い、背番号が61に決まったと発表。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/14/articles/20261214s00001173135000c.html",
+     "site": "スポニチアネックス",
      "date": "2026-12-14"
     }
    ],
