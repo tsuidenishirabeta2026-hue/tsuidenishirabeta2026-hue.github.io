@@ -1,15 +1,35 @@
 {
- "hash": "70e05c99f109a0fd9042432d1bed59acd18c8dd67acd768fa11ab8fa2074958b",
- "saved_at": "2026-12-14T09:45:16.333Z",
+ "hash": "902472cb653646cbd87a3ffe99111f0db85e08276b0e6591f739b00842635c4f",
+ "saved_at": "2026-12-14T11:54:07.059Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112146532,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112146532",
-   "count": 296
+   "revid": 112148931,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112148931",
+   "count": 297
   }
  ],
  "events": [
+  {
+   "date": "2026-12-14",
+   "text": "福岡ソフトバンクホークスは、杉山一樹の背番号を40→16に変更することを発表。",
+   "details": [],
+   "teams": [
+    "H"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612140001417.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-14"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-12",
    "text": "オリックス・バファローズは、楽天を戦力外となっていた入江大樹を育成契約で獲得したことを発表。背番号は133。また、仲地礼亜の背番号が67に決まったことも発表。",
