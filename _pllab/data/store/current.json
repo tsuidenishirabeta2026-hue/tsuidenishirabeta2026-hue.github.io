@@ -1,6 +1,6 @@
 {
- "hash": "a4faee577a5eaac2b966c5013a79acff75f5c0fbfa2c7a1fd689a3d35de754c9",
- "saved_at": "2026-12-13T14:17:49.709Z",
+ "hash": "61728cd46dd9427650d89e0393399d01f814e372f7f23c18c6a310f9b330bf6c",
+ "saved_at": "2026-12-14T09:44:41.842Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-13",
+     "as_of_date": "2026-12-14",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-13 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112097403）、2026年の日本プロ野球（版 112135381）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-14 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112146157）、2026年の日本プロ野球（版 112146532）"
     },
     "titles": [
      {
@@ -7075,6 +7075,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "waf8eacbd90",
+      "team_id": "H",
+      "name": "杉山一樹",
+      "name_kana": null,
+      "number": "16",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "杉山一樹",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w9a5a8714b5",
       "team_id": "H",
       "name": "張峻瑋",
@@ -7237,21 +7252,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "リバン・モイネロ",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "waf8eacbd90",
-      "team_id": "H",
-      "name": "杉山一樹",
-      "name_kana": null,
-      "number": "40",
-      "position": "投手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "杉山一樹",
       "roster_type": "支配下"
      },
      {
