@@ -1,6 +1,6 @@
 {
- "hash": "a90fd17349ceaf51108d1f4e475d3445594639f7c1f41e009dc248cc1ee486ce",
- "saved_at": "2026-12-15T12:40:47.495Z",
+ "hash": "f43a9c3c1ba85fc818adea6b881a1ce8c4dd31a7ba5c0d1912100601b0c1fedd",
+ "saved_at": "2026-12-15T15:51:50.864Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -565,7 +565,7 @@
    "salaryV": 3
   },
   "大勢": {
-   "revid": 112011767,
+   "revid": 112163414,
    "title": "大勢",
    "updatedThrough": 2026,
    "batting": null,
@@ -30794,7 +30794,7 @@
    "salaryV": 3
   },
   "床田寛樹": {
-   "revid": 112014702,
+   "revid": 112162905,
    "title": "床田寛樹",
    "updatedThrough": 2026,
    "batting": null,
