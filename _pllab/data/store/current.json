@@ -1,6 +1,6 @@
 {
- "hash": "09db3a000ec367b57d92e96db95204535e45408dbaba61e1ec626897fb0fc4e5",
- "saved_at": "2026-12-14T11:53:20.631Z",
+ "hash": "dfeb079699a3b948485afc217aabb134fc771a1af8d098f77860d8e43b83748a",
+ "saved_at": "2026-12-15T12:33:39.762Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-14",
+     "as_of_date": "2026-12-15",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-14 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112083116）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112146157）、2026年の日本プロ野球（版 112148931）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-15 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112146157）、2026年の日本プロ野球（版 112158744）"
     },
     "titles": [
      {
@@ -997,6 +997,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "山城航太郎",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w20b8cf7bb7",
+      "team_id": "F",
+      "name": "大竹風雅",
+      "name_kana": null,
+      "number": "64",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "大竹風雅",
       "roster_type": "支配下"
      },
      {

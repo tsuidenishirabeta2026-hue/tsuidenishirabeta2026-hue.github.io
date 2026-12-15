@@ -1,6 +1,6 @@
 {
- "hash": "e431b1bee4cfa5f5d07ef4547d96ec1d048ffde33dce57c21a42cb28d47ba84f",
- "saved_at": "2026-12-14T11:53:21.054Z",
+ "hash": "716ecad421145bd422694e0f7f8c8fe8e02acdbf19b08379daa3fd827b4c5bd9",
+ "saved_at": "2026-12-15T12:33:40.085Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -4988,6 +4988,26 @@
     "2025": {
      "text": "770万円",
      "yen": 7700000
+    }
+   },
+   "salaryV": 3
+  },
+  "大竹風雅": {
+   "revid": 112156895,
+   "title": "大竹風雅",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "600万円",
+    "yen": 6000000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "600万円",
+     "yen": 6000000
     }
    },
    "salaryV": 3
@@ -19712,7 +19732,7 @@
    "salaryV": 3
   },
   "大栄利哉": {
-   "revid": 111992253,
+   "revid": 112159538,
    "title": "大栄利哉",
    "updatedThrough": null,
    "batting": null,
@@ -19742,7 +19762,7 @@
    "salaryV": 3
   },
   "金子京介": {
-   "revid": 111997589,
+   "revid": 112159304,
    "title": "金子京介",
    "updatedThrough": null,
    "batting": null,
@@ -19762,7 +19782,7 @@
    "salaryV": 3
   },
   "藤原佑": {
-   "revid": 112124453,
+   "revid": 112150539,
    "title": "藤原佑",
    "updatedThrough": null,
    "batting": null,
@@ -21090,7 +21110,7 @@
    "salaryV": 3
   },
   "沢山優介": {
-   "revid": 112088685,
+   "revid": 112151970,
    "title": "沢山優介",
    "updatedThrough": null,
    "batting": null,
@@ -27062,7 +27082,7 @@
    "salaryV": 3
   },
   "アレクサンダー・カナリオ": {
-   "revid": 111702981,
+   "revid": 112158471,
    "title": "アレクサンダー・カナリオ",
    "updatedThrough": 2026,
    "batting": [
@@ -27717,7 +27737,7 @@
    "salaryV": 3
   },
   "長谷川信哉": {
-   "revid": 112136637,
+   "revid": 112156081,
    "title": "長谷川信哉",
    "updatedThrough": 2026,
    "batting": [
@@ -27849,14 +27869,14 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "3400万円",
+    "text": "3400万円{{Cite web ja",
     "yen": 34000000,
     "year": 2026,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
-     "text": "3400万円",
+     "text": "3400万円{{Cite web ja",
      "yen": 34000000
     }
    },
@@ -42106,6 +42126,26 @@
    },
    "salaryV": 3
   },
+  "野村亮輔": {
+   "revid": 112149707,
+   "title": "野村亮輔",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "700万円",
+    "yen": 7000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "700万円",
+     "yen": 7000000
+    }
+   },
+   "salaryV": 3
+  },
   "近藤琉唯斗": {
    "revid": 112136348,
    "title": "近藤琉唯斗",
@@ -43100,7 +43140,7 @@
    "salaryV": 3
   },
   "戸柱恭孝": {
-   "revid": 112063316,
+   "revid": 112150433,
    "title": "戸柱恭孝",
    "updatedThrough": 2026,
    "batting": [
@@ -48065,7 +48105,7 @@
    "salaryV": 3
   },
   "河田ハウエルエバン盛児": {
-   "revid": 112136791,
+   "revid": 112151951,
    "title": "河田ハウエルエバン盛児",
    "updatedThrough": null,
    "batting": null,
@@ -49358,7 +49398,7 @@
    "salaryV": 3
   },
   "森下暢仁": {
-   "revid": 112078256,
+   "revid": 112152359,
    "title": "森下暢仁",
    "updatedThrough": 2026,
    "batting": null,
@@ -57444,7 +57484,7 @@
    "salaryV": 3
   },
   "鈴木貴大": {
-   "revid": 112048781,
+   "revid": 112159871,
    "title": "鈴木貴大",
    "updatedThrough": null,
    "batting": null,
