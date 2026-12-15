@@ -1,15 +1,57 @@
 {
- "hash": "763ae0e2dc09b569c8c591e542a1967b0f69069bdda55f973dbfc507f266cfc6",
- "saved_at": "2026-12-14T11:56:03.492Z",
+ "hash": "788750708c05d4071dbda529eca646917ca39b000be1afa43ebf69dbeb749973",
+ "saved_at": "2026-12-15T12:41:15.263Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112148931,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112148931",
-   "count": 287
+   "revid": 112158744,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112158744",
+   "count": 289
   }
  ],
  "events": [
+  {
+   "date": "2026-12-15",
+   "text": "横浜DeNAベイスターズは、宗佑磨の入団会見を行い、背番号が1に決定したことを発表。",
+   "details": [],
+   "teams": [
+    "DB"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261215-OHT1T51027.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-15"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "広島東洋カープから戦力外となっていたケムナ誠が自身のインスタグラムで現役引退を発表。",
+   "details": [],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261215-OHT1T51178.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-15"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-14",
    "text": "横浜DeNAベイスターズは、前ヒューストン・アストロズの外野手のネルソン・ベラスケスの獲得を発表。背番号は50。",
