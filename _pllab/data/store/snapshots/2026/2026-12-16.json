@@ -1,6 +1,6 @@
 {
- "hash": "b284a9bc47a973417e87ebba80c588874dde2e94bd0f971411817edfc5e7b09f",
- "saved_at": "2026-12-15T15:49:57.013Z",
+ "hash": "86206ea18efccb323e3f8ef856bbe85dba1dd2d0bed383d40ebbc07d3453969e",
+ "saved_at": "2026-12-16T04:23:01.767Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-16 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112083127）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112146157）、2026年の日本プロ野球（版 112158744）"
+   "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112168160）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112146157）、2026年の日本プロ野球（版 112158744）"
   },
   "titles": [
    {
@@ -4664,6 +4664,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "松川虎生",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w3b5a69e0ab",
+    "team_id": "M",
+    "name": "坂倉将吾",
+    "name_kana": null,
+    "number": "9",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "坂倉将吾",
     "roster_type": "支配下"
    },
    {
