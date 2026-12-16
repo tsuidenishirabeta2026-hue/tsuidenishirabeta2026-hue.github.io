@@ -44,7 +44,7 @@
     "_説明": "運営者IDはパ・リーグ版と同じ。新しいドメインは AdSense の「サイト」で追加して審査を受ける必要がある"
   },
   "affiliate": {
-    "amazonTag": "",
+    "amazonTag": "pacificlabo-22",
     "rakutenId": "5afcec53.21339867.5afcec54.93fc06dd",
     "_説明": "amazonTag は Amazonアソシエイトのトラッキングタグ（例: xxxx-22）、rakutenId は楽天アフィリエイトID（例: 1a2b3c4d.5e6f7a8b.1a2b3c4d.5e6f7a8b）。入れたほうのボタンだけ、コラムの「関連商品（PR）」に表示する。両方空なら何も出さない"
   }
