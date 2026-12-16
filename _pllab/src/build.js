@@ -96,6 +96,7 @@ export async function runBuild({ config = loadConfig() } = {}) {
     basePath: config.basePath || '/pl-lab/',
     adsense: config.adsense || {},
     affiliate: config.affiliate || {},
+    products: await readJson(join(config.storeDir, 'products.json')),
     noteProfileUrl: config.note?.profileUrl || '',
     repoSlug: config.repo || '',
     contact: config.contact || null,

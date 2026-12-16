@@ -80,6 +80,14 @@ jobs:
           node src/update-moves.js
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
+      - name: 関連商品の取得（楽天市場。失敗してもサイトの他の部分には影響しない）
+        env:
+          # Settings > Secrets and variables > Actions の Secrets に保存した楽天ウェブサービスのアプリID・アクセスキー
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+        run: |
+          node src/update-products.js || echo "::warning::関連商品（楽天市場）の取得に失敗しました。前回の商品を表示しています。"
+
       - name: サイト生成
         run: node src/build.js
 

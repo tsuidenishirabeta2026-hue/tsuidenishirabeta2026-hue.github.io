@@ -262,6 +262,14 @@ date,team_id,category,text,source_name,source_url
 - IDを入れると、フッターに「Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。」（Amazon の規約で必要）などの表記を、
   プライバシーポリシーに「アフィリエイト」の項を出す。リンクには `rel="sponsored nofollow"` を付ける（広告であることの明示）
 - クリックはアクセス解析に `affiliate_click`（`store`: amazon / rakuten）として送る
+- **写真・値段つきのカード**: 毎日の自動更新で `node src/update-products.js` が楽天市場の商品検索API（楽天ウェブサービス）から
+  キーワードごとに1品を選び（商品名に選手名・球団名・年を含み、上位5件のうちレビュー件数が最多のもの）、`data/store/products.json` に保存する。
+  ビルド時に商品があれば写真・商品名・値段・評価つきのカード、無ければ検索リンクのボタンを出す
+  - 必要な設定: リポジトリの Settings > Secrets and variables > Actions の Secrets に `RAKUTEN_APP_ID`（アプリID）と
+    `RAKUTEN_ACCESS_KEY`（アクセスキー）。楽天ウェブサービスのアプリの「許可するWebサイト」に両サイトのドメインを登録する
+    （検索時に Referer としてサイトのURLを送る）
+  - 未設定・失敗時は前回の商品（無ければ検索リンク）を表示し、更新処理は止めない。20時間以内に取得した商品は取り直さない
+  - 楽天ウェブサービスの規約に沿って「Supported by Rakuten Developers」を表示する
 
 ## 自動更新（GitHub Actions）
 
