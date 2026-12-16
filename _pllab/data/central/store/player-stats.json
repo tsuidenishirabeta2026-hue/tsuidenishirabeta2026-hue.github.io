@@ -1,6 +1,6 @@
 {
- "hash": "d013e826e99fa4e58494233a199636deb4e10a5d5d07947f7f1e2853cc332435",
- "saved_at": "2026-12-16T05:57:24.958Z",
+ "hash": "b5d1b55e84c2f605623a840e31462d7bc0a62982c704fea2dd6e62e71340b3c7",
+ "saved_at": "2026-12-16T06:46:24.624Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -7740,6 +7740,77 @@
     "2027": {
      "text": "3000万円",
      "yen": 30000000
+    }
+   },
+   "salaryV": 3
+  },
+  "小森航大郎": {
+   "revid": 112168585,
+   "title": "小森航大郎",
+   "updatedThrough": 2025,
+   "batting": [
+    {
+     "year": 2024,
+     "team": "ヤクルト",
+     "team_id": "S",
+     "G": 4,
+     "PA": 5,
+     "AB": 5,
+     "R": 0,
+     "H": 0,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 0,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "楽天",
+     "team_id": null,
+     "G": 33,
+     "PA": 80,
+     "AB": 76,
+     "R": 8,
+     "H": 15,
+     "D": 1,
+     "T": 0,
+     "HR": 1,
+     "TB": 19,
+     "RBI": 3,
+     "SB": 5,
+     "CS": 0,
+     "SH": 0,
+     "SF": 1,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 21,
+     "GDP": 1,
+     "valid": true
+    }
+   ],
+   "pitching": null,
+   "salary": {
+    "text": "640万円",
+    "yen": 6400000,
+    "year": 2025,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2025": {
+     "text": "640万円",
+     "yen": 6400000
     }
    },
    "salaryV": 3
