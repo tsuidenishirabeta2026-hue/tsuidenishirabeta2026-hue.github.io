@@ -1,6 +1,6 @@
 {
- "hash": "86206ea18efccb323e3f8ef856bbe85dba1dd2d0bed383d40ebbc07d3453969e",
- "saved_at": "2026-12-16T04:23:01.767Z",
+ "hash": "932a65728260cb32730338488cf7e2eab43148feae1bcc6d10d1a5e670304835",
+ "saved_at": "2026-12-16T08:59:52.874Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-16 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112124962）、Template:埼玉西武ライオンズの選手・スタッフ（版 112093901）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112168160）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112146157）、2026年の日本プロ野球（版 112158744）"
+   "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112170046）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112170037）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112170025）、2026年の日本プロ野球（版 112170095）"
   },
   "titles": [
    {
@@ -1592,6 +1592,21 @@
     "roster_type": "支配下"
    },
    {
+    "player_id": "w2a6f2f9b25",
+    "team_id": "E",
+    "name": "益田武尚",
+    "name_kana": null,
+    "number": "26",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "益田武尚",
+    "roster_type": "支配下"
+   },
+   {
     "player_id": "wd32b57ae18",
     "team_id": "E",
     "name": "樋口新",
@@ -2864,6 +2879,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "沢山優介",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w7f6a0f13d5",
+    "team_id": "L",
+    "name": "津田淳哉",
+    "name_kana": null,
+    "number": "30",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "津田淳哉",
     "roster_type": "支配下"
    },
    {
@@ -4709,6 +4739,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "佐藤都志也",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w53ae272f43",
+    "team_id": "M",
+    "name": "橋本星哉",
+    "name_kana": null,
+    "number": "43",
+    "position": "捕手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "橋本星哉",
     "roster_type": "支配下"
    },
    {
@@ -7379,6 +7424,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "川瀬晃",
+    "roster_type": "支配下"
+   },
+   {
+    "player_id": "w0dec3596d5",
+    "team_id": "H",
+    "name": "上川畑大悟",
+    "name_kana": null,
+    "number": "4",
+    "position": "内野手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "上川畑大悟",
     "roster_type": "支配下"
    },
    {

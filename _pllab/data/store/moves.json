@@ -1,15 +1,36 @@
 {
- "hash": "8dec7af65fd02a4be4d5e96bcde1b7128a94d9b05823c64d039fa6757fd4d260",
- "saved_at": "2026-12-15T12:34:14.029Z",
+ "hash": "3309aa7bc90766c018dbbcd206dc0c6264fe270a0b3ad422da5d8c02888e1aff",
+ "saved_at": "2026-12-16T09:00:27.500Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112158744,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112158744",
-   "count": 297
+   "revid": 112170095,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112170095",
+   "count": 298
   }
  ],
  "events": [
+  {
+   "date": "2026-12-16",
+   "text": "千葉ロッテマリーンズは、坂倉将吾の入団会見を行い、背番号が9に決定したことを発表。",
+   "details": [],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261216-OHT1T51052.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-16"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-14",
    "text": "福岡ソフトバンクホークスは、杉山一樹の背番号を40→16に変更することを発表。",
