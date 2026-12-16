@@ -6,6 +6,7 @@ import { markdownToHtml, parseFrontMatter } from '../markdown.js';
 import { page, teamChip, playerLink } from './layout.js';
 import { noteBlock } from './notes.js';
 import { LEAGUE } from '../league.js';
+import { affiliateBlock, columnProducts } from './affiliate.js';
 
 export async function loadColumns(dir) {
   let files = [];
@@ -29,6 +30,8 @@ export async function loadColumns(dir) {
       description: meta.description || '',
       teams: (meta.teams || '').split('/').map((s) => s.trim()).filter(Boolean),
       players: (meta.players || '').split('/').map((s) => s.trim()).filter(Boolean),
+      products: (meta.products || '').split('/').map((s) => s.trim()).filter(Boolean),
+      target: (text.match(/^対象[:：]\s*(.+)$/m) || [])[1] || '',
       html: markdownToHtml(text),
     });
   }
@@ -78,6 +81,7 @@ ${c.html}
 </article>
 ${players.length ? `<h2>この記事の選手</h2><p>${players.map((p) => playerLink(p, root)).join('、')}</p>` : ''}
 ${noteBlock(ctx, { pageType: 'column', playerId: c.players[0] || null, teamId: c.teams[0] || null, heading: 'さらに詳しい解説（note）' })}
+${affiliateBlock(ctx, columnProducts(c, { teams: LEAGUE.teams, playerNames: players.map((p) => p.name) }))}
 ${related.length ? `<h2>ほかのコラム</h2>${columnCards(ctx, related, root)}` : ''}
 `;
   return page({ title: c.title, root, current: 'columns', body, ctx, realPage: true, pageMeta: { pageType: 'column' }, description: c.description });

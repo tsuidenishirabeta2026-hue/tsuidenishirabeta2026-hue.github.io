@@ -1,6 +1,7 @@
 import { esc } from '../format.js';
 import { page } from './layout.js';
 import { LEAGUE } from '../league.js';
+import { affiliateIds } from './affiliate.js';
 
 export function renderPrivacy(ctx) {
   const root = './';
@@ -28,8 +29,19 @@ ${
 <p>広告の表示により送信される主な情報: 閲覧したページのURL、ブラウザ・端末の種類、IPアドレス、Cookie の識別子。送信先: Google LLC。</p>`
     : '<p>現在、広告は掲載していません。掲載する場合は、配信事業者と送信される情報をこのページでお知らせします。</p>'
 }
+${affiliateSection(ctx)}
 <h2>お問い合わせ</h2>
 <p>このサイトは個人が運営する非公式のファンサイトです。${ctx.contact ? `お問い合わせは${esc(ctx.contact.label)}（<a href="${esc(ctx.contact.url)}" rel="noopener">${esc(ctx.contact.url)}</a>）からお願いします。` : `お問い合わせは<a href="https://github.com/${esc(ctx.repoSlug || '')}" rel="noopener">GitHub リポジトリ</a>からお願いします。`}</p>
 `;
   return page({ title: 'プライバシーポリシー', root, current: '', body, ctx, realPage: true, pageMeta: { pageType: 'privacy' } });
+}
+
+function affiliateSection(ctx) {
+  const { amazon, rakuten } = affiliateIds(ctx);
+  if (!amazon && !rakuten) return '';
+  const names = [amazon ? 'Amazonアソシエイト・プログラム（アマゾンジャパン合同会社）' : '', rakuten ? '楽天アフィリエイト（楽天グループ株式会社）' : ''].filter(Boolean);
+  return `<h2>アフィリエイト</h2>
+<p>このサイトは、${names.join('、')}に参加しています。コラムの「関連商品（PR）」のリンクは広告で、リンク先で商品が購入されると運営者に紹介料が支払われることがあります。</p>
+${amazon ? '<p>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p>' : ''}
+<p>リンクをクリックすると、各ストアが購入の成果を確認するために Cookie などを使用することがあります。このサイトからストアへ氏名やメールアドレスを送ることはありません。リンク先での情報の取り扱いは各ストアのプライバシー規約に従います。</p>`;
 }

@@ -284,6 +284,17 @@ li.move details.more ul { padding-left: 1.2em; margin: 4px 0; }
 .note-badge.paid { border-color: var(--warn-line); background: var(--warn-bg); }
 .note-badge.free { border-color: var(--good); color: var(--good); }
 
+/* 関連商品（アフィリエイト） */
+.aff { margin: 28px 0; }
+.aff-pr { font-size: .72rem; font-weight: 800; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; vertical-align: middle; color: var(--ink-2); }
+.aff-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.aff-item { display: grid; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.aff-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.aff-btn { display: inline-block; font-size: .85rem; font-weight: 700; border-radius: 6px; padding: 6px 12px; text-decoration: none; color: #fff; }
+.aff-btn.amazon { background: #232f3e; }
+.aff-btn.rakuten { background: #bf0000; }
+.aff-btn:hover { opacity: .85; }
+
 /* コラム */
 .column-link { display: grid; gap: 2px; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--accent); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: var(--ink); }
 .column-link:hover b { text-decoration: underline; }

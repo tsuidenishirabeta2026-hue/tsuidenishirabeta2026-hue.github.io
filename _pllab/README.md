@@ -249,6 +249,20 @@ date,team_id,category,text,source_name,source_url
   - `adsense.client`: `ca-pub-` で始まる運営者ID。`siteUrl` と両方そろったときだけ、自動広告のコードと `ads.txt` を出力し、
     プライバシーポリシーに広告の項を表示する（デモ表示中は出さない）
 
+## アフィリエイト（Amazon・楽天）
+
+- コラムの最後（note への導線の下）に「関連商品（PR）」の枠を出し、商品ごとに「Amazonで見る」「楽天で見る」のボタンを並べる
+- **商品は自動で決まる**: コラム本文の「対象: 〇〇（投手）…」の行（無ければ `players`）から選手を最大2人、`teams` の最初の球団、
+  選手名鑑（10月以降の記事は翌年版）、野球のデータ分析の本、の順に最大4件。リンク先は各ストアの検索結果なので、商品の登録は不要
+- 自動の代わりに選びたいときは、コラムの前置き情報に `products: 双眼鏡/応援バット` のように書く（最大4件）
+- 設定は `config/site.json` と `config/site-central.json` の `affiliate`
+  - `amazonTag`: Amazonアソシエイトのトラッキングタグ（例: `xxxx-22`）
+  - `rakutenId`: 楽天アフィリエイトID（例: `1a2b3c4d.5e6f7a8b.1a2b3c4d.5e6f7a8b`。楽天アフィリエイトの「サイト・アフィリエイトID確認」などで確認できる）
+  - 入れたほうのボタンだけ表示する。両方空、または `siteUrl` が無いときは何も出さない
+- IDを入れると、フッターに「Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。」（Amazon の規約で必要）などの表記を、
+  プライバシーポリシーに「アフィリエイト」の項を出す。リンクには `rel="sponsored nofollow"` を付ける（広告であることの明示）
+- クリックはアクセス解析に `affiliate_click`（`store`: amazon / rakuten）として送る
+
 ## 自動更新（GitHub Actions）
 
 `.github/workflows/pllab-update.yml` が以下を行います。

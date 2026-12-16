@@ -95,6 +95,7 @@ export async function runBuild({ config = loadConfig() } = {}) {
     siteUrl: (config.siteUrl || '').replace(/\/+$/, ''),
     basePath: config.basePath || '/pl-lab/',
     adsense: config.adsense || {},
+    affiliate: config.affiliate || {},
     noteProfileUrl: config.note?.profileUrl || '',
     repoSlug: config.repo || '',
     contact: config.contact || null,
