@@ -1,6 +1,6 @@
 {
- "hash": "23e9ee97b2f7491058d46da4a34b37c6fcf293b50e5ef2084390a3b5b3586489",
- "saved_at": "2026-12-15T15:51:50.472Z",
+ "hash": "e6a035ffd9c0c94ba18c10dda170893da90f74b11ed9aa7b26f3e2e85e9d0bbb",
+ "saved_at": "2026-12-16T05:57:24.434Z",
  "data": {
   "schema": 1,
   "source": {
@@ -291,7 +291,7 @@
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
      "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-16 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112083041）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112157450）、Template:広島東洋カープの選手・スタッフ（版 112145893）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112088851）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112158744）"
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112083041）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112168177）、Template:広島東洋カープの選手・スタッフ（版 112145893）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112088851）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112158744）"
     },
     "titles": [
      {
@@ -3969,6 +3969,21 @@
       "to_date": null,
       "wiki_title": "ヘラル・エンカーナシオン",
       "roster_type": "支配下"
+     },
+     {
+      "player_id": "wf1076ca11e",
+      "team_id": "DB",
+      "name": "コックス",
+      "name_kana": null,
+      "number": "042",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "オースティン・コックス",
+      "roster_type": "育成"
      },
      {
       "player_id": "w238bf766ef",

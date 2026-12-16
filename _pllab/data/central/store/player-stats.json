@@ -1,6 +1,6 @@
 {
- "hash": "f43a9c3c1ba85fc818adea6b881a1ce8c4dd31a7ba5c0d1912100601b0c1fedd",
- "saved_at": "2026-12-15T15:51:50.864Z",
+ "hash": "d013e826e99fa4e58494233a199636deb4e10a5d5d07947f7f1e2853cc332435",
+ "saved_at": "2026-12-16T05:57:24.958Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -7338,7 +7338,7 @@
    "salaryV": 3
   },
   "砂川リチャード": {
-   "revid": 111895881,
+   "revid": 112163947,
    "title": "砂川リチャード",
    "updatedThrough": 2026,
    "batting": [
@@ -29112,6 +29112,98 @@
    "salaryHistory": {},
    "salaryV": 3
   },
+  "オースティン・コックス": {
+   "revid": 112167802,
+   "title": "オースティン・コックス",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2023,
+     "team": "KC",
+     "team_id": null,
+     "G": 24,
+     "GS": 3,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 2,
+     "SV": 1,
+     "HLD": 5,
+     "BF": 149,
+     "outs": 107,
+     "H": 28,
+     "HR": 2,
+     "BB": 17,
+     "IBB": 0,
+     "HBP": 2,
+     "SO": 33,
+     "WP": 1,
+     "BK": 0,
+     "R": 20,
+     "ER": 18,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "ATL",
+     "team_id": null,
+     "G": 13,
+     "GS": 1,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 2,
+     "BF": 102,
+     "outs": 64,
+     "H": 30,
+     "HR": 9,
+     "BB": 7,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 22,
+     "WP": 2,
+     "BK": 0,
+     "R": 21,
+     "ER": 21,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": "DB",
+     "G": 2,
+     "GS": 2,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 37,
+     "outs": 27,
+     "H": 10,
+     "HR": 2,
+     "BB": 2,
+     "IBB": 1,
+     "HBP": 0,
+     "SO": 7,
+     "WP": 1,
+     "BK": 0,
+     "R": 3,
+     "ER": 3,
+     "valid": true
+    }
+   ],
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 3
+  },
   "菊地吏玖": {
    "revid": 111811038,
    "title": "菊地吏玖",
@@ -44370,7 +44462,7 @@
    "salaryV": 3
   },
   "内山壮真": {
-   "revid": 112133291,
+   "revid": 112166827,
    "title": "内山壮真",
    "updatedThrough": 2026,
    "batting": [
