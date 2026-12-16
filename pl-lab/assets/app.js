@@ -127,6 +127,11 @@
       team_id: a.getAttribute('data-team-id') || ''
     });
   });
+  // 関連商品（アフィリエイト）のクリック
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-aff]');
+    if (a) track('affiliate_click', { store: a.getAttribute('data-aff'), page_type: a.getAttribute('data-page-type') || '' });
+  });
   // トップの「今日の数字」「新着の記事」のクリック（top_today_click / top_new_click）
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-top-slot]');
