@@ -1,6 +1,6 @@
 {
- "hash": "c8685a59f688acd676f119fa83ca6ae85c6cbe258a2c2ffe7fe0fbd739903431",
- "saved_at": "2026-12-16T08:59:48.873Z",
+ "hash": "ed3bb8a9529da24b9ad33f097b7033a75960f60ef858764ef46550dfaecbc6c8",
+ "saved_at": "2026-12-17T01:58:46.512Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -20887,7 +20887,7 @@
    "salaryV": 3
   },
   "石田裕太郎": {
-   "revid": 112159510,
+   "revid": 112177352,
    "title": "石田裕太郎",
    "updatedThrough": 2026,
    "batting": null,
@@ -23984,6 +23984,135 @@
     "2026": {
      "text": "1280万円",
      "yen": 12800000
+    }
+   },
+   "salaryV": 3
+  },
+  "廣畑敦也": {
+   "revid": 112168614,
+   "title": "廣畑敦也",
+   "updatedThrough": 2025,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2022,
+     "team": "ロッテ",
+     "team_id": null,
+     "G": 30,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 1,
+     "SV": 0,
+     "HLD": 2,
+     "BF": 171,
+     "outs": 110,
+     "H": 48,
+     "HR": 5,
+     "BB": 15,
+     "IBB": 2,
+     "HBP": 2,
+     "SO": 29,
+     "WP": 2,
+     "BK": 0,
+     "R": 25,
+     "ER": 20,
+     "valid": true
+    },
+    {
+     "year": 2023,
+     "team": "ロッテ",
+     "team_id": null,
+     "G": 8,
+     "GS": 1,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 50,
+     "outs": 33,
+     "H": 14,
+     "HR": 1,
+     "BB": 5,
+     "IBB": 1,
+     "HBP": 0,
+     "SO": 11,
+     "WP": 0,
+     "BK": 0,
+     "R": 7,
+     "ER": 7,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "ロッテ",
+     "team_id": null,
+     "G": 8,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 1,
+     "HLD": 2,
+     "BF": 47,
+     "outs": 34,
+     "H": 13,
+     "HR": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 9,
+     "WP": 2,
+     "BK": 0,
+     "R": 5,
+     "ER": 4,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "ロッテ",
+     "team_id": null,
+     "G": 8,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 37,
+     "outs": 23,
+     "H": 8,
+     "HR": 2,
+     "BB": 6,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 5,
+     "WP": 0,
+     "BK": 0,
+     "R": 5,
+     "ER": 5,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "1300万円",
+    "yen": 13000000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "1300万円",
+     "yen": 13000000
     }
    },
    "salaryV": 3
@@ -29945,7 +30074,7 @@
    "salaryV": 3
   },
   "清水詩太": {
-   "revid": 109606334,
+   "revid": 112171818,
    "title": "清水詩太",
    "updatedThrough": null,
    "batting": null,
@@ -30936,7 +31065,7 @@
    "salaryV": 3
   },
   "森翔平": {
-   "revid": 111990655,
+   "revid": 112177349,
    "title": "森翔平",
    "updatedThrough": 2026,
    "batting": null,
@@ -32826,7 +32955,7 @@
    "salaryV": 3
   },
   "吉川凌平": {
-   "revid": 112135728,
+   "revid": 112176522,
    "title": "吉川凌平",
    "updatedThrough": null,
    "batting": null,
@@ -38291,7 +38420,7 @@
    "salaryV": 3
   },
   "岸本大希": {
-   "revid": 112147813,
+   "revid": 112177407,
    "title": "岸本大希",
    "updatedThrough": null,
    "batting": null,
@@ -40686,7 +40815,7 @@
    "salaryV": 3
   },
   "ジャレッド・シュースター": {
-   "revid": 112117050,
+   "revid": 112177378,
    "title": "ジャレッド・シュスター",
    "updatedThrough": 2026,
    "batting": null,

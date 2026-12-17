@@ -1,29 +1,60 @@
 {
- "hash": "83813926abe024026b674cfb899eb730d1f424bf722d93a4e3cce74cedf4084d",
- "saved_at": "2026-12-16T09:00:16.711Z",
+ "hash": "75d5c97cf2e8e6af4add43bd7d39603a5c76b90969630e5ee9f047f3048529e2",
+ "saved_at": "2026-12-17T01:59:14.158Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112170095,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112170095",
-   "count": 290
+   "revid": 112174512,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112174512",
+   "count": 291
   }
  ],
  "events": [
   {
    "date": "2026-12-16",
-   "text": "横浜DeNAベイスターズは、6月に自由契約としたオースティン・コックスと、育成で再契約したことを発表。",
+   "text": "横浜DeNAベイスターズは、6月に自由契約としていたオースティン・コックス、戦力外としていた大貫晋一と、それぞれ育成で再契約したことを発表。背番号はコックスが042、大貫が16→116。",
    "details": [],
    "teams": [
     "DB"
    ],
    "categories": [
-    "戦力外・退団"
+    "戦力外・退団",
+    "背番号"
    ],
    "sources": [
     {
      "url": "https://hochi.news/articles/20261216-OHT1T51040.html",
      "site": "スポーツ報知",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/16/articles/20261216s00001173098000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612160000905.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-16"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "広島東洋カープは、前ニューヨーク・ヤンキース傘下の外野手のヤンキエル・フェルナンデスを獲得したことを発表。",
+   "details": [],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "獲得・入団・契約"
+   ],
+   "sources": [
+    {
+     "url": "https://www.daily.co.jp/baseball/carp/2026/12/16/0021141316.shtml",
+     "site": "デイリースポーツ",
      "date": "2026-12-16"
     }
    ],
@@ -53,7 +84,7 @@
   },
   {
    "date": "2026-12-15",
-   "text": "広島東洋カープから戦力外となっていたケムナ誠が自身のインスタグラムで現役引退を発表。",
+   "text": "広島東洋カープから戦力外となっていたケムナ誠が、自身のインスタグラムで現役引退を発表。",
    "details": [],
    "teams": [
     "C"
