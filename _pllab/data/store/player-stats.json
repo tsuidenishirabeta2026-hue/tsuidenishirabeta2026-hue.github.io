@@ -1,6 +1,6 @@
 {
- "hash": "d553d0426c0ce1cfedee65c2823a62a20e8345fd934acf59bf7fc102974659f2",
- "saved_at": "2026-12-16T09:38:57.860Z",
+ "hash": "6fbfca3ba379250d63f211015752c551848ee5b65b378cf79a2deee3e464bf0a",
+ "saved_at": "2026-12-17T01:57:33.612Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -7127,7 +7127,7 @@
    "salaryV": 3
   },
   "水野達稀": {
-   "revid": 112130474,
+   "revid": 112177622,
    "title": "水野達稀",
    "updatedThrough": 2026,
    "batting": [
@@ -8927,13 +8927,13 @@
    "salaryV": 3
   },
   "牟禮翔": {
-   "revid": 111951397,
+   "revid": 112176570,
    "title": "牟禮翔",
    "updatedThrough": null,
    "batting": null,
    "pitching": null,
    "salary": {
-    "text": "700万|所属球団=北海道日本ハムファイターズ|背番号=41}}",
+    "text": "|所属球団=北海道日本ハムファイターズ|背番号=41}}",
     "yen": null,
     "year": null,
     "note": ""
@@ -13098,7 +13098,7 @@
    "salaryV": 3
   },
   "藤平尚真": {
-   "revid": 112015831,
+   "revid": 112173892,
    "title": "藤平尚真",
    "updatedThrough": 2025,
    "batting": null,
@@ -29835,7 +29835,7 @@
    "salaryV": 3
   },
   "ウメビンユオオケム明": {
-   "revid": 112147392,
+   "revid": 112172010,
    "title": "ウメビンユオオケム明",
    "updatedThrough": null,
    "batting": null,
@@ -47148,7 +47148,7 @@
    "salaryV": 3
   },
   "平沼翔太": {
-   "revid": 110313292,
+   "revid": 112176404,
    "title": "平沼翔太",
    "updatedThrough": 2025,
    "batting": [
@@ -50841,7 +50841,7 @@
    "salaryV": 3
   },
   "伊藤優輔": {
-   "revid": 111577246,
+   "revid": 112173422,
    "title": "伊藤優輔",
    "updatedThrough": 2025,
    "batting": null,

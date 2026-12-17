@@ -1,12 +1,12 @@
 {
- "hash": "3309aa7bc90766c018dbbcd206dc0c6264fe270a0b3ad422da5d8c02888e1aff",
- "saved_at": "2026-12-16T09:00:27.500Z",
+ "hash": "5481ac5db8599cdf68d04a1f3e552f6df049fe0ce6eefa92556d2ddca1663be5",
+ "saved_at": "2026-12-17T01:58:08.416Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112170095,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112170095",
-   "count": 298
+   "revid": 112174512,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112174512",
+   "count": 301
   }
  ],
  "events": [
@@ -25,6 +25,74 @@
     {
      "url": "https://hochi.news/articles/20261216-OHT1T51052.html",
      "site": "スポーツ報知",
+     "date": "2026-12-16"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "埼玉西武ライオンズは、津田淳哉の入団会見を行い、背番号が30に決まったと発表。",
+   "details": [],
+   "teams": [
+    "L"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/16/articles/20261216s00001173148000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-16"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "東北楽天ゴールデンイーグルスは、益田武尚の背番号が26に決まったと発表。",
+   "details": [],
+   "teams": [
+    "E"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://news.ntv.co.jp/category/sports/562554b748ff433da4921d43e85d55da",
+     "site": "日テレNEWS NNN",
+     "date": "2026-12-16"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "東北楽天ゴールデンイーグルスから戦力外通告を受けていた今野龍太、前年に埼玉西武ライオンズから戦力外通告を受けていた水上由伸が、それぞれ自身のSNSで今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "E",
+    "L"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/16/post2060918/",
+     "site": "Full-Count",
+     "date": "2026-12-16"
+    },
+    {
+     "url": "https://www.daily.co.jp/baseball/2026/12/16/0021143056.shtml",
+     "site": "デイリースポーツ",
      "date": "2026-12-16"
     }
    ],
