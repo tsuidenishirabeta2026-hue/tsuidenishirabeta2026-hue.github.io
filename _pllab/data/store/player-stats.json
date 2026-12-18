@@ -1,6 +1,6 @@
 {
- "hash": "88d41431884ac9122d2686b4ce2ccd2c682a9ab38153046b38c2a2225a31b4c0",
- "saved_at": "2026-12-18T01:03:22.876Z",
+ "hash": "cc250e602710d9412cd11cbef9250a5d96876f9d231b07382ebfe4faf7d06091",
+ "saved_at": "2026-12-18T13:30:34.827Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -4395,7 +4395,7 @@
    "salaryV": 3
   },
   "柳川大晟": {
-   "revid": 111990924,
+   "revid": 112200092,
    "title": "柳川大晟",
    "updatedThrough": 2025,
    "batting": null,
@@ -21297,7 +21297,7 @@
    "salaryV": 3
   },
   "甲斐野央": {
-   "revid": 112096563,
+   "revid": 112197247,
    "title": "甲斐野央",
    "updatedThrough": 2026,
    "batting": null,
@@ -21493,21 +21493,25 @@
     }
    ],
    "salary": {
-    "text": "6800万円",
-    "yen": 68000000,
-    "year": 2026,
+    "text": "2億2000万円",
+    "yen": 220000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "6800万円",
      "yen": 68000000
+    },
+    "2027": {
+     "text": "2億2000万円",
+     "yen": 220000000
     }
    },
    "salaryV": 3
   },
   "山田陽翔": {
-   "revid": 111537181,
+   "revid": 112199991,
    "title": "山田陽翔",
    "updatedThrough": 2026,
    "batting": null,
@@ -29267,7 +29271,7 @@
    "salaryV": 3
   },
   "野田海人": {
-   "revid": 111392381,
+   "revid": 112200080,
    "title": "野田海人",
    "updatedThrough": null,
    "batting": null,
@@ -32702,7 +32706,7 @@
    "salaryV": 3
   },
   "益田直也": {
-   "revid": 112127674,
+   "revid": 112199341,
    "title": "益田直也",
    "updatedThrough": 2026,
    "batting": null,
@@ -46766,7 +46770,7 @@
    "salaryV": 3
   },
   "来田涼斗": {
-   "revid": 112191471,
+   "revid": 112196195,
    "title": "来田涼斗",
    "updatedThrough": 2026,
    "batting": [
@@ -46923,15 +46927,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "1900万円",
-    "yen": 19000000,
-    "year": 2026,
+    "text": "4500万円",
+    "yen": 45000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "1900万円",
      "yen": 19000000
+    },
+    "2027": {
+     "text": "4500万円",
+     "yen": 45000000
     }
    },
    "salaryV": 3
@@ -50479,6 +50487,125 @@
      "yen": 10000000
     }
    },
+   "salaryV": 3
+  },
+  "フォレスト・ウィットリー": {
+   "revid": 112200525,
+   "title": "フォレスト・ウィットリー",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2024,
+     "team": "HOU",
+     "team_id": null,
+     "G": 3,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 20,
+     "outs": 10,
+     "H": 5,
+     "HR": 0,
+     "BB": 3,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 5,
+     "WP": 0,
+     "BK": 0,
+     "R": 2,
+     "ER": 0,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "HOU",
+     "team_id": null,
+     "G": 5,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 39,
+     "outs": 22,
+     "H": 9,
+     "HR": 2,
+     "BB": 6,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 8,
+     "WP": 1,
+     "BK": 0,
+     "R": 10,
+     "ER": 10,
+     "valid": true
+    },
+    {
+     "year": 2025,
+     "team": "TB",
+     "team_id": null,
+     "G": 5,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 27,
+     "outs": 14,
+     "H": 10,
+     "HR": 1,
+     "BB": 2,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 4,
+     "WP": 0,
+     "BK": 0,
+     "R": 10,
+     "ER": 8,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "巨人",
+     "team_id": null,
+     "G": 14,
+     "GS": 14,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 3,
+     "L": 4,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 325,
+     "outs": 245,
+     "H": 48,
+     "HR": 5,
+     "BB": 36,
+     "IBB": 0,
+     "HBP": 6,
+     "SO": 97,
+     "WP": 3,
+     "BK": 0,
+     "R": 26,
+     "ER": 21,
+     "valid": true
+    }
+   ],
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 3
   },
   "アレクサンダー・アルメンタ": {
@@ -57878,7 +58005,7 @@
    "salaryV": 3
   },
   "佐倉俠史朗": {
-   "revid": 111392390,
+   "revid": 112200102,
    "title": "佐倉俠史朗",
    "updatedThrough": null,
    "batting": null,
@@ -58114,7 +58241,7 @@
    "salaryV": 3
   },
   "ジョナサン・モレノ": {
-   "revid": 112169268,
+   "revid": 112195822,
    "title": "福岡ソフトバンクホークスの選手一覧",
    "updatedThrough": null,
    "batting": null,
@@ -58184,7 +58311,7 @@
    "salaryV": 3
   },
   "甲斐生海": {
-   "revid": 111813218,
+   "revid": 112200138,
    "title": "甲斐生海",
    "updatedThrough": 2025,
    "batting": [
