@@ -1,6 +1,6 @@
 {
- "hash": "7973dca4db8dbef82bd8927ae67e913a07b75a9f89ee3f1ab4f81b36bb4bd4c9",
- "saved_at": "2026-12-17T15:02:01.691Z",
+ "hash": "13c153b1faa1690e64a11b2b390b85118ae51da88ae75f920e0968ea281a9be4",
+ "saved_at": "2026-12-18T01:05:49.837Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -9732,6 +9732,26 @@
    },
    "salaryV": 3
   },
+  "クリスチャン・フェリス": {
+   "revid": 112192718,
+   "title": "クリスチャン・フェリス",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "360万円",
+    "yen": 3600000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "360万円",
+     "yen": 3600000
+    }
+   },
+   "salaryV": 3
+  },
   "鈴木大和": {
    "revid": 112155575,
    "title": "鈴木大和",
@@ -12349,7 +12369,7 @@
    "salaryV": 3
   },
   "茨木秀俊": {
-   "revid": 111741965,
+   "revid": 112191473,
    "title": "茨木秀俊",
    "updatedThrough": 2026,
    "batting": null,
@@ -24583,7 +24603,7 @@
    "salaryV": 3
   },
   "古市尊": {
-   "revid": 111899010,
+   "revid": 112191472,
    "title": "古市尊",
    "updatedThrough": 2026,
    "batting": [
@@ -24704,7 +24724,7 @@
    "salaryV": 3
   },
   "九鬼隆平": {
-   "revid": 110220899,
+   "revid": 112191224,
    "title": "九鬼隆平",
    "updatedThrough": 2025,
    "batting": [
@@ -24825,7 +24845,7 @@
    "salaryV": 3
   },
   "嶺井博希": {
-   "revid": 112103234,
+   "revid": 112191588,
    "title": "嶺井博希",
    "updatedThrough": 2026,
    "batting": [
@@ -31346,7 +31366,7 @@
    "salaryV": 3
   },
   "床田寛樹": {
-   "revid": 112162905,
+   "revid": 112192116,
    "title": "床田寛樹",
    "updatedThrough": 2026,
    "batting": null,
@@ -44521,7 +44541,7 @@
    "salaryV": 3
   },
   "鈴木叶": {
-   "revid": 112075968,
+   "revid": 112191475,
    "title": "鈴木叶",
    "updatedThrough": 2026,
    "batting": [
@@ -45159,7 +45179,7 @@
    "salaryV": 3
   },
   "内山壮真": {
-   "revid": 112166827,
+   "revid": 112191477,
    "title": "内山壮真",
    "updatedThrough": 2026,
    "batting": [
@@ -50251,7 +50271,7 @@
    "salaryV": 3
   },
   "金丸夢斗": {
-   "revid": 111991884,
+   "revid": 112192079,
    "title": "金丸夢斗",
    "updatedThrough": 2026,
    "batting": null,
@@ -55948,7 +55968,7 @@
    "salaryV": 3
   },
   "森駿太 (野球)": {
-   "revid": 111335299,
+   "revid": 112191468,
    "title": "森駿太 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -57947,7 +57967,7 @@
    "salaryV": 3
   },
   "細川成也": {
-   "revid": 111933096,
+   "revid": 112193324,
    "title": "細川成也",
    "updatedThrough": 2026,
    "batting": [
