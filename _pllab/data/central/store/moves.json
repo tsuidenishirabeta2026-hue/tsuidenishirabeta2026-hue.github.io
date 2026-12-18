@@ -1,15 +1,113 @@
 {
- "hash": "bed395c138f7b0b440927a7d1672bc25693f67e0cca4594d51b0d4017a47f79b",
- "saved_at": "2026-12-17T15:03:01.118Z",
+ "hash": "ee6c83a419b4b51f26171b75b46115ab15d352f6e4b08be91295f4d4c041ab51",
+ "saved_at": "2026-12-18T13:41:01.326Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112183533,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112183533",
-   "count": 292
+   "revid": 112200760,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112200760",
+   "count": 296
   }
  ],
  "events": [
+  {
+   "date": "2026-12-18",
+   "text": "読売ジャイアンツは、自由契約としていた松浦慶斗と育成契約を締結したことを発表。背番号は54→050。また、ドラフト1位で指名を受けていた織田翔希が、入団の意向を表明。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "ドラフト",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612180000607.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://hochi.news/articles/20261217-OHT1T51049.html?page=1",
+     "site": "スポーツ報知",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "福岡ソフトバンクホークスは、巨人を自由契約となっていたフォレスト・ウィットリーの獲得を発表。背番号は32。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/18/articles/20261218s00001173181000c.html",
+     "site": "スポーツニッポン",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "ハヤテベンチャーズ静岡は、ヤクルトを戦力外となっていた小澤怜史を獲得したことを発表。背番号は45。",
+   "details": [],
+   "teams": [
+    "S"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/18/post2061554/?cx_testId=51&cx_testVariant=cx_1&cx_artPos=6#cxrecs_s",
+     "site": "Full-count",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://hayateventures.jp/2026/12/18/2399/",
+     "site": "ハヤテベンチャーズ静岡",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "読売ジャイアンツから戦力外通告を受けていた松井颯が、自身のインスタグラムで今季限りでの現役引退と球団のアナリスト就任を発表。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/18/post2061357/",
+     "site": "Full-Count",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-17",
    "text": "広島東洋カープは、泉圭輔の入団会見を行い、背番号が61に決まったと発表。",
