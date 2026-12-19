@@ -1,6 +1,6 @@
 {
- "hash": "be38c0454735b283b0908662e9124d21c136d9b62060fef6e6db3c18aa6c3808",
- "saved_at": "2026-12-19T00:56:35.631Z",
+ "hash": "042f482f25a29afb91788e456e047a3fd962720a235a43f2b79ec94fdfe7a4ba",
+ "saved_at": "2026-12-19T12:38:58.903Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -2948,7 +2948,7 @@
    "salaryV": 3
   },
   "細野晴希": {
-   "revid": 111736971,
+   "revid": 112210690,
    "title": "細野晴希",
    "updatedThrough": 2026,
    "batting": null,
@@ -4208,7 +4208,7 @@
    "salaryV": 3
   },
   "末吉良丞": {
-   "revid": 112069272,
+   "revid": 112206863,
    "title": "末吉良丞",
    "updatedThrough": null,
    "batting": null,
@@ -22755,7 +22755,7 @@
    "salaryV": 3
   },
   "豆田泰志": {
-   "revid": 112108437,
+   "revid": 112206756,
    "title": "豆田泰志",
    "updatedThrough": 2026,
    "batting": null,
@@ -22870,15 +22870,19 @@
     }
    ],
    "salary": {
-    "text": "750万円",
-    "yen": 7500000,
-    "year": 2026,
+    "text": "2300万円",
+    "yen": 23000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "750万円",
      "yen": 7500000
+    },
+    "2027": {
+     "text": "2300万円",
+     "yen": 23000000
     }
    },
    "salaryV": 3
@@ -47136,7 +47140,7 @@
    "salaryV": 3
   },
   "窪田洋祐": {
-   "revid": 111076246,
+   "revid": 112210745,
    "title": "窪田洋祐",
    "updatedThrough": null,
    "batting": null,
