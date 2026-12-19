@@ -1,6 +1,6 @@
 {
- "hash": "f0c9ac4aba77b7616eb5842a6df2b3bc43f7b758437f18b176d25c99d7cb3602",
- "saved_at": "2026-12-18T13:40:05.743Z",
+ "hash": "e804ef9aac2ebce129a4836ec026c6c17e5b8ead8a0985a4e942eebc41bf8cc5",
+ "saved_at": "2026-12-19T00:58:03.434Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-18",
+     "as_of_date": "2026-12-19",
      "phase": "offseason",
      "champion_team_id": "T",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-18 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112194438）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112182638）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112182064）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112200760）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-19 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112194438）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112182638）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112182064）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112205471）"
     },
     "titles": [
      {

@@ -1,6 +1,6 @@
 {
- "hash": "09ac3c49cbebf9527c30e89def766cf4ca79d254d7f245be6fb59f3a287ba49d",
- "saved_at": "2026-12-18T13:40:06.335Z",
+ "hash": "aa682b08a3f4edaebe17f091f1044fcd8b0154e069bfabd8363256f76c72ca4e",
+ "saved_at": "2026-12-19T00:58:03.916Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -8674,7 +8674,7 @@
    "salaryV": 3
   },
   "トレイ・キャベッジ": {
-   "revid": 112064491,
+   "revid": 112206394,
    "title": "トレイ・キャベッジ",
    "updatedThrough": 2026,
    "batting": [
@@ -9733,7 +9733,7 @@
    "salaryV": 3
   },
   "クリスチャン・フェリス": {
-   "revid": 112198963,
+   "revid": 112206389,
    "title": "クリスチャン・フェリス",
    "updatedThrough": null,
    "batting": null,
@@ -20541,7 +20541,7 @@
    "salaryV": 3
   },
   "石田健大": {
-   "revid": 112024860,
+   "revid": 112205140,
    "title": "石田健大",
    "updatedThrough": 2026,
    "batting": null,
@@ -21009,7 +21009,7 @@
    "salaryV": 3
   },
   "山﨑康晃": {
-   "revid": 112077272,
+   "revid": 112206331,
    "title": "山﨑康晃",
    "updatedThrough": 2026,
    "batting": null,
@@ -28673,7 +28673,7 @@
    "salaryV": 3
   },
   "勝又温史": {
-   "revid": 111931336,
+   "revid": 112203964,
    "title": "勝又温史",
    "updatedThrough": 2026,
    "batting": [
@@ -28730,15 +28730,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "620万円",
-    "yen": 6200000,
-    "year": 2026,
+    "text": "1900万円",
+    "yen": 19000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "620万円",
      "yen": 6200000
+    },
+    "2027": {
+     "text": "1900万円",
+     "yen": 19000000
     }
    },
    "salaryV": 3
@@ -42779,7 +42783,7 @@
    "salaryV": 3
   },
   "飯田琉斗": {
-   "revid": 111328094,
+   "revid": 112202835,
    "title": "飯田琉斗",
    "updatedThrough": 2026,
    "batting": null,
