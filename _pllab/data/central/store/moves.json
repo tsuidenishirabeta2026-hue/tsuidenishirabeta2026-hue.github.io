@@ -1,18 +1,38 @@
 {
- "hash": "84f348e89ce9cf0fb13e7c439aed48036b5e9bad4bbbc3a55f80c509e78f7526",
- "saved_at": "2026-12-19T00:59:00.811Z",
+ "hash": "00ea63d00e8eeb1d01c10c8397e1823acfac7f5d775209b7af681787597b27f0",
+ "saved_at": "2026-12-19T12:48:00.977Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112205471,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112205471",
-   "count": 296
+   "revid": 112210735,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112210735",
+   "count": 298
   }
  ],
  "events": [
   {
+   "date": "2026-12-19",
+   "text": "東京ヤクルトスワローズから戦力外通告を受けていた田口麗斗が、テキサス・レンジャーズとマイナー契約を締結。",
+   "details": [],
+   "teams": [
+    "S"
+   ],
+   "categories": [
+    "戦力外・退団"
+   ],
+   "sources": [
+    {
+     "url": "https://www.chunichi.co.jp/article/1355548",
+     "site": "中日スポーツ・東京中日スポーツ",
+     "date": "2026-12-19"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
    "date": "2026-12-18",
-   "text": "読売ジャイアンツは、自由契約としていた松浦慶斗と育成契約を締結したことを発表。背番号は54→050。また、ドラフト1位で指名を受けていた織田翔希が、入団の意向を表明。",
+   "text": "読売ジャイアンツは、自由契約としていた松浦慶斗と育成契約を締結したことを発表。背番号は54→050。併せて、小森航大郎の入団会見を行い、背番号が63に決まったと発表。また、ドラフト1位で指名を受けていた織田翔希が、入団の意向を表明。",
    "details": [],
    "teams": [
     "G"
@@ -26,6 +46,11 @@
    "sources": [
     {
      "url": "https://www.nikkansports.com/baseball/news/202612180000607.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-18"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612180000631.html",
      "site": "日刊スポーツ",
      "date": "2026-12-18"
     },
@@ -81,6 +106,27 @@
     {
      "url": "https://hayateventures.jp/2026/12/18/2399/",
      "site": "ハヤテベンチャーズ静岡",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "横浜DeNAベイスターズは、廣畑敦也の入団会見を行い、背番号が67に決まったと発表。",
+   "details": [],
+   "teams": [
+    "DB"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/18/post2061282/",
+     "site": "Full-Count",
      "date": "2026-12-18"
     }
    ],
