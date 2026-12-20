@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pickToday, feedItems, todayJst } from '../src/today.js';
+import { pickToday, feedItems, todayJst, publishedThroughJst } from '../src/today.js';
 
 const player = { id: 'w1', name: '選手A', info: { team_id: 'B' } };
 const ctx = { S: { players: new Map([['w1', player]]) }, history: null, columns: [{ date: '2026-11-20', title: '記事A', slug: 'a', players: ['w1'] }], notes: [{ id: 'n1', type: 'free', price: 0, title: '記事A', published_at: '2026-11-20', players: ['w1'] }, { id: 'n2', type: 'paid', price: 300, title: '記事B', published_at: '2026-11-19', players: [] }] };
@@ -22,4 +22,13 @@ test('新着の記事: 同じ題名の note はコラムに寄せ、日付の新
 
 test('日本時間の日付', () => {
   assert.equal(todayJst(Date.parse('2026-11-20T15:30:00Z')), '2026-11-21');
+});
+
+test('公開してよい日付: その日の21時（日本時間）を過ぎたら、その日の分を出す', () => {
+  const jst = (s) => Date.parse(`${s}+09:00`);
+  assert.equal(publishedThroughJst(jst('2026-12-21T07:00:00')), '2026-12-20');
+  assert.equal(publishedThroughJst(jst('2026-12-21T20:59:00')), '2026-12-20');
+  assert.equal(publishedThroughJst(jst('2026-12-21T21:00:00')), '2026-12-21');
+  assert.equal(publishedThroughJst(jst('2026-12-21T23:59:00')), '2026-12-21');
+  assert.equal(publishedThroughJst(jst('2026-12-22T00:30:00')), '2026-12-21');
 });
