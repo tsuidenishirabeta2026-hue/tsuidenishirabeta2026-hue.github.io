@@ -165,3 +165,16 @@ test('年度別投手成績: 行が「||」で始まる書き方（属性が空�
   assert.equal(rows.length, 2);
   assert.deepEqual([rows[1].year, rows[1].G, rows[1].outs, rows[1].team_id, rows[1].valid], [2026, 25, 451, 'L', true]);
 });
+
+test('note の一覧: 公開日が今日より後の行は、その日まで表示しない', async () => {
+  const tmp = await mkdtemp(join(tmpdir(), 'pllab-notes-'));
+  const f = join(tmp, 'notes.csv');
+  await writeFile(
+    f,
+    'note_id,status,type,price,title,url,published_at,teams,players,summary\n' +
+      'n1,published,free,0,今日,https://note.com/x/n/n1,2026-12-20,H,,\n' +
+      'n2,published,free,0,明日,https://note.com/x/n/n2,2026-12-21,H,,\n',
+  );
+  assert.deepEqual((await loadNotes(f, '2026-12-20')).notes.map((n) => n.id), ['n1']);
+  assert.deepEqual((await loadNotes(f, '2026-12-21')).notes.map((n) => n.id), ['n2', 'n1']);
+});
