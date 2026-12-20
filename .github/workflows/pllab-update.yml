@@ -1,6 +1,8 @@
 # パ・リーグ成績ラボ: データ取得 → 検証 → 保存 → サイト生成 → コミット
 #
 # - 毎日 日本時間 7:00（UTC 22:00）に実行。GitHub の混雑で開始が数十分遅れることがある。
+# - 毎日 日本時間 21:10（UTC 12:10）にも実行する。note の予約投稿（21:00）に合わせて、その日のコラムを出すため。
+#   この夜の実行ではデータを取り直さず、サイト生成とコミットだけを行う（Wikipedia などへのアクセスを増やさない）。
 # - 予約実行（schedule）はデフォルトブランチ（main）にこのファイルがある場合のみ動く。
 # - 取得・検証に失敗した場合は前回の正常データを維持してサイトを再生成し（「取得失敗」を表示）、
 #   最後にジョブを失敗扱いにして GitHub から通知が届くようにする。
@@ -9,6 +11,7 @@ name: pllab-update
 on:
   schedule:
     - cron: "0 22 * * *"
+    - cron: "10 12 * * *"
   workflow_dispatch:
     inputs:
       allow_rollback:
@@ -51,6 +54,7 @@ jobs:
 
       - name: データ取得・検証・保存
         id: update
+        if: github.event.schedule != '10 12 * * *'
         env:
           # 取得元（未設定なら config/site.json の source）。Settings > Secrets and variables > Actions で設定
           PLLAB_SOURCE: ${{ vars.PLLAB_SOURCE }}
@@ -63,6 +67,7 @@ jobs:
 
       - name: 選手の年度別成績の取得（Wikipedia の選手記事）
         id: pstats
+        if: github.event.schedule != '10 12 * * *'
         env:
           PLLAB_UA_CONTACT: ${{ vars.PLLAB_UA_CONTACT }}
         run: |
@@ -72,6 +77,7 @@ jobs:
 
       - name: 移籍・契約情報の取得（Wikipedia）
         id: moves
+        if: github.event.schedule != '10 12 * * *'
         env:
           # 任意: Wikimedia の User-Agent 方針に沿った連絡先（URL やメールアドレス）。Repository variables で設定
           PLLAB_UA_CONTACT: ${{ vars.PLLAB_UA_CONTACT }}
@@ -81,6 +87,7 @@ jobs:
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
       - name: 関連商品の取得（楽天市場。失敗してもサイトの他の部分には影響しない）
+        if: github.event.schedule != '10 12 * * *'
         env:
           # Settings > Secrets and variables > Actions の Secrets に保存した楽天ウェブサービスのアプリID・アクセスキー
           RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
@@ -110,7 +117,7 @@ jobs:
           exit 1
 
       - name: 更新失敗を通知
-        if: steps.update.outputs.code != '0' || steps.moves.outputs.code != '0' || steps.pstats.outputs.code != '0'
+        if: github.event.schedule != '10 12 * * *' && (steps.update.outputs.code != '0' || steps.moves.outputs.code != '0' || steps.pstats.outputs.code != '0')
         run: |
           echo "::error::データの取得・検証に失敗しました。前回の正常データを表示中です。_pllab/data/store/status.json・moves-status.json と _pllab/data/logs/update-log.jsonl を確認してください。"
           cat data/store/status.json
