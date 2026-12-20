@@ -1,15 +1,42 @@
 {
- "hash": "b92eb77c58259ace19913586aac8e4bd0ad1aa016c82ae3da4f7818ffaba51d3",
- "saved_at": "2026-12-20T00:18:27.361Z",
+ "hash": "3a88956eedc54030a298e88641ffc05812fc66801853176f6af93ce8365ae4cd",
+ "saved_at": "2026-12-20T14:13:00.946Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112218657,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112218657",
-   "count": 299
+   "revid": 112227520,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112227520",
+   "count": 300
   }
  ],
  "events": [
+  {
+   "date": "2026-12-20",
+   "text": "東京ヤクルトスワローズから戦力外通告を受けていた茂木栄五郎、読売ジャイアンツから戦力外通告を受けていた喜多隆介が、それぞれ今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "G",
+    "S"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/20/articles/20261220s00001173106000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-20"
+    },
+    {
+     "url": "https://www.daily.co.jp/baseball/2026/12/20/0021157070.shtml",
+     "site": "デイリースポーツ",
+     "date": "2026-12-20"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-19",
    "text": "東京ヤクルトスワローズから戦力外通告を受けていた田口麗斗が、テキサス・レンジャーズとマイナー契約を締結。",

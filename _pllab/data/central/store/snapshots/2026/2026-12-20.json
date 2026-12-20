@@ -1,6 +1,6 @@
 {
- "hash": "020c1ed76110e12a4d232d800636731faa4da4d23934d278bffa3aa5d93e80eb",
- "saved_at": "2026-12-20T00:17:58.674Z",
+ "hash": "b17192e59a0fe0a0aacfc08b8c85a68509eb5ad4f38cc8b299235fab14fb7fc8",
+ "saved_at": "2026-12-20T14:12:22.364Z",
  "season": 2026,
  "data": {
   "meta": {
@@ -13,7 +13,7 @@
    "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
    "stats_level": "none",
    "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-20 取得、支配下・育成を含む）です。",
-   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112218675）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112182064）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112218657）"
+   "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112224676）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112182064）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112227520）"
   },
   "titles": [
    {
@@ -1275,6 +1275,21 @@
     "from_date": null,
     "to_date": null,
     "wiki_title": "河野優作",
+    "roster_type": "育成"
+   },
+   {
+    "player_id": "wcb09c3d580",
+    "team_id": "G",
+    "name": "松浦慶斗",
+    "name_kana": null,
+    "number": "050",
+    "position": "投手",
+    "throws": null,
+    "bats": null,
+    "birth_date": null,
+    "from_date": null,
+    "to_date": null,
+    "wiki_title": "松浦慶斗",
     "roster_type": "育成"
    },
    {

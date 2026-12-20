@@ -1,6 +1,6 @@
 {
- "hash": "8f36665ac98312fdfd79c914b9ca3f4bf64b94215fdd301d936fdba06ce14430",
- "saved_at": "2026-12-20T00:17:59.331Z",
+ "hash": "b67cc86ce92d57f732a26bc3d2da215bc1e62c80cb4b690b2d6c83aab9b15821",
+ "saved_at": "2026-12-20T14:12:22.966Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -3898,7 +3898,7 @@
    "salaryV": 3
   },
   "ライデル・マルティネス": {
-   "revid": 111975887,
+   "revid": 112221122,
    "title": "ライデル・マルティネス",
    "updatedThrough": 2026,
    "batting": null,
@@ -9411,6 +9411,81 @@
    "pitching": null,
    "salary": null,
    "salaryHistory": {},
+   "salaryV": 3
+  },
+  "松浦慶斗": {
+   "revid": 112224637,
+   "title": "松浦慶斗",
+   "updatedThrough": 2026,
+   "batting": null,
+   "pitching": [
+    {
+     "year": 2022,
+     "team": "日本ハム",
+     "team_id": null,
+     "G": 1,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 6,
+     "outs": 3,
+     "H": 2,
+     "HR": 0,
+     "BB": 1,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "WP": 0,
+     "BK": 0,
+     "R": 2,
+     "ER": 2,
+     "valid": true
+    },
+    {
+     "year": 2024,
+     "team": "日本ハム",
+     "team_id": null,
+     "G": 5,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 1,
+     "BF": 22,
+     "outs": 12,
+     "H": 4,
+     "HR": 0,
+     "BB": 6,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 5,
+     "WP": 0,
+     "BK": 0,
+     "R": 3,
+     "ER": 1,
+     "valid": true
+    }
+   ],
+   "salary": {
+    "text": "600万円",
+    "yen": 6000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "600万円",
+     "yen": 6000000
+    }
+   },
    "salaryV": 3
   },
   "花田侑樹": {
@@ -15838,7 +15913,7 @@
    "salaryV": 3
   },
   "中川圭太": {
-   "revid": 112116025,
+   "revid": 112228168,
    "title": "中川圭太",
    "updatedThrough": 2026,
    "batting": [
@@ -21897,7 +21972,7 @@
    "salaryV": 3
   },
   "小金井凌生": {
-   "revid": 112196950,
+   "revid": 112218728,
    "title": "小金井凌生",
    "updatedThrough": null,
    "batting": null,
@@ -22738,7 +22813,7 @@
    "salaryV": 3
   },
   "片山皓心": {
-   "revid": 111931802,
+   "revid": 112219704,
    "title": "片山皓心",
    "updatedThrough": 2026,
    "batting": null,
@@ -24583,7 +24658,7 @@
    "salaryV": 3
   },
   "神里陸": {
-   "revid": 112040824,
+   "revid": 112218763,
    "title": "神里陸",
    "updatedThrough": null,
    "batting": null,
@@ -25754,7 +25829,7 @@
    "salaryV": 3
   },
   "小田康一郎": {
-   "revid": 111902080,
+   "revid": 112219464,
    "title": "小田康一郎",
    "updatedThrough": 2026,
    "batting": [
@@ -25996,7 +26071,7 @@
    "salaryV": 3
   },
   "京田陽太": {
-   "revid": 111908843,
+   "revid": 112219025,
    "title": "京田陽太",
    "updatedThrough": 2026,
    "batting": [
@@ -52805,7 +52880,7 @@
    "salaryV": 3
   },
   "藤嶋健人": {
-   "revid": 111154218,
+   "revid": 112227499,
    "title": "藤嶋健人",
    "updatedThrough": 2025,
    "batting": null,
