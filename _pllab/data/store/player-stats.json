@@ -1,6 +1,6 @@
 {
- "hash": "120f3fc564e03790a9fbfcaaf1283ccf77888401f842b9915b332b07a84c0537",
- "saved_at": "2026-12-20T00:13:11.744Z",
+ "hash": "d32d27ac31346c644c821ca9fb9ec154e18753d226d00eb029f4de6087ccd6fb",
+ "saved_at": "2026-12-20T13:57:56.916Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -32407,7 +32407,7 @@
    "salaryV": 3
   },
   "ジョーイ・ルケーシー": {
-   "revid": 110920048,
+   "revid": 112224739,
    "title": "ジョーイ・ルケーシー",
    "updatedThrough": 2026,
    "batting": [
@@ -45214,9 +45214,9 @@
    "salaryV": 3
   },
   "野口智哉": {
-   "revid": 111880673,
+   "revid": 112222942,
    "title": "野口智哉",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2022,
@@ -45316,6 +45316,31 @@
      "HBP": 3,
      "SO": 16,
      "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 83,
+     "PA": 166,
+     "AB": 148,
+     "R": 14,
+     "H": 33,
+     "D": 6,
+     "T": 0,
+     "HR": 4,
+     "TB": 51,
+     "RBI": 21,
+     "SB": 2,
+     "CS": 1,
+     "SH": 5,
+     "SF": 1,
+     "BB": 11,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 50,
+     "GDP": 2,
      "valid": true
     }
    ],
@@ -49074,7 +49099,7 @@
    "salaryV": 3
   },
   "菅原大奨": {
-   "revid": 112135701,
+   "revid": 112221769,
    "title": "菅原大奨",
    "updatedThrough": null,
    "batting": null,
@@ -55862,7 +55887,7 @@
    "salaryV": 3
   },
   "近藤健介": {
-   "revid": 112017304,
+   "revid": 112219366,
    "title": "近藤健介",
    "updatedThrough": 2026,
    "batting": [
@@ -57818,6 +57843,16 @@
    },
    "salaryV": 3
   },
+  "鶴川内陽": {
+   "revid": 112226808,
+   "title": "鶴川内陽",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
+   "salaryV": 3
+  },
   "長水啓眞": {
    "revid": 108000314,
    "title": "長水啓眞",
@@ -57856,6 +57891,16 @@
      "yen": 3600000
     }
    },
+   "salaryV": 3
+  },
+  "松林幸紀": {
+   "revid": 112226985,
+   "title": "松林幸紀",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": null,
+   "salaryHistory": {},
    "salaryV": 3
   },
   "安德駿": {
