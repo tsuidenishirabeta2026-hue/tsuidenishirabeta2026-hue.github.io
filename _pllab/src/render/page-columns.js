@@ -7,8 +7,10 @@ import { page, teamChip, playerLink } from './layout.js';
 import { noteBlock } from './notes.js';
 import { LEAGUE } from '../league.js';
 import { affiliateBlock, columnProducts } from './affiliate.js';
+import { todayJst } from '../today.js';
 
-export async function loadColumns(dir) {
+// date が今日（日本時間）より後のコラムは、その日が来るまで出さない（予約投稿の note と公開日をそろえる）
+export async function loadColumns(dir, today = todayJst()) {
   let files = [];
   try {
     files = (await readdir(dir)).filter((f) => f.endsWith('.md')).sort();
@@ -22,6 +24,7 @@ export async function loadColumns(dir) {
     if (!/^[a-z0-9-]+$/.test(meta.slug || '')) throw new Error(`コラム ${f}: slug は半角英小文字・数字・ハイフンで指定してください`);
     if (!meta.title || !/^\d{4}-\d{2}-\d{2}$/.test(meta.date || '')) throw new Error(`コラム ${f}: title と date（YYYY-MM-DD）は必須です`);
     if (meta.draft === 'true') continue;
+    if (meta.date > today) continue;
     const text = body.replace(/^#\s+.*\n+/, ''); // 本文先頭の見出しはページの h1 と重複するため除く
     out.push({
       slug: meta.slug,

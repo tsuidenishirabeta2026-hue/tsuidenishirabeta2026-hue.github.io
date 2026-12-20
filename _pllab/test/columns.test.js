@@ -32,3 +32,11 @@ test('コラムの読み込み: 前置き情報の必須項目、下書きは除
   await assert.rejects(loadColumns(dir), /slug/);
   assert.deepEqual(parseFrontMatter('本文だけ').meta, {});
 });
+
+test('コラムの読み込み: 日付が今日より後のものは、その日まで出さない', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'pllab-col-'));
+  await writeFile(join(dir, 'a.md'), '---\nslug: a\ntitle: A\ndate: 2026-12-20\n---\n本文');
+  await writeFile(join(dir, 'b.md'), '---\nslug: b\ntitle: B\ndate: 2026-12-21\n---\n本文');
+  assert.deepEqual((await loadColumns(dir, '2026-12-20')).map((c) => c.slug), ['a']);
+  assert.deepEqual((await loadColumns(dir, '2026-12-21')).map((c) => c.slug), ['b', 'a']);
+});

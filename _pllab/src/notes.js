@@ -2,6 +2,7 @@
 //
 // 列: note_id,status,type,price,title,url,published_at,teams,players,summary
 //   status: published（表示）/ draft（表示しない）
+//   published_at が今日（日本時間）より後の行は、その日が来るまで表示しない
 //   type:   free / paid
 //   teams:  球団ID（パ: F/E/L/M/B/H、セ: G/T/DB/C/S/D）を / 区切り（空欄=全体向け）
 //   players: 選手ID を / 区切り
@@ -9,8 +10,9 @@ import { readFile } from 'node:fs/promises';
 import { parseCsv } from './csv.js';
 import { LEAGUE_TEAMS } from './schema.js';
 import { LEAGUE } from './league.js';
+import { todayJst } from './today.js';
 
-export async function loadNotes(file) {
+export async function loadNotes(file, today = todayJst()) {
   let text;
   try {
     text = await readFile(file, 'utf8');
@@ -24,6 +26,7 @@ export async function loadNotes(file) {
   for (const r of records) {
     const w = `notes.csv ${r.__line}行目`;
     if (r.status !== 'published') continue;
+    if (r.published_at && r.published_at > today) continue;
     const teams = (r.teams || '').split('/').map((s) => s.trim()).filter(Boolean);
     const players = (r.players || '').split('/').map((s) => s.trim()).filter(Boolean);
     const errs = [];
