@@ -7,10 +7,10 @@ import { page, teamChip, playerLink } from './layout.js';
 import { noteBlock } from './notes.js';
 import { LEAGUE } from '../league.js';
 import { affiliateBlock, columnProducts } from './affiliate.js';
-import { todayJst } from '../today.js';
+import { publishedThroughJst } from '../today.js';
 
-// date が今日（日本時間）より後のコラムは、その日が来るまで出さない（予約投稿の note と公開日をそろえる）
-export async function loadColumns(dir, today = todayJst()) {
+// date の日の 21:00（日本時間）より前は、そのコラムを出さない（21:00 に予約投稿する note と公開をそろえる）
+export async function loadColumns(dir, today = publishedThroughJst()) {
   let files = [];
   try {
     files = (await readdir(dir)).filter((f) => f.endsWith('.md')).sort();

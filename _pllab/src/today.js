@@ -10,6 +10,12 @@ export function todayJst(now = Date.now()) {
   return new Date(now + 9 * 3600 * 1000).toISOString().slice(0, 10);
 }
 
+// コラム・note 記事を出してよい最後の日付。その日の 21:00（日本時間、note の予約投稿の時刻）を過ぎたら、その日の分を出す。
+export const PUBLISH_HOUR_JST = 21;
+export function publishedThroughJst(now = Date.now()) {
+  return todayJst(now - PUBLISH_HOUR_JST * 3600 * 1000);
+}
+
 export async function loadTodayPicks(file) {
   try {
     const { records } = parseCsv(await readFile(file, 'utf8'));
