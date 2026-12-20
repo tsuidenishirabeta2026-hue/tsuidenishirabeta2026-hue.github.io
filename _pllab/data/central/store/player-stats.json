@@ -1,6 +1,6 @@
 {
- "hash": "8a760ad2e737ce1ddd6452633548ab1e2c39d21da3c99dbb310788a1730e91e6",
- "saved_at": "2026-12-19T12:47:07.415Z",
+ "hash": "8f36665ac98312fdfd79c914b9ca3f4bf64b94215fdd301d936fdba06ce14430",
+ "saved_at": "2026-12-20T00:17:59.331Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -1476,7 +1476,7 @@
    "salaryV": 3
   },
   "山城京平": {
-   "revid": 111985293,
+   "revid": 112214672,
    "title": "山城京平",
    "updatedThrough": 2026,
    "batting": null,
@@ -9381,16 +9381,6 @@
      "yen": 3700000
     }
    },
-   "salaryV": 3
-  },
-  "森本哲星": {
-   "revid": 112198445,
-   "title": "森本哲星",
-   "updatedThrough": null,
-   "batting": null,
-   "pitching": null,
-   "salary": null,
-   "salaryHistory": {},
    "salaryV": 3
   },
   "黃錦豪": {
@@ -17553,7 +17543,7 @@
    "salaryV": 3
   },
   "榊原七斗": {
-   "revid": 112131016,
+   "revid": 112213624,
    "title": "榊原七斗",
    "updatedThrough": null,
    "batting": null,
@@ -19200,7 +19190,7 @@
    "salaryV": 3
   },
   "椎葉剛": {
-   "revid": 112184861,
+   "revid": 112213621,
    "title": "椎葉剛",
    "updatedThrough": 2026,
    "batting": null,
@@ -29581,7 +29571,7 @@
    "salaryV": 3
   },
   "清水麻成": {
-   "revid": 111915795,
+   "revid": 112215130,
    "title": "清水麻成",
    "updatedThrough": null,
    "batting": null,
@@ -29601,7 +29591,7 @@
    "salaryV": 3
   },
   "金渕光希": {
-   "revid": 112121429,
+   "revid": 112214032,
    "title": "金渕光希",
    "updatedThrough": null,
    "batting": null,
@@ -38753,26 +38743,6 @@
   "モイセス・ラミレス (野球)": {
    "revid": 112151190,
    "title": "モイセス・ラミレス (野球)",
-   "updatedThrough": null,
-   "batting": null,
-   "pitching": null,
-   "salary": {
-    "text": "300万円",
-    "yen": 3000000,
-    "year": 2025,
-    "note": ""
-   },
-   "salaryHistory": {
-    "2025": {
-     "text": "300万円",
-     "yen": 3000000
-    }
-   },
-   "salaryV": 3
-  },
-  "ネルソン・ロベルト": {
-   "revid": 111762813,
-   "title": "ネルソン・ロベルト",
    "updatedThrough": null,
    "batting": null,
    "pitching": null,
@@ -48655,7 +48625,7 @@
    "salaryV": 3
   },
   "髙橋翔聖": {
-   "revid": 110564304,
+   "revid": 112214073,
    "title": "髙橋翔聖",
    "updatedThrough": null,
    "batting": null,
@@ -53505,7 +53475,7 @@
    "salaryV": 3
   },
   "佐藤一磨": {
-   "revid": 112122825,
+   "revid": 112215858,
    "title": "佐藤一磨",
    "updatedThrough": 2025,
    "batting": null,
@@ -58813,7 +58783,7 @@
    "salaryV": 3
   },
   "内藤崚": {
-   "revid": 112160086,
+   "revid": 112214122,
    "title": "内藤崚",
    "updatedThrough": null,
    "batting": null,
@@ -58924,7 +58894,7 @@
    "salaryV": 3
   },
   "石川大峨": {
-   "revid": 112062382,
+   "revid": 112213645,
    "title": "石川大峨",
    "updatedThrough": null,
    "batting": null,
@@ -59015,7 +58985,7 @@
    "salaryV": 3
   },
   "中西佳虎": {
-   "revid": 112197063,
+   "revid": 112214140,
    "title": "中西佳虎",
    "updatedThrough": null,
    "batting": null,

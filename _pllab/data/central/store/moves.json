@@ -1,12 +1,12 @@
 {
- "hash": "00ea63d00e8eeb1d01c10c8397e1823acfac7f5d775209b7af681787597b27f0",
- "saved_at": "2026-12-19T12:48:00.977Z",
+ "hash": "b92eb77c58259ace19913586aac8e4bd0ad1aa016c82ae3da4f7818ffaba51d3",
+ "saved_at": "2026-12-20T00:18:27.361Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112210735,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112210735",
-   "count": 298
+   "revid": 112218657,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112218657",
+   "count": 299
   }
  ],
  "events": [
@@ -65,6 +65,27 @@
   },
   {
    "date": "2026-12-18",
+   "text": "横浜DeNAベイスターズは、廣畑敦也の入団会見を行い、背番号が67に決まったと発表。",
+   "details": [],
+   "teams": [
+    "DB"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://full-count.jp/2026/12/18/post2061282/",
+     "site": "Full-Count",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-18",
    "text": "福岡ソフトバンクホークスは、巨人を自由契約となっていたフォレスト・ウィットリーの獲得を発表。背番号は32。",
    "details": [],
    "teams": [
@@ -79,6 +100,27 @@
     {
      "url": "https://www.sponichi.co.jp/baseball/news/2026/12/18/articles/20261218s00001173181000c.html",
      "site": "スポーツニッポン",
+     "date": "2026-12-18"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "広島東洋カープは、巨人を今季限りで引退した森本哲星と打撃投手として契約したことを発表。",
+   "details": [],
+   "teams": [
+    "G",
+    "C"
+   ],
+   "categories": [
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261218-OHT1T51145.html?page=1",
+     "site": "スポーツ報知",
      "date": "2026-12-18"
     }
    ],
@@ -106,27 +148,6 @@
     {
      "url": "https://hayateventures.jp/2026/12/18/2399/",
      "site": "ハヤテベンチャーズ静岡",
-     "date": "2026-12-18"
-    }
-   ],
-   "origin": "wikipedia",
-   "article": "2026年の日本プロ野球"
-  },
-  {
-   "date": "2026-12-18",
-   "text": "横浜DeNAベイスターズは、廣畑敦也の入団会見を行い、背番号が67に決まったと発表。",
-   "details": [],
-   "teams": [
-    "DB"
-   ],
-   "categories": [
-    "獲得・入団・契約",
-    "背番号"
-   ],
-   "sources": [
-    {
-     "url": "https://full-count.jp/2026/12/18/post2061282/",
-     "site": "Full-Count",
      "date": "2026-12-18"
     }
    ],
