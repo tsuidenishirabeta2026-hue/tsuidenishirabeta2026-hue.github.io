@@ -1,6 +1,6 @@
 {
- "hash": "b67cc86ce92d57f732a26bc3d2da215bc1e62c80cb4b690b2d6c83aab9b15821",
- "saved_at": "2026-12-20T14:12:22.966Z",
+ "hash": "a67d68b2bc72646116ec116b830422975954855fdc9f86c05fb8647cde7109c9",
+ "saved_at": "2026-12-21T00:51:06.860Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -45641,7 +45641,7 @@
    "salaryV": 3
   },
   "宮本丈": {
-   "revid": 111336386,
+   "revid": 112230915,
    "title": "宮本丈",
    "updatedThrough": 2026,
    "batting": [
@@ -45873,15 +45873,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "2300万円",
-    "yen": 23000000,
-    "year": 2025,
+    "text": "3000万円",
+    "yen": 30000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2025": {
      "text": "2300万円",
      "yen": 23000000
+    },
+    "2027": {
+     "text": "3000万円",
+     "yen": 30000000
     }
    },
    "salaryV": 3

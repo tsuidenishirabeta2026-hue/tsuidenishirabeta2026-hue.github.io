@@ -1,14 +1,14 @@
 {
- "last_attempt_at": "2026-12-20T14:17:38.351Z",
- "last_success_at": "2026-12-20T14:17:38.351Z",
- "last_result": "unchanged",
+ "last_attempt_at": "2026-12-21T00:51:06.287Z",
+ "last_success_at": "2026-12-21T00:51:06.287Z",
+ "last_result": "updated",
  "last_error": null,
  "last_error_details": [],
  "warnings": [],
- "data_hash": "b17192e59a0fe0a0aacfc08b8c85a68509eb5ad4f38cc8b299235fab14fb7fc8",
+ "data_hash": "7da0d0677a020c74e7774fdfa1ddc94fa90635eb4c5e069042977b8d2fa8afe6",
  "consecutive_failures": 0,
  "season": 2026,
- "as_of_date": "2026-12-20",
+ "as_of_date": "2026-12-21",
  "phase": "offseason",
  "demo": false
 }
