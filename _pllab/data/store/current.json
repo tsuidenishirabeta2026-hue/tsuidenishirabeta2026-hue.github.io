@@ -1,6 +1,6 @@
 {
- "hash": "734e970e993a06bee1cd0655826ac6d9ae5ff1f0092363b7af0a6889e04479d2",
- "saved_at": "2026-12-21T00:49:13.699Z",
+ "hash": "2a3ee66d3133c956506ae3329ea2121a00c855747149381dd1b02a0a1a244337",
+ "saved_at": "2026-12-22T02:55:49.344Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-21",
+     "as_of_date": "2026-12-22",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-21 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112170046）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112170037）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112196999）、2026年の日本プロ野球（版 112231604）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-22 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112244008）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112170037）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112236422）、2026年の日本プロ野球（版 112242651）"
     },
     "titles": [
      {
@@ -2380,6 +2380,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "we40a1e622d",
+      "team_id": "E",
+      "name": "テレーズ",
+      "name_kana": null,
+      "number": "15",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ロウディ・テレス",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w6c5b86fe81",
       "team_id": "E",
       "name": "黒川史陽",
@@ -2527,6 +2542,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "陽柏翔",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w4fd90b993b",
+      "team_id": "E",
+      "name": "ソト",
+      "name_kana": null,
+      "number": "99",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ネフタリ・ソト",
       "roster_type": "支配下"
      },
      {
@@ -8755,21 +8785,6 @@
       "roster_type": "育成"
      },
      {
-      "player_id": "w0be9a141af",
-      "team_id": "H",
-      "name": "アルモンテ",
-      "name_kana": null,
-      "number": "175",
-      "position": "内野手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "デービッド・アルモンテ",
-      "roster_type": "育成"
-     },
-     {
       "player_id": "w10200ac241",
       "team_id": "H",
       "name": "大泉周也",
@@ -8887,21 +8902,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "エミール・セラーノ・プレンサ",
-      "roster_type": "育成"
-     },
-     {
-      "player_id": "wedc3eae8c2",
-      "team_id": "H",
-      "name": "オスーナ",
-      "name_kana": null,
-      "number": "173",
-      "position": "外野手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "ホセ・オスーナ (2007年生の外野手)",
       "roster_type": "育成"
      }
     ],
