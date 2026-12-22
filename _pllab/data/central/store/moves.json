@@ -1,15 +1,40 @@
 {
- "hash": "a2e45a73dcf763c0828c03f8361265f1b08b1030aa53f416ff161a0f96f1c1d1",
- "saved_at": "2026-12-21T00:52:00.643Z",
+ "hash": "7a23e6e94eefbd6d816fd779a25a15def7b2131a29ad2f47c0a18a5198c6b786",
+ "saved_at": "2026-12-22T02:57:28.713Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112231604,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112231604",
-   "count": 300
+   "revid": 112242651,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112242651",
+   "count": 301
   }
  ],
  "events": [
+  {
+   "date": "2026-12-21",
+   "text": "読売ジャイアンツは、井上温大の背番号を97→26に変更することと、育成再契約した萩尾匡也の背番号が12→007となることを発表。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261221-OHT1T51213.html?page=1",
+     "site": "スポーツ報知",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://hochi.news/articles/20261221-OHT1T51267.html?page=1",
+     "site": "スポーツ報知",
+     "date": "2026-12-22"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-20",
    "text": "東京ヤクルトスワローズから戦力外通告を受けていた茂木栄五郎、読売ジャイアンツから戦力外通告を受けていた喜多隆介が、それぞれ今季限りでの現役引退を表明。",
