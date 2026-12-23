@@ -1,6 +1,6 @@
 {
- "hash": "b9a32a08445d84aa2b3057091d47dea9a51db2a441116289e7404f76c0e47817",
- "saved_at": "2026-12-22T02:56:58.750Z",
+ "hash": "d5a6acb233c248b9f48c4eefd711681a23be254ceb81d687d8e3c4082fd57567",
+ "saved_at": "2026-12-23T01:52:52.800Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-22",
+     "as_of_date": "2026-12-23",
      "phase": "offseason",
      "champion_team_id": "T",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-22 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112224676）、Template:阪神タイガースの選手・スタッフ（版 112145278）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112239062）、Template:中日ドラゴンズの選手・スタッフ（版 112117178）、2026年の日本プロ野球（版 112242651）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-23 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112247587）、Template:阪神タイガースの選手・スタッフ（版 112246156）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112239062）、Template:中日ドラゴンズの選手・スタッフ（版 112250653）、2026年の日本プロ野球（版 112247535）"
     },
     "titles": [
      {
@@ -776,6 +776,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "wb1a4073c95",
+      "team_id": "G",
+      "name": "織田翔希",
+      "name_kana": null,
+      "number": "55",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "織田翔希",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w54136db4c1",
       "team_id": "G",
       "name": "宮原駿介",
@@ -908,21 +923,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "ライデル・マルティネス",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "w6dded51139",
-      "team_id": "G",
-      "name": "井上温大",
-      "name_kana": null,
-      "number": "97",
-      "position": "投手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "井上温大",
       "roster_type": "支配下"
      },
      {
@@ -6938,6 +6938,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "松山晋也",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w6572ae5275",
+      "team_id": "D",
+      "name": "マラー",
+      "name_kana": null,
+      "number": "93",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "カイル・マラー",
       "roster_type": "支配下"
      },
      {
