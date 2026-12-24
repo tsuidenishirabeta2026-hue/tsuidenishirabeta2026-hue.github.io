@@ -1,15 +1,46 @@
 {
- "hash": "424a9375d3f090439d635def5f563544f8803e0af4fa93cd005fd5056af7df14",
- "saved_at": "2026-12-23T01:51:25.738Z",
+ "hash": "2157e8604d31c966ac010823f82d0cbc5de192df9c6a7ba05c213fe59a3e9f5b",
+ "saved_at": "2026-12-24T02:01:07.518Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112247535,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112247535",
-   "count": 307
+   "revid": 112256535,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112256535",
+   "count": 308
   }
  ],
  "events": [
+  {
+   "date": "2026-12-23",
+   "text": "千葉ロッテマリーンズは、未定だった以下の4選手の背番号、及び背番号変更を以下の通り発表。",
+   "details": [
+    "小園海斗：3",
+    "クリス・パダック：20",
+    "橋本星哉：43",
+    "小園健太：125",
+    "佐藤都志也：32→22"
+   ],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/23/articles/20261223s00001173091000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-23"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/23/articles/20261223s00001173146000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-23"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-22",
    "text": "東北楽天ゴールデンイーグルスは、ロウディー・テジェスの登録名をラウディ・テレーズに、劉致榮の登録名の読み方をリュウ・ジーロンからリュウ・ツーロンに変更することを発表。併せて、2選手の背番号及び背番号変更を以下の通り発表。",

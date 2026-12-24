@@ -1,6 +1,6 @@
 {
- "hash": "a0dd9c20e5b737e49de89a1bfcf746237292fabf567ce94199e5875dfdb0090c",
- "saved_at": "2026-12-23T01:50:51.103Z",
+ "hash": "512d227527d6e89d2e0fb10222b4a83b8ff97d27806862402abe1e95b0eb6ff0",
+ "saved_at": "2026-12-24T02:00:25.455Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-23",
+     "as_of_date": "2026-12-24",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-23 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112244008）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112246515）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112236422）、2026年の日本プロ野球（版 112247535）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-24 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112244008）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112256715）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112236422）、2026年の日本プロ野球（版 112256535）"
     },
     "titles": [
      {
@@ -4585,6 +4585,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w9ab712b5b3",
+      "team_id": "M",
+      "name": "パダック",
+      "name_kana": null,
+      "number": "20",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "クリス・パダック",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "wf760384aa6",
       "team_id": "M",
       "name": "石川柊太",
@@ -5020,6 +5035,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w5d929ddb97",
+      "team_id": "M",
+      "name": "佐藤都志也",
+      "name_kana": null,
+      "number": "22",
+      "position": "捕手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "佐藤都志也",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w020836cfb9",
       "team_id": "M",
       "name": "田村龍弘",
@@ -5032,21 +5062,6 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "田村龍弘",
-      "roster_type": "支配下"
-     },
-     {
-      "player_id": "w5d929ddb97",
-      "team_id": "M",
-      "name": "佐藤都志也",
-      "name_kana": null,
-      "number": "32",
-      "position": "捕手",
-      "throws": null,
-      "bats": null,
-      "birth_date": null,
-      "from_date": null,
-      "to_date": null,
-      "wiki_title": "佐藤都志也",
       "roster_type": "支配下"
      },
      {
@@ -5122,6 +5137,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "池田来翔",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "wf9cc61e5c6",
+      "team_id": "M",
+      "name": "小園海斗",
+      "name_kana": null,
+      "number": "3",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "小園海斗",
       "roster_type": "支配下"
      },
      {
@@ -5467,6 +5497,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "中村亮太 (野球)",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "wefd1888bb9",
+      "team_id": "M",
+      "name": "小園健太",
+      "name_kana": null,
+      "number": "125",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "小園健太",
       "roster_type": "育成"
      },
      {
