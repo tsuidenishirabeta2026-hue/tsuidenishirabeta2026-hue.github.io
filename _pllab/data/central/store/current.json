@@ -1,6 +1,6 @@
 {
- "hash": "d5a6acb233c248b9f48c4eefd711681a23be254ceb81d687d8e3c4082fd57567",
- "saved_at": "2026-12-23T01:52:52.800Z",
+ "hash": "72272c52a08d6fab5ceab43b96402661c1060c70c3eeb08965f8f9589b21b26f",
+ "saved_at": "2026-12-24T02:03:32.022Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-23",
+     "as_of_date": "2026-12-24",
      "phase": "offseason",
      "champion_team_id": "T",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-23 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112247587）、Template:阪神タイガースの選手・スタッフ（版 112246156）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112239062）、Template:中日ドラゴンズの選手・スタッフ（版 112250653）、2026年の日本プロ野球（版 112247535）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-24 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112263312）、Template:阪神タイガースの選手・スタッフ（版 112256373）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112239062）、Template:中日ドラゴンズの選手・スタッフ（版 112250653）、2026年の日本プロ野球（版 112256535）"
     },
     "titles": [
      {
@@ -608,6 +608,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "竹丸和幸",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w6dded51139",
+      "team_id": "G",
+      "name": "井上温大",
+      "name_kana": null,
+      "number": "26",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "井上温大",
       "roster_type": "支配下"
      },
      {
@@ -1571,6 +1586,21 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "wa3c0da58b6",
+      "team_id": "G",
+      "name": "北浦竜次",
+      "name_kana": null,
+      "number": "056",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "北浦竜次",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "w5c13289b5f",
       "team_id": "G",
       "name": "花田侑樹",
@@ -1796,6 +1826,21 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "w8dabd5b2ef",
+      "team_id": "G",
+      "name": "宇都宮葵星",
+      "name_kana": null,
+      "number": "068",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "宇都宮葵星",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "wde7cc3e14f",
       "team_id": "G",
       "name": "松田陸斗",
@@ -1808,6 +1853,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "松田陸斗",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "wd34e9632c6",
+      "team_id": "G",
+      "name": "萩尾匡也",
+      "name_kana": null,
+      "number": "007",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "萩尾匡也",
       "roster_type": "育成"
      },
      {
@@ -1841,6 +1901,21 @@
       "roster_type": "育成"
      },
      {
+      "player_id": "w1b2c1252a1",
+      "team_id": "G",
+      "name": "浅野翔吾",
+      "name_kana": null,
+      "number": "051",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "浅野翔吾",
+      "roster_type": "育成"
+     },
+     {
       "player_id": "w7249240c08",
       "team_id": "G",
       "name": "嶋武仁",
@@ -1868,6 +1943,36 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "鈴木大和",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w046c907942",
+      "team_id": "G",
+      "name": "知念大成",
+      "name_kana": null,
+      "number": "094",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "知念大成",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w18e19c9c66",
+      "team_id": "G",
+      "name": "三塚琉生",
+      "name_kana": null,
+      "number": "096",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "三塚琉生",
       "roster_type": "育成"
      },
      {
@@ -2696,6 +2801,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "w7958ba5ed0",
+      "team_id": "T",
+      "name": "ウォルナー",
+      "name_kana": null,
+      "number": "24",
+      "position": "外野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "マット・ウォルナー",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "we9853d964d",
       "team_id": "T",
       "name": "濱田太貴",
@@ -2933,6 +3053,51 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "荒木誠也 (野球)",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w0208be4d78",
+      "team_id": "T",
+      "name": "パルジーニョ",
+      "name_kana": null,
+      "number": "136",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "エリック・パルジーニョ",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "w76e2a8dc1e",
+      "team_id": "T",
+      "name": "ヒメネス",
+      "name_kana": null,
+      "number": "138",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ジョニー・ヒメネス",
+      "roster_type": "育成"
+     },
+     {
+      "player_id": "wefd6d04e4a",
+      "team_id": "T",
+      "name": "パヤノ",
+      "name_kana": null,
+      "number": "139",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ネルフリ・パヤノ",
       "roster_type": "育成"
      },
      {

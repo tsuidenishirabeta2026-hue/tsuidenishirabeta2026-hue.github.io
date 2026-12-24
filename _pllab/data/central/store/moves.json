@@ -1,15 +1,68 @@
 {
- "hash": "2e29407dbeb8bdae1341bc433d7188b2d89a339c604ebf726a3383a4b6829901",
- "saved_at": "2026-12-23T01:53:21.184Z",
+ "hash": "fd99750d750d1aa38e756cd1a3fd7234abf12bb1a19cd8fb8f645115ed595337",
+ "saved_at": "2026-12-24T02:04:01.515Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112247535,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112247535",
-   "count": 302
+   "revid": 112256535,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112256535",
+   "count": 304
   }
  ],
  "events": [
+  {
+   "date": "2026-12-23",
+   "text": "読売ジャイアンツは、背番号変更を以下の通り発表。便宜上、ここでは既に発表済みの背番号は省略する。",
+   "details": [
+    "井上温大：97→26",
+    "萩尾匡也：12→007",
+    "浅野翔吾：51→051",
+    "北浦竜次：56→056",
+    "宇都宮葵星：68→068",
+    "知念大成：94→094",
+    "三塚琉生：96→096"
+   ],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612230000785.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-23"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "阪神タイガースは、ブラジル出身の投手のエリック・パルジーニョ、いずれもドミニカ共和国出身の投手のジョニー・ヒメネス、ネルフリ・パヤノを育成契約で獲得したことを発表。背番号は以下の通り。",
+   "details": [
+    "パルジーニョ：136",
+    "ヒメネス：138",
+    "パヤノ：139"
+   ],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://news.ntv.co.jp/category/sports/e2c520f79d5d4aa985350493ee9f63ad",
+     "site": "日テレNEWS NNN",
+     "date": "2026-12-23"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-22",
    "text": "読売ジャイアンツは、自由契約としていた宇都宮葵星と育成契約を締結したことを発表。また、織田翔希の入団会見を行い、背番号が55に決まったと発表。",
@@ -39,19 +92,24 @@
   },
   {
    "date": "2026-12-22",
-   "text": "阪神タイガースは、前ミネソタ・ツインズの外野手マット・ウォルナーとの契約締結を発表。",
+   "text": "阪神タイガースは、前ミネソタ・ツインズの外野手マット・ウォルナーとの契約締結を発表。背番号は24。",
    "details": [],
    "teams": [
     "T"
    ],
    "categories": [
-    "その他"
+    "背番号"
    ],
    "sources": [
     {
      "url": "https://hochi.news/articles/20261222-OHT1T51193.html",
      "site": "スポーツ報知",
      "date": "2026-12-22"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612220001806.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-23"
     }
    ],
    "origin": "wikipedia",
