@@ -1,15 +1,88 @@
 {
- "hash": "fd99750d750d1aa38e756cd1a3fd7234abf12bb1a19cd8fb8f645115ed595337",
- "saved_at": "2026-12-24T02:04:01.515Z",
+ "hash": "1f0fd2be6c9097bac8eb1951670def6984e3f4ec3a053487b72276ce8b1a8fdb",
+ "saved_at": "2026-12-25T02:00:01.067Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112256535,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112256535",
-   "count": 304
+   "revid": 112270902,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112270902",
+   "count": 307
   }
  ],
  "events": [
+  {
+   "date": "2026-12-24",
+   "text": "読売ジャイアンツは、コロラド・ロッキーズからFAとなっていた菅野智之の入団を発表。3年ぶりの古巣復帰となる。背番号は18。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://hochi.news/articles/20261224-OHT1T51000.html",
+     "site": "スポーツ報知",
+     "date": "2026-12-24"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "阪神タイガースは、ブラッドリー・ブレイロックの背番号が43に決まったと発表。また、前シアトル・マリナーズの内野手のパトリック・ウィズダムとの契約締結を発表。背番号は26。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/24/articles/20261224s00001173012000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/24/articles/20261224s00001173166000c.html",
+     "site": "スポニチ Sponichi Annex",
+     "date": "2026-12-24"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "阪神タイガースから戦力外通告を受けていた豊田寛、読売ジャイアンツから戦力外通告を受けていた岡田悠希が、それぞれ今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "G",
+    "T"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612240001243.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-24"
+    },
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612240001359.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-24"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-23",
    "text": "読売ジャイアンツは、背番号変更を以下の通り発表。便宜上、ここでは既に発表済みの背番号は省略する。",
@@ -1166,7 +1239,7 @@
     "森煌誠：60",
     "車谷仁：121",
     "田代旭：127",
-    "皆吉&#xfa45;翔：129"
+    "皆吉海翔：129"
    ],
    "teams": [
     "C"

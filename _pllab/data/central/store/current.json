@@ -1,6 +1,6 @@
 {
- "hash": "72272c52a08d6fab5ceab43b96402661c1060c70c3eeb08965f8f9589b21b26f",
- "saved_at": "2026-12-24T02:03:32.022Z",
+ "hash": "7687edddfbf8f886b5948182cd827db9ab9215fd83f06d4ba7154676c48636c3",
+ "saved_at": "2026-12-25T01:59:08.098Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-24",
+     "as_of_date": "2026-12-25",
      "phase": "offseason",
      "champion_team_id": "T",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-24 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112263312）、Template:阪神タイガースの選手・スタッフ（版 112256373）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112239062）、Template:中日ドラゴンズの選手・スタッフ（版 112250653）、2026年の日本プロ野球（版 112256535）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-25 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のセントラル・リーグ順位表（版 111317028）、Template:読売ジャイアンツの選手・スタッフ（版 112267575）、Template:阪神タイガースの選手・スタッフ（版 112270025）、Template:横浜DeNAベイスターズの選手・スタッフ（版 112172738）、Template:広島東洋カープの選手・スタッフ（版 112213929）、Template:東京ヤクルトスワローズの選手・スタッフ（版 112239062）、Template:中日ドラゴンズの選手・スタッフ（版 112250653）、2026年の日本プロ野球（版 112270902）"
     },
     "titles": [
      {
@@ -563,6 +563,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "西舘勇陽",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w6423f498ee",
+      "team_id": "G",
+      "name": "菅野智之",
+      "name_kana": null,
+      "number": "18",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "菅野智之",
       "roster_type": "支配下"
      },
      {
@@ -2201,6 +2216,21 @@
       "roster_type": "支配下"
      },
      {
+      "player_id": "wb4282cd612",
+      "team_id": "T",
+      "name": "ブレイロック",
+      "name_kana": null,
+      "number": "43",
+      "position": "投手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "ブラッドリー・ブレイロック",
+      "roster_type": "支配下"
+     },
+     {
       "player_id": "w42cea9213a",
       "team_id": "T",
       "name": "早瀬朔",
@@ -2648,6 +2678,21 @@
       "from_date": null,
       "to_date": null,
       "wiki_title": "谷端将伍",
+      "roster_type": "支配下"
+     },
+     {
+      "player_id": "w99b80747db",
+      "team_id": "T",
+      "name": "ウィズダム",
+      "name_kana": null,
+      "number": "26",
+      "position": "内野手",
+      "throws": null,
+      "bats": null,
+      "birth_date": null,
+      "from_date": null,
+      "to_date": null,
+      "wiki_title": "パトリック・ウィズダム",
       "roster_type": "支配下"
      },
      {
