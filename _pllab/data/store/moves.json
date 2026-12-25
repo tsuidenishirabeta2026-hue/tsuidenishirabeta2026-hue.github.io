@@ -1,15 +1,38 @@
 {
- "hash": "2157e8604d31c966ac010823f82d0cbc5de192df9c6a7ba05c213fe59a3e9f5b",
- "saved_at": "2026-12-24T02:01:07.518Z",
+ "hash": "a5ae950a8548e010eca28dd0a1dc17a75dc8eef250973e43e2f6c93f07af115d",
+ "saved_at": "2026-12-25T01:59:07.548Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112256535,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112256535",
-   "count": 308
+   "revid": 112270902,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112270902",
+   "count": 310
   }
  ],
  "events": [
+  {
+   "date": "2026-12-24",
+   "text": "千葉ロッテマリーンズは、背番号変更を以下の通り発表。",
+   "details": [
+    "早坂響：59→121",
+    "森遼大朗：92→122"
+   ],
+   "teams": [
+    "M"
+   ],
+   "categories": [
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://news.ntv.co.jp/category/sports/eb08713f70724962ac23166711344c8a",
+     "site": "日テレNEWS NNN",
+     "date": "2026-12-24"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-23",
    "text": "千葉ロッテマリーンズは、未定だった以下の4選手の背番号、及び背番号変更を以下の通り発表。",
@@ -36,6 +59,27 @@
      "url": "https://www.sponichi.co.jp/baseball/news/2026/12/23/articles/20261223s00001173146000c.html",
      "site": "スポニチアネックス",
      "date": "2026-12-23"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "福岡ソフトバンクホークスは、今季限りで現役引退した中村晃が、来季よりスキルコーチに就任することを発表。",
+   "details": [],
+   "teams": [
+    "H"
+   ],
+   "categories": [
+    "現役引退",
+    "首脳陣"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/24/articles/20261223s00001173359000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-24"
     }
    ],
    "origin": "wikipedia",
@@ -246,7 +290,7 @@
   },
   {
    "date": "2026-12-15",
-   "text": "NPBは、いずれもポスティングシステムを利用して海外移籍した、北海道日本ハムファイターズの伊藤大&#xfa45;と埼玉西武ライオンズの平良海馬を自由契約選手として公示。",
+   "text": "NPBは、いずれもポスティングシステムを利用して海外移籍した、北海道日本ハムファイターズの伊藤大海と埼玉西武ライオンズの平良海馬を自由契約選手として公示。",
    "details": [],
    "teams": [
     "F",
