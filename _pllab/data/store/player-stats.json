@@ -1,6 +1,6 @@
 {
- "hash": "014a9b8af1c214604f3fccddb2573ddd213750522bd4f131d77aad2d029b48bc",
- "saved_at": "2026-12-25T01:58:10.260Z",
+ "hash": "0434dba7806e6e11962a45dfcc739bff25a07f5df02daca7590d08bbaa67da3c",
+ "saved_at": "2026-12-26T01:53:45.188Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -8680,9 +8680,9 @@
    "salaryV": 3
   },
   "矢澤宏太": {
-   "revid": 111925538,
+   "revid": 112281683,
    "title": "矢澤宏太",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2023,
@@ -8813,6 +8813,33 @@
      "BK": 0,
      "R": 7,
      "ER": 6,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "日本ハム",
+     "team_id": "F",
+     "G": 1,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 3,
+     "outs": 1,
+     "H": 1,
+     "HR": 0,
+     "BB": 1,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 0,
+     "WP": 0,
+     "BK": 0,
+     "R": 0,
+     "ER": 0,
      "valid": true
     }
    ],
@@ -22677,7 +22704,7 @@
    "salaryV": 3
   },
   "トレイ・ウィンゲンター": {
-   "revid": 111855619,
+   "revid": 112279583,
    "title": "トレイ・ウィンゲンター",
    "updatedThrough": 2026,
    "batting": null,
@@ -25968,7 +25995,7 @@
    "salaryV": 3
   },
   "タイラー・ネビン": {
-   "revid": 111949523,
+   "revid": 112279126,
    "title": "タイラー・ネビン",
    "updatedThrough": 2026,
    "batting": [
@@ -33080,7 +33107,7 @@
    "salaryV": 3
   },
   "奥村頼人": {
-   "revid": 111937771,
+   "revid": 112278922,
    "title": "奥村頼人",
    "updatedThrough": null,
    "batting": null,
@@ -44519,7 +44546,7 @@
    "salaryV": 3
   },
   "仲地礼亜": {
-   "revid": 112146142,
+   "revid": 112283399,
    "title": "仲地礼亜",
    "updatedThrough": 2025,
    "batting": null,
@@ -55392,7 +55419,7 @@
    "salaryV": 3
   },
   "川瀬晃": {
-   "revid": 112275074,
+   "revid": 112282855,
    "title": "川瀬晃",
    "updatedThrough": 2025,
    "batting": [
@@ -57395,7 +57422,7 @@
    "salaryV": 3
   },
   "野村勇": {
-   "revid": 112103771,
+   "revid": 112279395,
    "title": "野村勇",
    "updatedThrough": 2026,
    "batting": [
