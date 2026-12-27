@@ -1,6 +1,6 @@
 {
- "hash": "0434dba7806e6e11962a45dfcc739bff25a07f5df02daca7590d08bbaa67da3c",
- "saved_at": "2026-12-26T01:53:45.188Z",
+ "hash": "147e4eaf28683bdaa6e81b8813c9cac39934f1e150c8d45ba9300e3779db1383",
+ "saved_at": "2026-12-27T01:04:49.020Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -532,7 +532,7 @@
    "salaryV": 3
   },
   "北山亘基": {
-   "revid": 112015852,
+   "revid": 112294546,
    "title": "北山亘基",
    "updatedThrough": 2026,
    "batting": null,
@@ -8384,9 +8384,9 @@
    "salaryV": 3
   },
   "淺間大基": {
-   "revid": 112104062,
+   "revid": 112292364,
    "title": "淺間大基",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2015,
@@ -8661,6 +8661,31 @@
      "HBP": 0,
      "SO": 19,
      "GDP": 1,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "日本ハム",
+     "team_id": "F",
+     "G": 19,
+     "PA": 53,
+     "AB": 49,
+     "R": 3,
+     "H": 8,
+     "D": 1,
+     "T": 0,
+     "HR": 2,
+     "TB": 15,
+     "RBI": 3,
+     "SB": 1,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 4,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 16,
+     "GDP": 0,
      "valid": true
     }
    ],
@@ -10467,7 +10492,7 @@
    "salaryV": 3
   },
   "岸孝之": {
-   "revid": 112253254,
+   "revid": 112293213,
    "title": "岸孝之",
    "updatedThrough": 2026,
    "batting": null,
@@ -15676,9 +15701,9 @@
    "salaryV": 3
   },
   "堀内謙伍": {
-   "revid": 109238569,
+   "revid": 112293603,
    "title": "堀内謙伍",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2018,
@@ -15853,6 +15878,31 @@
      "HBP": 0,
      "SO": 39,
      "GDP": 3,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 49,
+     "PA": 125,
+     "AB": 103,
+     "R": 10,
+     "H": 19,
+     "D": 4,
+     "T": 0,
+     "HR": 1,
+     "TB": 26,
+     "RBI": 6,
+     "SB": 1,
+     "CS": 0,
+     "SH": 3,
+     "SF": 2,
+     "BB": 13,
+     "IBB": 0,
+     "HBP": 4,
+     "SO": 33,
+     "GDP": 1,
      "valid": true
     }
    ],
@@ -19465,9 +19515,9 @@
    "salaryV": 3
   },
   "武藤敦貴": {
-   "revid": 109273822,
+   "revid": 112293718,
    "title": "武藤敦貴",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2021,
@@ -19566,6 +19616,31 @@
      "IBB": 0,
      "HBP": 2,
      "SO": 31,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 24,
+     "PA": 25,
+     "AB": 21,
+     "R": 4,
+     "H": 4,
+     "D": 1,
+     "T": 0,
+     "HR": 0,
+     "TB": 5,
+     "RBI": 2,
+     "SB": 2,
+     "CS": 0,
+     "SH": 0,
+     "SF": 1,
+     "BB": 3,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 4,
      "GDP": 0,
      "valid": true
     }
@@ -19902,7 +19977,7 @@
    "salaryV": 3
   },
   "堀岡隼人": {
-   "revid": 112086685,
+   "revid": 112300395,
    "title": "堀岡隼人",
    "updatedThrough": 2026,
    "batting": null,
@@ -20085,7 +20160,7 @@
    "salaryV": 3
   },
   "ヨナウィル・フロリモン": {
-   "revid": 111911638,
+   "revid": 112294317,
    "title": "ヨナウィル・フロリモン",
    "updatedThrough": null,
    "batting": null,
@@ -35205,7 +35280,7 @@
    "salaryV": 3
   },
   "坂倉将吾": {
-   "revid": 112274389,
+   "revid": 112292794,
    "title": "坂倉将吾",
    "updatedThrough": 2026,
    "batting": [
@@ -39123,7 +39198,7 @@
    "salaryV": 3
   },
   "岡大海": {
-   "revid": 112061557,
+   "revid": 112297349,
    "title": "岡大海",
    "updatedThrough": 2026,
    "batting": [
@@ -40360,7 +40435,7 @@
    "salaryV": 3
   },
   "長島幸佑": {
-   "revid": 112059623,
+   "revid": 112299936,
    "title": "長島幸佑",
    "updatedThrough": null,
    "batting": null,
@@ -40410,7 +40485,7 @@
    "salaryV": 3
   },
   "富山紘之進": {
-   "revid": 109188042,
+   "revid": 112299940,
    "title": "富山紘之進",
    "updatedThrough": null,
    "batting": null,
@@ -40450,7 +40525,7 @@
    "salaryV": 3
   },
   "谷村剛": {
-   "revid": 112084535,
+   "revid": 112299927,
    "title": "谷村剛",
    "updatedThrough": null,
    "batting": null,
@@ -40510,7 +40585,7 @@
    "salaryV": 3
   },
   "藤田和樹": {
-   "revid": 109188047,
+   "revid": 112299922,
    "title": "藤田和樹",
    "updatedThrough": null,
    "batting": null,
@@ -40566,7 +40641,7 @@
    "salaryV": 3
   },
   "アンダーソン・エスピノーザ": {
-   "revid": 112234163,
+   "revid": 112294529,
    "title": "アンダーソン・エスピノーザ",
    "updatedThrough": 2026,
    "batting": null,
@@ -42274,9 +42349,9 @@
    "salaryV": 3
   },
   "藤浪晋太郎": {
-   "revid": 112091693,
+   "revid": 112300124,
    "title": "藤浪晋太郎",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -42628,6 +42703,33 @@
      "BK": 0,
      "R": 10,
      "ER": 10,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "DeNA",
+     "team_id": null,
+     "G": 3,
+     "GS": 3,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 57,
+     "outs": 30,
+     "H": 12,
+     "HR": 0,
+     "BB": 14,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 12,
+     "WP": 0,
+     "BK": 0,
+     "R": 7,
+     "ER": 7,
      "valid": true
     }
    ],
@@ -48302,9 +48404,9 @@
    "salaryV": 3
   },
   "杉澤龍": {
-   "revid": 112244503,
+   "revid": 112293878,
    "title": "杉澤龍",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2023,
@@ -48379,6 +48481,31 @@
      "HBP": 0,
      "SO": 4,
      "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 30,
+     "PA": 74,
+     "AB": 66,
+     "R": 11,
+     "H": 20,
+     "D": 5,
+     "T": 1,
+     "HR": 2,
+     "TB": 33,
+     "RBI": 7,
+     "SB": 1,
+     "CS": 0,
+     "SH": 1,
+     "SF": 1,
+     "BB": 4,
+     "IBB": 0,
+     "HBP": 2,
+     "SO": 19,
+     "GDP": 1,
      "valid": true
     }
    ],
@@ -55156,9 +55283,9 @@
    "salaryV": 3
   },
   "谷川原健太": {
-   "revid": 112191227,
+   "revid": 112292272,
    "title": "谷川原健太",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2021,
@@ -55283,6 +55410,31 @@
      "HBP": 1,
      "SO": 20,
      "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 87,
+     "PA": 66,
+     "AB": 63,
+     "R": 8,
+     "H": 14,
+     "D": 4,
+     "T": 0,
+     "HR": 0,
+     "TB": 18,
+     "RBI": 3,
+     "SB": 1,
+     "CS": 1,
+     "SH": 0,
+     "SF": 0,
+     "BB": 3,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 23,
+     "GDP": 1,
      "valid": true
     }
    ],
@@ -58777,7 +58929,7 @@
    "salaryV": 3
   },
   "正木智也": {
-   "revid": 112267046,
+   "revid": 112300419,
    "title": "正木智也",
    "updatedThrough": 2026,
    "batting": [
