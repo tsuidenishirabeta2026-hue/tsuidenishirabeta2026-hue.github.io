@@ -1,6 +1,6 @@
 {
- "hash": "147e4eaf28683bdaa6e81b8813c9cac39934f1e150c8d45ba9300e3779db1383",
- "saved_at": "2026-12-27T01:04:49.020Z",
+ "hash": "3c7dbcff300074968fef0da5457a05cc05e1dd9d1ee13067c6e9dd6b26eede8a",
+ "saved_at": "2026-12-27T13:38:26.617Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -214,7 +214,7 @@
    "salaryV": 3
   },
   "加藤貴之 (野球)": {
-   "revid": 112229086,
+   "revid": 112311927,
    "title": "加藤貴之 (野球)",
    "updatedThrough": 2026,
    "batting": null,
@@ -688,7 +688,7 @@
    "salaryV": 3
   },
   "達孝太": {
-   "revid": 111987935,
+   "revid": 112307302,
    "title": "達孝太",
    "updatedThrough": 2026,
    "batting": null,
@@ -2745,11 +2745,39 @@
    "salaryV": 3
   },
   "大川慈英": {
-   "revid": 111613212,
+   "revid": 112306710,
    "title": "大川慈英",
-   "updatedThrough": null,
+   "updatedThrough": 2026,
    "batting": null,
-   "pitching": null,
+   "pitching": [
+    {
+     "year": 2026,
+     "team": "日本ハム",
+     "team_id": "F",
+     "G": 7,
+     "GS": 1,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 3,
+     "BF": 42,
+     "outs": 25,
+     "H": 9,
+     "HR": 2,
+     "BB": 5,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 5,
+     "WP": 1,
+     "BK": 0,
+     "R": 9,
+     "ER": 9,
+     "valid": false
+    }
+   ],
    "salary": {
     "text": "1300万円",
     "yen": 13000000,
@@ -4395,9 +4423,9 @@
    "salaryV": 3
   },
   "柳川大晟": {
-   "revid": 112200092,
+   "revid": 112306805,
    "title": "柳川大晟",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -4452,6 +4480,33 @@
      "BK": 1,
      "R": 6,
      "ER": 4,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "日本ハム",
+     "team_id": "F",
+     "G": 53,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 4,
+     "L": 1,
+     "SV": 30,
+     "HLD": 5,
+     "BF": 201,
+     "outs": 156,
+     "H": 25,
+     "HR": 2,
+     "BB": 22,
+     "IBB": 1,
+     "HBP": 0,
+     "SO": 58,
+     "WP": 4,
+     "BK": 0,
+     "R": 10,
+     "ER": 9,
      "valid": true
     }
    ],
@@ -5304,7 +5359,7 @@
    "salaryV": 3
   },
   "有原航平": {
-   "revid": 112102231,
+   "revid": 112307471,
    "title": "有原航平",
    "updatedThrough": 2026,
    "batting": null,
@@ -11073,9 +11128,9 @@
    "salaryV": 3
   },
   "古謝樹": {
-   "revid": 112131476,
+   "revid": 112307563,
    "title": "古謝樹",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -11130,6 +11185,33 @@
      "BK": 0,
      "R": 48,
      "ER": 44,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 20,
+     "GS": 19,
+     "CG": 2,
+     "SHO": 0,
+     "NBB": 1,
+     "W": 3,
+     "L": 11,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 496,
+     "outs": 358,
+     "H": 108,
+     "HR": 12,
+     "BB": 31,
+     "IBB": 0,
+     "HBP": 5,
+     "SO": 116,
+     "WP": 1,
+     "BK": 0,
+     "R": 48,
+     "ER": 42,
      "valid": true
     }
    ],
@@ -11655,9 +11737,9 @@
    "salaryV": 3
   },
   "荘司康誠": {
-   "revid": 111304322,
+   "revid": 112307264,
    "title": "荘司康誠",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -11740,6 +11822,33 @@
      "R": 26,
      "ER": 26,
      "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 25,
+     "GS": 25,
+     "CG": 1,
+     "SHO": 1,
+     "NBB": 1,
+     "W": 9,
+     "L": 9,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 647,
+     "outs": 477,
+     "H": 146,
+     "HR": 20,
+     "BB": 38,
+     "IBB": 0,
+     "HBP": 3,
+     "SO": 171,
+     "WP": 2,
+     "BK": 0,
+     "R": 63,
+     "ER": 61,
+     "valid": true
     }
    ],
    "salary": {
@@ -11757,11 +11866,39 @@
    "salaryV": 3
   },
   "伊藤樹 (野球)": {
-   "revid": 111754806,
+   "revid": 112306626,
    "title": "伊藤樹 (野球)",
-   "updatedThrough": null,
+   "updatedThrough": 2026,
    "batting": null,
-   "pitching": null,
+   "pitching": [
+    {
+     "year": 2026,
+     "team": "楽天",
+     "team_id": "E",
+     "G": 6,
+     "GS": 5,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 134,
+     "outs": 90,
+     "H": 33,
+     "HR": 3,
+     "BB": 13,
+     "IBB": 0,
+     "HBP": 4,
+     "SO": 27,
+     "WP": 1,
+     "BK": 0,
+     "R": 14,
+     "ER": 14,
+     "valid": true
+    }
+   ],
    "salary": {
     "text": "1100万円",
     "yen": 11000000,
@@ -18906,7 +19043,7 @@
    "salaryV": 3
   },
   "辰己涼介": {
-   "revid": 111974715,
+   "revid": 112310183,
    "title": "辰己涼介",
    "updatedThrough": 2026,
    "batting": [
@@ -19388,7 +19525,7 @@
    "salaryV": 3
   },
   "カーソン・マッカスカー": {
-   "revid": 112278812,
+   "revid": 112308352,
    "title": "カーソン・マッカスカー",
    "updatedThrough": 2026,
    "batting": [
@@ -21800,7 +21937,7 @@
    "salaryV": 3
   },
   "武内夏暉": {
-   "revid": 112125459,
+   "revid": 112307247,
    "title": "武内夏暉",
    "updatedThrough": 2026,
    "batting": null,
@@ -33222,9 +33359,9 @@
    "salaryV": 3
   },
   "アンドレ・ジャクソン": {
-   "revid": 112268718,
+   "revid": 112307059,
    "title": "アンドレ・ジャクソン",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -33387,6 +33524,33 @@
      "BK": 0,
      "R": 46,
      "ER": 39,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ロッテ",
+     "team_id": "M",
+     "G": 25,
+     "GS": 25,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 9,
+     "L": 9,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 625,
+     "outs": 452,
+     "H": 121,
+     "HR": 15,
+     "BB": 58,
+     "IBB": 0,
+     "HBP": 11,
+     "SO": 140,
+     "WP": 7,
+     "BK": 1,
+     "R": 62,
+     "ER": 58,
      "valid": true
     }
    ],
@@ -36547,7 +36711,7 @@
    "salaryV": 3
   },
   "小園海斗": {
-   "revid": 112254535,
+   "revid": 112307464,
    "title": "小園海斗",
    "updatedThrough": 2025,
    "batting": [
@@ -40641,7 +40805,7 @@
    "salaryV": 3
   },
   "アンダーソン・エスピノーザ": {
-   "revid": 112294529,
+   "revid": 112307291,
    "title": "アンダーソン・エスピノーザ",
    "updatedThrough": 2026,
    "batting": null,
@@ -41252,9 +41416,9 @@
    "salaryV": 3
   },
   "山岡泰輔": {
-   "revid": 111800155,
+   "revid": 112307653,
    "title": "山岡泰輔",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -41498,6 +41662,33 @@
      "BK": 0,
      "R": 17,
      "ER": 17,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 20,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 1,
+     "SV": 1,
+     "HLD": 0,
+     "BF": 86,
+     "outs": 56,
+     "H": 22,
+     "HR": 1,
+     "BB": 5,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 23,
+     "WP": 1,
+     "BK": 0,
+     "R": 15,
+     "ER": 13,
      "valid": true
     }
    ],
@@ -51942,9 +52133,9 @@
    "salaryV": 3
   },
   "大津亮介": {
-   "revid": 112270373,
+   "revid": 112307398,
    "title": "大津亮介",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -52026,6 +52217,33 @@
      "BK": 0,
      "R": 17,
      "ER": 14,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ソフトバンク",
+     "team_id": "H",
+     "G": 22,
+     "GS": 22,
+     "CG": 1,
+     "SHO": 1,
+     "NBB": 0,
+     "W": 12,
+     "L": 5,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 576,
+     "outs": 433,
+     "H": 126,
+     "HR": 19,
+     "BB": 27,
+     "IBB": 1,
+     "HBP": 2,
+     "SO": 113,
+     "WP": 0,
+     "BK": 1,
+     "R": 49,
+     "ER": 43,
      "valid": true
     }
    ],
@@ -54514,7 +54732,7 @@
    "salaryV": 3
   },
   "木村光": {
-   "revid": 112127560,
+   "revid": 112309410,
    "title": "木村光",
    "updatedThrough": 2026,
    "batting": null,

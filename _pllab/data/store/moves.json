@@ -1,12 +1,12 @@
 {
- "hash": "a5ae950a8548e010eca28dd0a1dc17a75dc8eef250973e43e2f6c93f07af115d",
- "saved_at": "2026-12-25T01:59:07.548Z",
+ "hash": "324468edf89da619e48c4c51aaf4e50ccf7db66a3d7f3460b3a54faea635cde0",
+ "saved_at": "2026-12-27T13:39:06.818Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112270902,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112270902",
-   "count": 310
+   "revid": 112309848,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112309848",
+   "count": 311
   }
  ],
  "events": [
@@ -282,6 +282,27 @@
     {
      "url": "https://www.daily.co.jp/baseball/2026/12/16/0021143056.shtml",
      "site": "デイリースポーツ",
+     "date": "2026-12-16"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "北海道日本ハムファイターズは、大竹風雅の入団会見を行い、背番号が64に決まったと発表。",
+   "details": [],
+   "teams": [
+    "F"
+   ],
+   "categories": [
+    "獲得・入団・契約",
+    "背番号"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/16/articles/20261216s00001173025000c.html",
+     "site": "スポニチアネックス",
      "date": "2026-12-16"
     }
    ],
