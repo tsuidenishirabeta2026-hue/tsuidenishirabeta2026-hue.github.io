@@ -1,12 +1,12 @@
 {
- "hash": "1f0fd2be6c9097bac8eb1951670def6984e3f4ec3a053487b72276ce8b1a8fdb",
- "saved_at": "2026-12-25T02:00:01.067Z",
+ "hash": "a2ef8909db51d60be747fc6abdb86f89a5379d0f691c723527ce749680152bc0",
+ "saved_at": "2026-12-28T01:51:01.169Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112270902,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112270902",
-   "count": 307
+   "revid": 112309848,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112309848",
+   "count": 308
   }
  ],
  "events": [
@@ -1180,6 +1180,26 @@
     {
      "url": "https://www.nikkansports.com/baseball/news/202612020000511.html",
      "site": "日刊スポーツ",
+     "date": "2026-12-02"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "中日ドラゴンズを自由契約となっていたカイル・マラーが、球団残留を表明。",
+   "details": [],
+   "teams": [
+    "D"
+   ],
+   "categories": [
+    "戦力外・退団"
+   ],
+   "sources": [
+    {
+     "url": "https://www.chunichi.co.jp/article/1347756",
+     "site": "中日スポーツ・東京中日スポーツ",
      "date": "2026-12-02"
     }
    ],

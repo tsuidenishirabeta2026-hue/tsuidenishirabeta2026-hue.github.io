@@ -1,6 +1,6 @@
 {
- "hash": "cb61e1ec621ac6e56dc30571066deaa05c4556b6a7a5b6e3438a2ca013994c83",
- "saved_at": "2026-12-27T01:06:29.239Z",
+ "hash": "a479bd98e38894c1f8ad4c04697daae7b658141106c779513b04a6af60c27b63",
+ "saved_at": "2026-12-28T01:50:03.811Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -823,7 +823,7 @@
    "salaryV": 3
   },
   "菅野智之": {
-   "revid": 112290605,
+   "revid": 112315695,
    "title": "菅野智之",
    "updatedThrough": 2026,
    "batting": null,
@@ -3755,7 +3755,7 @@
    "salaryV": 3
   },
   "横川凱": {
-   "revid": 111326884,
+   "revid": 112307555,
    "title": "横川凱",
    "updatedThrough": 2026,
    "batting": null,
@@ -7415,7 +7415,7 @@
    "salaryV": 3
   },
   "浦田俊輔": {
-   "revid": 112068163,
+   "revid": 112313286,
    "title": "浦田俊輔",
    "updatedThrough": 2026,
    "batting": [
@@ -10621,7 +10621,7 @@
    "salaryV": 3
   },
   "クリスチャン・フェリス": {
-   "revid": 112247846,
+   "revid": 112307570,
    "title": "クリスチャン・フェリス",
    "updatedThrough": null,
    "batting": null,
@@ -11301,7 +11301,7 @@
    "salaryV": 3
   },
   "小島和哉": {
-   "revid": 112252390,
+   "revid": 112307758,
    "title": "小島和哉",
    "updatedThrough": 2026,
    "batting": null,
@@ -12176,7 +12176,7 @@
    "salaryV": 3
   },
   "髙橋遥人": {
-   "revid": 112294506,
+   "revid": 112307842,
    "title": "髙橋遥人",
    "updatedThrough": 2026,
    "batting": null,
@@ -24982,7 +24982,7 @@
    "salaryV": 3
   },
   "平良拳太郎": {
-   "revid": 111411899,
+   "revid": 112307858,
    "title": "平良拳太郎",
    "updatedThrough": 2026,
    "batting": null,
@@ -34782,7 +34782,7 @@
    "salaryV": 3
   },
   "赤木晴哉": {
-   "revid": 111987536,
+   "revid": 112309431,
    "title": "赤木晴哉",
    "updatedThrough": 2026,
    "batting": null,
@@ -38524,9 +38524,9 @@
    "salaryV": 3
   },
   "仲田侑仁": {
-   "revid": 111955525,
+   "revid": 112309940,
    "title": "仲田侑仁",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2024,
@@ -38574,9 +38574,9 @@
    "salaryV": 3
   },
   "内田湘大": {
-   "revid": 108147446,
+   "revid": 112309945,
    "title": "内田湘大",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2024,
@@ -41454,7 +41454,7 @@
    "salaryV": 3
   },
   "奥川恭伸": {
-   "revid": 112198160,
+   "revid": 112307954,
    "title": "奥川恭伸",
    "updatedThrough": 2026,
    "batting": null,
@@ -45036,7 +45036,7 @@
    "salaryV": 3
   },
   "下川隼佑": {
-   "revid": 111389577,
+   "revid": 112309852,
    "title": "下川隼佑",
    "updatedThrough": 2026,
    "batting": null,
@@ -50178,7 +50178,7 @@
    "salaryV": 3
   },
   "岩田幸宏": {
-   "revid": 111945521,
+   "revid": 112308261,
    "title": "岩田幸宏",
    "updatedThrough": 2026,
    "batting": [
@@ -51008,7 +51008,7 @@
    "salaryV": 3
   },
   "櫻井頼之介": {
-   "revid": 112017776,
+   "revid": 112316943,
    "title": "櫻井頼之介",
    "updatedThrough": 2026,
    "batting": null,
@@ -52118,7 +52118,7 @@
    "salaryV": 3
   },
   "金丸夢斗": {
-   "revid": 112192079,
+   "revid": 112307993,
    "title": "金丸夢斗",
    "updatedThrough": 2026,
    "batting": null,
@@ -52193,7 +52193,7 @@
    "salaryV": 3
   },
   "大野雄大": {
-   "revid": 111963182,
+   "revid": 112309459,
    "title": "大野雄大",
    "updatedThrough": 2026,
    "batting": null,
@@ -52646,7 +52646,7 @@
    "salaryV": 3
   },
   "根尾昂": {
-   "revid": 111996631,
+   "revid": 112309964,
    "title": "根尾昂",
    "updatedThrough": 2026,
    "batting": [
@@ -52978,9 +52978,9 @@
    "salaryV": 3
   },
   "伊藤茉央": {
-   "revid": 111803568,
+   "revid": 112316924,
    "title": "伊藤茉央",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -53062,6 +53062,33 @@
      "BK": 0,
      "R": 2,
      "ER": 1,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "中日",
+     "team_id": "D",
+     "G": 20,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 71,
+     "outs": 50,
+     "H": 18,
+     "HR": 2,
+     "BB": 3,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 9,
+     "WP": 0,
+     "BK": 0,
+     "R": 8,
+     "ER": 7,
      "valid": true
     }
    ],
