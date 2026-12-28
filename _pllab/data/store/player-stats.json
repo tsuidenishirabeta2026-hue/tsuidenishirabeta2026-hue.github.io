@@ -1,6 +1,6 @@
 {
- "hash": "3c7dbcff300074968fef0da5457a05cc05e1dd9d1ee13067c6e9dd6b26eede8a",
- "saved_at": "2026-12-27T13:38:26.617Z",
+ "hash": "5f735e1ee9352d355efee15628cd23dfda66945ff77eefac9cc1cd4bd3865048",
+ "saved_at": "2026-12-28T01:46:09.056Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -28925,7 +28925,7 @@
    "salaryV": 3
   },
   "長谷川信哉": {
-   "revid": 112167917,
+   "revid": 112313388,
    "title": "長谷川信哉",
    "updatedThrough": 2026,
    "batting": [
@@ -40805,7 +40805,7 @@
    "salaryV": 3
   },
   "アンダーソン・エスピノーザ": {
-   "revid": 112307291,
+   "revid": 112313628,
    "title": "アンダーソン・エスピノーザ",
    "updatedThrough": 2026,
    "batting": null,
@@ -43139,9 +43139,9 @@
    "salaryV": 3
   },
   "田嶋大樹": {
-   "revid": 111663008,
+   "revid": 112316844,
    "title": "田嶋大樹",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -43358,6 +43358,33 @@
      "BK": 0,
      "R": 43,
      "ER": 37,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 18,
+     "GS": 12,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 5,
+     "SV": 0,
+     "HLD": 1,
+     "BF": 273,
+     "outs": 188,
+     "H": 72,
+     "HR": 12,
+     "BB": 16,
+     "IBB": 1,
+     "HBP": 4,
+     "SO": 44,
+     "WP": 0,
+     "BK": 0,
+     "R": 41,
+     "ER": 41,
      "valid": true
     }
    ],
@@ -44426,9 +44453,9 @@
    "salaryV": 3
   },
   "東松快征": {
-   "revid": 111287912,
+   "revid": 112316679,
    "title": "東松快征",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -44456,6 +44483,33 @@
      "BK": 0,
      "R": 13,
      "ER": 12,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 7,
+     "GS": 2,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 1,
+     "L": 1,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 67,
+     "outs": 45,
+     "H": 10,
+     "HR": 3,
+     "BB": 14,
+     "IBB": 1,
+     "HBP": 0,
+     "SO": 14,
+     "WP": 0,
+     "BK": 0,
+     "R": 9,
+     "ER": 9,
      "valid": true
     }
    ],
@@ -44522,11 +44576,39 @@
    "salaryV": 3
   },
   "東山玲士": {
-   "revid": 110822005,
+   "revid": 112316631,
    "title": "東山玲士",
-   "updatedThrough": null,
+   "updatedThrough": 2026,
    "batting": null,
-   "pitching": null,
+   "pitching": [
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 13,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 2,
+     "BF": 50,
+     "outs": 38,
+     "H": 6,
+     "HR": 0,
+     "BB": 5,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 12,
+     "WP": 0,
+     "BK": 0,
+     "R": 3,
+     "ER": 3,
+     "valid": true
+    }
+   ],
    "salary": {
     "text": "700万円",
     "yen": 7000000,
@@ -46318,9 +46400,9 @@
    "salaryV": 3
   },
   "石川亮": {
-   "revid": 111637602,
+   "revid": 112316764,
    "title": "石川亮",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2014,
@@ -46594,6 +46676,31 @@
      "IBB": 0,
      "HBP": 0,
      "SO": 1,
+     "GDP": 0,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 10,
+     "PA": 8,
+     "AB": 8,
+     "R": 1,
+     "H": 0,
+     "D": 0,
+     "T": 0,
+     "HR": 0,
+     "TB": 0,
+     "RBI": 0,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 0,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 3,
      "GDP": 0,
      "valid": true
     }
@@ -51142,7 +51249,7 @@
    "salaryV": 3
   },
   "レアンドロ・ピネダ": {
-   "revid": 112141855,
+   "revid": 112313595,
    "title": "レアンドロ・ピネダ",
    "updatedThrough": null,
    "batting": null,
@@ -58926,7 +59033,7 @@
    "salaryV": 3
   },
   "周東佑京": {
-   "revid": 112018773,
+   "revid": 112314350,
    "title": "周東佑京",
    "updatedThrough": 2026,
    "batting": [
