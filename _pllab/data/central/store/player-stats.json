@@ -1,6 +1,6 @@
 {
- "hash": "a479bd98e38894c1f8ad4c04697daae7b658141106c779513b04a6af60c27b63",
- "saved_at": "2026-12-28T01:50:03.811Z",
+ "hash": "a574431766bef94d4005ef90dd8fc6f4448e4cf909a0234670b01ba6d9bf525f",
+ "saved_at": "2026-12-29T04:04:38.039Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -823,7 +823,7 @@
    "salaryV": 3
   },
   "菅野智之": {
-   "revid": 112315695,
+   "revid": 112326502,
    "title": "菅野智之",
    "updatedThrough": 2026,
    "batting": null,
@@ -6356,7 +6356,7 @@
    "salaryV": 3
   },
   "吉川尚輝": {
-   "revid": 111930895,
+   "revid": 112318380,
    "title": "吉川尚輝",
    "updatedThrough": 2026,
    "batting": [
@@ -7632,7 +7632,7 @@
    "salaryV": 3
   },
   "門脇誠": {
-   "revid": 111991593,
+   "revid": 112318384,
    "title": "門脇誠",
    "updatedThrough": 2026,
    "batting": [
@@ -13664,7 +13664,7 @@
    "salaryV": 3
   },
   "工藤泰成": {
-   "revid": 112032652,
+   "revid": 112324228,
    "title": "工藤泰成",
    "updatedThrough": 2026,
    "batting": null,
@@ -17068,7 +17068,7 @@
    "salaryV": 3
   },
   "中川圭太": {
-   "revid": 112275535,
+   "revid": 112322051,
    "title": "中川圭太",
    "updatedThrough": 2026,
    "batting": [
@@ -19534,7 +19534,7 @@
    "salaryV": 3
   },
   "上林誠知": {
-   "revid": 112275385,
+   "revid": 112322048,
    "title": "上林誠知",
    "updatedThrough": 2026,
    "batting": [
@@ -29961,7 +29961,7 @@
    "salaryV": 3
   },
   "佐野恵太": {
-   "revid": 112292934,
+   "revid": 112321828,
    "title": "佐野恵太",
    "updatedThrough": 2026,
    "batting": [
@@ -30478,7 +30478,7 @@
    "salaryV": 3
   },
   "勝又温史": {
-   "revid": 112240752,
+   "revid": 112328821,
    "title": "勝又温史",
    "updatedThrough": 2026,
    "batting": [
@@ -37329,7 +37329,7 @@
    "salaryV": 3
   },
   "勝田成": {
-   "revid": 112280281,
+   "revid": 112327448,
    "title": "勝田成",
    "updatedThrough": 2026,
    "batting": [
@@ -54400,9 +54400,9 @@
    "salaryV": 3
   },
   "清水達也 (投手)": {
-   "revid": 111617830,
+   "revid": 112323144,
    "title": "清水達也 (投手)",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -54619,6 +54619,33 @@
      "BK": 0,
      "R": 15,
      "ER": 13,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "中日",
+     "team_id": "D",
+     "G": 6,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 0,
+     "L": 0,
+     "SV": 0,
+     "HLD": 0,
+     "BF": 35,
+     "outs": 16,
+     "H": 15,
+     "HR": 1,
+     "BB": 5,
+     "IBB": 2,
+     "HBP": 0,
+     "SO": 4,
+     "WP": 0,
+     "BK": 0,
+     "R": 8,
+     "ER": 7,
      "valid": true
     }
    ],
