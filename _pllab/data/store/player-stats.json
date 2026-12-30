@@ -1,6 +1,6 @@
 {
- "hash": "0d1c87ab272f1f17668245e48756ffda106e9bb28dad64e43b0cded07f6c5253",
- "saved_at": "2026-12-29T04:03:13.203Z",
+ "hash": "9494a662b676aca674ea315ff37466856c9ffdbd41dc33b48ca91daf74d60fb5",
+ "saved_at": "2026-12-30T02:18:56.965Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -17680,10 +17680,10 @@
    "salaryHistory": {},
    "salaryV": 3
   },
-  "ロウディ・テレス": {
-   "revid": 112252253,
-   "title": "ロウディ・テレス",
-   "updatedThrough": 2025,
+  "ラウディー・テレーズ": {
+   "revid": 112335538,
+   "title": "ラウディー・テレーズ",
+   "updatedThrough": 2026,
    "batting": [
     {
      "year": 2018,
@@ -17933,6 +17933,31 @@
      "HBP": 1,
      "SO": 34,
      "GDP": 3,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "ATL",
+     "team_id": null,
+     "G": 7,
+     "PA": 11,
+     "AB": 10,
+     "R": 2,
+     "H": 2,
+     "D": 0,
+     "T": 0,
+     "HR": 1,
+     "TB": 5,
+     "RBI": 4,
+     "SB": 0,
+     "CS": 0,
+     "SH": 0,
+     "SF": 0,
+     "BB": 1,
+     "IBB": 0,
+     "HBP": 0,
+     "SO": 3,
+     "GDP": 0,
      "valid": true
     }
    ],
@@ -51363,7 +51388,7 @@
    "salaryV": 3
   },
   "上沢直之": {
-   "revid": 112253384,
+   "revid": 112340776,
    "title": "上沢直之",
    "updatedThrough": 2026,
    "batting": null,
@@ -53244,7 +53269,7 @@
    "salaryV": 3
   },
   "前田悠伍": {
-   "revid": 112318404,
+   "revid": 112333765,
    "title": "前田悠伍",
    "updatedThrough": 2026,
    "batting": null,
@@ -56956,7 +56981,7 @@
    "salaryV": 3
   },
   "牧原大成": {
-   "revid": 112263549,
+   "revid": 112337961,
    "title": "牧原大成",
    "updatedThrough": 2026,
    "batting": [
@@ -59330,7 +59355,7 @@
    "salaryV": 3
   },
   "周東佑京": {
-   "revid": 112314350,
+   "revid": 112334306,
    "title": "周東佑京",
    "updatedThrough": 2026,
    "batting": [
@@ -59551,7 +59576,7 @@
    "salaryV": 3
   },
   "正木智也": {
-   "revid": 112300419,
+   "revid": 112340476,
    "title": "正木智也",
    "updatedThrough": 2026,
    "batting": [

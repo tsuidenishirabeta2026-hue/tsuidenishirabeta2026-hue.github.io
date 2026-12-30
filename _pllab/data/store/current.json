@@ -1,6 +1,6 @@
 {
- "hash": "1e8651c8ba11b873aea10721c5632be6f1a00a9330d96be1b5a4475af23f7759",
- "saved_at": "2026-12-29T04:03:12.394Z",
+ "hash": "88bc7eb71f00c4d1aa513d8015dd657fe0464d4fd3f08b460d55cbcc903fb5c0",
+ "saved_at": "2026-12-30T02:18:56.090Z",
  "data": {
   "schema": 1,
   "source": {
@@ -283,15 +283,15 @@
    "2026": {
     "meta": {
      "season": 2026,
-     "as_of_date": "2026-12-29",
+     "as_of_date": "2026-12-30",
      "phase": "offseason",
      "champion_team_id": "H",
      "source_name": "Wikipedia 日本語版（CC BY-SA 4.0）",
      "source_url": "https://ja.wikipedia.org/wiki/2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83",
      "note": "得点・失点と個人成績は取得元に無いため掲載していません。",
      "stats_level": "none",
-     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-29 取得、支配下・育成を含む）です。",
-     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112244008）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112270377）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112236422）、2026年の日本プロ野球（版 112309848）"
+     "roster_note": "所属選手は Wikipedia の各球団「選手・スタッフ」テンプレートの記載（2026-12-30 取得、支配下・育成を含む）です。",
+     "source_detail": "Template:2026年のパシフィック・リーグ順位表（版 111296662）、Template:北海道日本ハムファイターズの選手・スタッフ（版 112155953）、Template:東北楽天ゴールデンイーグルスの選手・スタッフ（版 112330288）、Template:埼玉西武ライオンズの選手・スタッフ（版 112170040）、Template:千葉ロッテマリーンズの選手・スタッフ（版 112270377）、Template:オリックス・バファローズの選手・スタッフ（版 112119484）、Template:福岡ソフトバンクホークスの選手・スタッフ（版 112236422）、2026年の日本プロ野球（版 112330349）"
     },
     "titles": [
      {
@@ -2380,7 +2380,7 @@
       "roster_type": "支配下"
      },
      {
-      "player_id": "we40a1e622d",
+      "player_id": "w898179e96b",
       "team_id": "E",
       "name": "テレーズ",
       "name_kana": null,
@@ -2391,7 +2391,7 @@
       "birth_date": null,
       "from_date": null,
       "to_date": null,
-      "wiki_title": "ロウディ・テレス",
+      "wiki_title": "ラウディー・テレーズ",
       "roster_type": "支配下"
      },
      {
