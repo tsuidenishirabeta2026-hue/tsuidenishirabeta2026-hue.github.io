@@ -1,6 +1,6 @@
 {
- "hash": "b5bcc7c5cc52d19cf05bbf3aba2d713ce19b20e11bf93902138f2802c35a3cd3",
- "saved_at": "2026-12-30T02:20:03.175Z",
+ "hash": "3e32ed4c4edcd8dc63fdadcbaefc52f7afec0cf4ff4bc13363b4c5a994b20e2b",
+ "saved_at": "2026-12-31T02:02:06.160Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -21225,7 +21225,7 @@
    "salaryV": 3
   },
   "エリック・パルジーニョ": {
-   "revid": 112337483,
+   "revid": 112345050,
    "title": "エリック・パルジーニョ",
    "updatedThrough": null,
    "batting": null,
@@ -21235,7 +21235,7 @@
    "salaryV": 3
   },
   "ジョニー・ヒメネス": {
-   "revid": 112298022,
+   "revid": 112344729,
    "title": "ジョニー・ヒメネス",
    "updatedThrough": null,
    "batting": null,
@@ -21245,7 +21245,7 @@
    "salaryV": 3
   },
   "町田隼乙": {
-   "revid": 111859176,
+   "revid": 112353264,
    "title": "町田隼乙",
    "updatedThrough": 2026,
    "batting": null,
@@ -28027,7 +28027,7 @@
    "salaryV": 3
   },
   "筒香嘉智": {
-   "revid": 112000472,
+   "revid": 112348418,
    "title": "筒香嘉智",
    "updatedThrough": 2026,
    "batting": [
@@ -38716,7 +38716,7 @@
    "salaryV": 3
   },
   "佐藤啓介 (野球)": {
-   "revid": 112289700,
+   "revid": 112345820,
    "title": "佐藤啓介 (野球)",
    "updatedThrough": 2026,
    "batting": [
@@ -38798,15 +38798,19 @@
    ],
    "pitching": null,
    "salary": {
-    "text": "700万円",
-    "yen": 7000000,
-    "year": 2026,
+    "text": "1400万円",
+    "yen": 14000000,
+    "year": 2027,
     "note": ""
    },
    "salaryHistory": {
     "2026": {
      "text": "700万円",
      "yen": 7000000
+    },
+    "2027": {
+     "text": "1400万円",
+     "yen": 14000000
     }
    },
    "salaryV": 3
