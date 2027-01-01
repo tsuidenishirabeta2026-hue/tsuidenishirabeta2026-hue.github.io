@@ -1,6 +1,6 @@
 {
- "hash": "c35b335125cd4255575bbfaccb424333e7cfd9447fac83b28510e37ada6521e9",
- "saved_at": "2026-12-31T02:00:29.351Z",
+ "hash": "c84467755cf18a6649ed42a629d4f9d51dbd4afd768bf7a1dbe1a7dfb36b0221",
+ "saved_at": "2027-01-01T02:17:27.511Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -20941,13 +20941,23 @@
    "salaryV": 3
   },
   "大栄利哉": {
-   "revid": 112159538,
+   "revid": 112358813,
    "title": "大栄利哉",
    "updatedThrough": null,
    "batting": null,
    "pitching": null,
-   "salary": null,
-   "salaryHistory": {},
+   "salary": {
+    "text": "550万円",
+    "yen": 5500000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "550万円",
+     "yen": 5500000
+    }
+   },
    "salaryV": 3
   },
   "岸本佑也": {
@@ -26213,7 +26223,7 @@
    "salaryV": 3
   },
   "渡部聖弥": {
-   "revid": 112004627,
+   "revid": 112355588,
    "title": "渡部聖弥",
    "updatedThrough": 2026,
    "batting": [
@@ -26284,7 +26294,7 @@
    "salaryV": 3
   },
   "タイラー・ネビン": {
-   "revid": 112279126,
+   "revid": 112355396,
    "title": "タイラー・ネビン",
    "updatedThrough": 2026,
    "batting": [
@@ -29002,7 +29012,7 @@
    "salaryV": 3
   },
   "長谷川信哉": {
-   "revid": 112313388,
+   "revid": 112354116,
    "title": "長谷川信哉",
    "updatedThrough": 2026,
    "batting": [
@@ -30155,7 +30165,7 @@
    "salaryV": 3
   },
   "高橋礼": {
-   "revid": 112259106,
+   "revid": 112361888,
    "title": "高橋礼",
    "updatedThrough": 2026,
    "batting": null,
@@ -32766,7 +32776,7 @@
    "salaryV": 3
   },
   "田中晴也": {
-   "revid": 111062156,
+   "revid": 112355784,
    "title": "田中晴也",
    "updatedThrough": 2025,
    "batting": null,
@@ -40909,7 +40919,7 @@
    "salaryV": 3
   },
   "アンダーソン・エスピノーザ": {
-   "revid": 112313628,
+   "revid": 112358399,
    "title": "アンダーソン・エスピノーザ",
    "updatedThrough": 2026,
    "batting": null,
@@ -44133,7 +44143,7 @@
    "salaryV": 3
   },
   "アンドレス・マチャド": {
-   "revid": 112234422,
+   "revid": 112358477,
    "title": "アンドレス・マチャド",
    "updatedThrough": 2026,
    "batting": null,
@@ -54213,7 +54223,7 @@
    "salaryV": 3
   },
   "ロベルト・オスナ": {
-   "revid": 111054528,
+   "revid": 112363831,
    "title": "ロベルト・オスナ",
    "updatedThrough": 2025,
    "batting": null,
@@ -56218,7 +56228,7 @@
    "salaryV": 3
   },
   "川瀬晃": {
-   "revid": 112282855,
+   "revid": 112354036,
    "title": "川瀬晃",
    "updatedThrough": 2025,
    "batting": [
@@ -56981,7 +56991,7 @@
    "salaryV": 3
   },
   "牧原大成": {
-   "revid": 112337961,
+   "revid": 112353983,
    "title": "牧原大成",
    "updatedThrough": 2026,
    "batting": [
@@ -58367,7 +58377,7 @@
    "salaryV": 3
   },
   "近藤健介": {
-   "revid": 112219366,
+   "revid": 112354166,
    "title": "近藤健介",
    "updatedThrough": 2026,
    "batting": [
