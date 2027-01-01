@@ -1,8 +1,10 @@
 {
- "last_attempt_at": "2026-12-31T02:03:01.005Z",
+ "last_attempt_at": "2027-01-01T02:20:00.684Z",
  "last_success_at": "2026-12-31T02:03:01.005Z",
- "last_result": "unchanged",
- "last_error": null,
- "last_error_details": [],
- "consecutive_failures": 0
+ "last_result": "failed",
+ "last_error": "移籍・契約データの検証に失敗しました",
+ "last_error_details": [
+  "「2027年の日本プロ野球」の「できごと」節を読み取れませんでした（記事の書式が変わった可能性）"
+ ],
+ "consecutive_failures": 1
 }

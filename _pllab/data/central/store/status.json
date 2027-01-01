@@ -1,10 +1,12 @@
 {
- "last_attempt_at": "2026-12-31T02:02:05.742Z",
- "last_success_at": "2026-12-31T02:02:05.742Z",
+ "last_attempt_at": "2027-01-01T02:19:20.974Z",
+ "last_success_at": "2027-01-01T02:19:20.974Z",
  "last_result": "updated",
  "last_error": null,
  "last_error_details": [],
- "warnings": [],
- "data_hash": "822e83b322cae76d18df0d61ca57e375d71cfa239a8597640934350c17292f58",
+ "warnings": [
+  "[2024] 今回の取得対象に含まれないため前回データを引き継ぎました"
+ ],
+ "data_hash": "ac5cb498cce4629426289a1d5352d7c0fb144fc8e41164e598490e35731164e1",
  "consecutive_failures": 0
 }

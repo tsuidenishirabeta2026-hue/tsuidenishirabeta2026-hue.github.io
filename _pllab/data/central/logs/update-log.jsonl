@@ -271,3 +271,6 @@
 {"at":"2026-12-31T02:02:05.742Z","result":"updated","source":"wikipedia","season":2026,"as_of":"2026-12-31","warnings":0}
 {"at":"2026-12-31T02:02:06.160Z","kind":"player-stats","result":"updated","articles":487,"parsed":356,"fetched":5}
 {"at":"2026-12-31T02:03:01.005Z","kind":"moves","result":"unchanged","events":308,"revids":[112330349]}
+{"at":"2027-01-01T02:19:20.974Z","result":"updated","source":"wikipedia","season":2026,"as_of":"2027-01-01","warnings":1}
+{"at":"2027-01-01T02:19:21.470Z","kind":"player-stats","result":"updated","articles":487,"parsed":356,"fetched":12}
+{"at":"2027-01-01T02:20:00.684Z","kind":"moves","result":"failed","error":"移籍・契約データの検証に失敗しました","details":["「2027年の日本プロ野球」の「できごと」節を読み取れませんでした（記事の書式が変わった可能性）"]}

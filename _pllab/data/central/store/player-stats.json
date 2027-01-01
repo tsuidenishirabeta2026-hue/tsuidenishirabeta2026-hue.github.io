@@ -1,6 +1,6 @@
 {
- "hash": "3e32ed4c4edcd8dc63fdadcbaefc52f7afec0cf4ff4bc13363b4c5a994b20e2b",
- "saved_at": "2026-12-31T02:02:06.160Z",
+ "hash": "55eaca9bba5307ce13b10b83e8ad2861bb39f81680fbd8e03381966e99d92ff2",
+ "saved_at": "2027-01-01T02:19:21.470Z",
  "season": 2026,
  "articles": {
   "田中将大": {
@@ -3062,7 +3062,7 @@
    "salaryV": 3
   },
   "森田駿哉": {
-   "revid": 112004515,
+   "revid": 112355728,
    "title": "森田駿哉",
    "updatedThrough": 2026,
    "batting": null,
@@ -3527,7 +3527,7 @@
    "salaryV": 3
   },
   "織田翔希": {
-   "revid": 112271345,
+   "revid": 112365957,
    "title": "織田翔希",
    "updatedThrough": null,
    "batting": null,
@@ -11681,7 +11681,7 @@
    "salaryV": 3
   },
   "大竹耕太郎": {
-   "revid": 112158175,
+   "revid": 112355534,
    "title": "大竹耕太郎",
    "updatedThrough": 2026,
    "batting": null,
@@ -12515,7 +12515,7 @@
    "salaryV": 3
   },
   "才木浩人": {
-   "revid": 111468453,
+   "revid": 112363641,
    "title": "才木浩人",
    "updatedThrough": 2026,
    "batting": null,
@@ -13868,7 +13868,7 @@
    "salaryV": 3
   },
   "木下里都": {
-   "revid": 111789370,
+   "revid": 112355482,
    "title": "木下里都",
    "updatedThrough": 2026,
    "batting": null,
@@ -14038,7 +14038,7 @@
    "salaryV": 3
   },
   "石黒佑弥": {
-   "revid": 111742163,
+   "revid": 112355449,
    "title": "石黒佑弥",
    "updatedThrough": 2026,
    "batting": null,
@@ -20457,7 +20457,7 @@
    "salaryV": 3
   },
   "湯浅京己": {
-   "revid": 112000415,
+   "revid": 112355405,
    "title": "湯浅京己",
    "updatedThrough": 2026,
    "batting": null,
@@ -21242,6 +21242,26 @@
    "pitching": null,
    "salary": null,
    "salaryHistory": {},
+   "salaryV": 3
+  },
+  "ネルフリ・パヤノ": {
+   "revid": 112356163,
+   "title": "ネルフリ・パヤノ",
+   "updatedThrough": null,
+   "batting": null,
+   "pitching": null,
+   "salary": {
+    "text": "300万円",
+    "yen": 3000000,
+    "year": 2027,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2027": {
+     "text": "300万円",
+     "yen": 3000000
+    }
+   },
    "salaryV": 3
   },
   "町田隼乙": {
@@ -38816,7 +38836,7 @@
    "salaryV": 3
   },
   "エレフリス・モンテロ": {
-   "revid": 112273373,
+   "revid": 112361221,
    "title": "エレフリス・モンテロ",
    "updatedThrough": 2025,
    "batting": [
@@ -47689,7 +47709,7 @@
    "salaryV": 3
   },
   "ホセ・オスナ": {
-   "revid": 111336469,
+   "revid": 112361828,
    "title": "ホセ・オスナ",
    "updatedThrough": 2026,
    "batting": [
@@ -49056,7 +49076,7 @@
    "salaryV": 3
   },
   "ドミンゴ・サンタナ": {
-   "revid": 111873773,
+   "revid": 112363708,
    "title": "ドミンゴ・サンタナ",
    "updatedThrough": 2026,
    "batting": [
@@ -55739,7 +55759,7 @@
    "salaryV": 3
   },
   "カイル・マラー": {
-   "revid": 112143417,
+   "revid": 112361144,
    "title": "カイル・マラー",
    "updatedThrough": 2026,
    "batting": null,
@@ -55907,8 +55927,18 @@
      "valid": true
     }
    ],
-   "salary": null,
-   "salaryHistory": {},
+   "salary": {
+    "text": "1億円",
+    "yen": 100000000,
+    "year": 2026,
+    "note": ""
+   },
+   "salaryHistory": {
+    "2026": {
+     "text": "1億円",
+     "yen": 100000000
+    }
+   },
    "salaryV": 3
   },
   "石伊雄太": {
