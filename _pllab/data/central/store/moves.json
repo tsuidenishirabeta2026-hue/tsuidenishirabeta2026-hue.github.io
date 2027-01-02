@@ -1,15 +1,125 @@
 {
- "hash": "797b6be4857cc43506f2bbb79b692d65334b2f21d7126dacd4e53c89aa1502ef",
- "saved_at": "2026-12-30T02:21:01.271Z",
+ "hash": "c87093caa5edd79bf160fc792ad020bd23f3b4c99a1fc377c0c78fd8428387d4",
+ "saved_at": "2027-01-02T02:21:01.011Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112330349,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112330349",
-   "count": 308
+   "revid": 112358238,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112358238",
+   "count": 312
+  },
+  {
+   "title": "2027年の日本プロ野球",
+   "revid": 112367613,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2027%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112367613",
+   "count": 1
   }
  ],
  "events": [
+  {
+   "date": "2027-01-01",
+   "text": "読売ジャイアンツは、今季のチームスローガンを「BREAK THE WALL」に決定。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "その他"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612310001256.html",
+     "site": "日刊スポーツ",
+     "date": "2027-01-01"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2027年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "阪神タイガースから戦力外通告を受けていた伊藤稜が、今季限りでの現役引退を表明。今後は阪神のファームサブマネジャーを務める。",
+   "details": [],
+   "teams": [
+    "T"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.daily.co.jp/tigers/2026/12/30/0021185221.shtml",
+     "site": "デイリースポーツ",
+     "date": "2026-12-30"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "読売ジャイアンツから戦力外通告を受けていた吉村優聖歩が、今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "G"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://baseballpost.jp/articles/20261229-OHT1T51202.html",
+     "site": "BASEBALL POST",
+     "date": "2026-12-29"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "中日ドラゴンズから戦力外通告を受けていた知野直人が、今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "D"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612270000382.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-27"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "前年に広島東洋カープから戦力外通告を受け、今季はチェコでプレーしていた宇草孔基が、今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "C"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.nikkansports.com/baseball/news/202612270000435.html",
+     "site": "日刊スポーツ",
+     "date": "2026-12-27"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-24",
    "text": "読売ジャイアンツは、コロラド・ロッキーズからFAとなっていた菅野智之の入団を発表。3年ぶりの古巣復帰となる。背番号は18。",
