@@ -1,6 +1,6 @@
 {
- "hash": "c84467755cf18a6649ed42a629d4f9d51dbd4afd768bf7a1dbe1a7dfb36b0221",
- "saved_at": "2027-01-01T02:17:27.511Z",
+ "hash": "87e461025eeb5fe20c55bee4553834be8dd9743710b33cec82b22bdf33bec137",
+ "saved_at": "2027-01-02T02:18:17.260Z",
  "season": 2026,
  "articles": {
   "生田目翼": {
@@ -41048,7 +41048,7 @@
    "salaryV": 3
   },
   "山下舜平大": {
-   "revid": 111702410,
+   "revid": 112376238,
    "title": "山下舜平大",
    "updatedThrough": 2025,
    "batting": null,
@@ -42396,9 +42396,9 @@
    "salaryV": 3
   },
   "吉田輝星": {
-   "revid": 111099503,
+   "revid": 112373718,
    "title": "吉田輝星",
-   "updatedThrough": 2025,
+   "updatedThrough": 2026,
    "batting": null,
    "pitching": [
     {
@@ -42561,6 +42561,33 @@
      "BK": 0,
      "R": 15,
      "ER": 15,
+     "valid": true
+    },
+    {
+     "year": 2026,
+     "team": "オリックス",
+     "team_id": "B",
+     "G": 26,
+     "GS": 0,
+     "CG": 0,
+     "SHO": 0,
+     "NBB": 0,
+     "W": 2,
+     "L": 2,
+     "SV": 0,
+     "HLD": 8,
+     "BF": 91,
+     "outs": 64,
+     "H": 22,
+     "HR": 3,
+     "BB": 7,
+     "IBB": 0,
+     "HBP": 1,
+     "SO": 21,
+     "WP": 1,
+     "BK": 0,
+     "R": 10,
+     "ER": 10,
      "valid": true
     }
    ],
@@ -46047,7 +46074,7 @@
    "salaryV": 3
   },
   "森友哉": {
-   "revid": 112261419,
+   "revid": 112376037,
    "title": "森友哉",
    "updatedThrough": 2026,
    "batting": [

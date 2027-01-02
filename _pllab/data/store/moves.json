@@ -1,15 +1,42 @@
 {
- "hash": "d4f8a500999d3eff0aa69ef5950d9d71152bbb42055b01df4e5ae33964b5dc04",
- "saved_at": "2026-12-30T02:20:00.972Z",
+ "hash": "69d7d92ed06bd86cedfdee6c9f0c52938f843e63ede0d8fa24d3c2764f6bca2e",
+ "saved_at": "2027-01-02T02:19:07.378Z",
  "articles": [
   {
    "title": "2026年の日本プロ野球",
-   "revid": 112330349,
-   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112330349",
-   "count": 311
+   "revid": 112358238,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2026%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112358238",
+   "count": 312
+  },
+  {
+   "title": "2027年の日本プロ野球",
+   "revid": 112367613,
+   "url": "https://ja.wikipedia.org/w/index.php?title=2027%E5%B9%B4%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83&oldid=112367613",
+   "count": 0
   }
  ],
  "events": [
+  {
+   "date": "2026-12-31",
+   "text": "埼玉西武ライオンズから戦力外通告を受けていた茶野篤政が、今季限りでの現役引退を表明。",
+   "details": [],
+   "teams": [
+    "L"
+   ],
+   "categories": [
+    "戦力外・退団",
+    "現役引退"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/31/articles/20261231s00001173140000c.html",
+     "site": "スポニチアネックス",
+     "date": "2026-12-31"
+    }
+   ],
+   "origin": "wikipedia",
+   "article": "2026年の日本プロ野球"
+  },
   {
    "date": "2026-12-24",
    "text": "千葉ロッテマリーンズは、背番号変更を以下の通り発表。",

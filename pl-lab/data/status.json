@@ -1,16 +1,16 @@
 {
- "last_attempt_at": "2027-01-01T02:17:27.053Z",
- "last_success_at": "2027-01-01T02:17:27.053Z",
+ "last_attempt_at": "2027-01-02T02:18:16.672Z",
+ "last_success_at": "2027-01-02T02:18:16.672Z",
  "last_result": "updated",
  "last_error": null,
  "last_error_details": [],
  "warnings": [
   "[2024] 今回の取得対象に含まれないため前回データを引き継ぎました"
  ],
- "data_hash": "881c0f92f0beb7b7ddf582a7b9eb3773febf8892f6a6f5502b834a6aa2c00c74",
+ "data_hash": "18e6f5afc8b88e3909e85fa60d052c1e6759f20ee4f6204c25e82e10264481b3",
  "consecutive_failures": 0,
  "season": 2026,
- "as_of_date": "2027-01-01",
+ "as_of_date": "2027-01-02",
  "phase": "offseason",
  "demo": false
 }
